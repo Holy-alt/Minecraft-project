@@ -1,184 +1,54 @@
 {
-	chapter.6D0C736C3AE22404.chapter_subtitle: ["Всё выживание в одной главе"]
+	chapter.6D0C736C3AE22404.chapter_subtitle: ["Самое важное в выживании"]
 	chapter.6D0C736C3AE22404.title: "Ваниль: от дуба до дракона"
 	quest.004F62DD530B9BBD.quest_desc: ["Соберите два панциря шалкера."]
 	quest.004F62DD530B9BBD.title: "Ракушки"
-	quest.0069EB16854E5927.quest_desc: ["Победите 25 зомби."]
-	quest.0069EB16854E5927.title: "Зомбоапокалипсис"
-	quest.0075C9A6CF60A101.quest_desc: ["Чем точнее попадание, тем сильнее сигнал."]
-	quest.0075C9A6CF60A101.title: "Мишень"
-	quest.00ACAFF167E77641.quest_desc: ["Посетите бэдлендс: там золото лежит высоко."]
-	quest.00ACAFF167E77641.title: "Дикий Запад"
-	quest.0120C6E055FB7163.quest_desc: ["Найдите руины древних троп."]
-	quest.0120C6E055FB7163.title: "Археолог"
-	quest.030BDAC062C59B85.quest_desc: ["Найдите аметистовую жеоду под землёй."]
-	quest.030BDAC062C59B85.title: "Поющий камень"
-	quest.043481C697740BA7.quest_desc: ["Зачерпните рыхлый снег."]
-	quest.043481C697740BA7.title: "Ведро снега"
 	quest.048D565937969903.quest_desc: ["Яблоки иногда падают с листвы дуба."]
 	quest.048D565937969903.title: "Яблочко от яблони"
-	quest.04989E5300783265.quest_desc: ["Рычаг и кнопка."]
-	quest.04989E5300783265.title: "Вкл и выкл"
-	quest.053F1A232259AC61.quest_desc: ["Украсьте броню узором в кузнечном столе."]
-	quest.053F1A232259AC61.title: "Модник"
-	quest.0598B14A10386033.quest_desc: ["Зачаруйте предметы 10 раз."]
-	quest.0598B14A10386033.title: "Мастер чар"
-	quest.06ED93E4A8294777.quest_desc: ["Победите 15 криперов и соберите порох."]
-	quest.06ED93E4A8294777.title: "Шшшш"
-	quest.07A17F070BFFBB79.quest_desc: ["Светокамень растёт под потолком."]
-	quest.07A17F070BFFBB79.title: "Светлячки"
-	quest.07BBE1BCDFEB91A3.quest_desc: ["Капельники над лавой наполняют котёл."]
-	quest.07BBE1BCDFEB91A3.title: "Капля камень точит"
 	quest.07CC15E62D8734DB.quest_desc: ["Элитры висят на корабле у города."]
 	quest.07CC15E62D8734DB.title: "Небесный предел"
-	quest.07F0CBED7C6FEE81.quest_desc: ["Приручите лошадь, садясь на неё, пока не перестанет сбрасывать."]
-	quest.07F0CBED7C6FEE81.title: "Одень коня"
-	quest.090565122ACBF65F.quest_desc: ["Соберите автоматический верстак."]
-	quest.090565122ACBF65F.title: "Автокрафт"
 	quest.096149CFFB387AC1.quest_desc: ["31 слиток железа. Чинит и объединяет вещи, даёт имена."]
 	quest.096149CFFB387AC1.title: "Кузнечное дело"
 	quest.09C1750228677225.quest_desc: ["Коровы дают кожу и мясо."]
 	quest.09C1750228677225.title: "Кожевник"
-	quest.0C3D2785085781C3.quest_desc: ["Накормите дельфина рыбой, и он поведёт к сокровищам."]
-	quest.0C3D2785085781C3.title: "Друг дельфинов"
-	quest.0D08A4EE8AD9D10B.quest_desc: ["Ловушки и сигнализация."]
-	quest.0D08A4EE8AD9D10B.title: "Растяжка"
-	quest.0D42185796D2B08B.quest_desc: ["Лопата для земли, песка и гравия."]
-	quest.0D42185796D2B08B.title: "Копать отсюда и до обеда"
 	quest.0E2246F77B1B1B06.quest_desc: ["Три доски и две палки. Хлипкая, но это ваша первая кирка."]
 	quest.0E2246F77B1B1B06.title: "Первые инструменты"
-	quest.0EA674BAF90208BB.quest_desc: ["Куры регулярно несут яйца."]
-	quest.0EA674BAF90208BB.title: "Курочка Ряба"
-	quest.0EBEB0C6A28348EF.quest_desc: ["Победите 5 поборников."]
-	quest.0EBEB0C6A28348EF.title: "Поборники"
-	quest.0ED5E4AF5C5A43EB.quest_desc: ["Перо, медный слиток и палка."]
-	quest.0ED5E4AF5C5A43EB.title: "Кисточка"
-	quest.0F8172B304EDD567.quest_desc: ["Картограф продаст карту к лесному особняку."]
-	quest.0F8172B304EDD567.title: "Особняк"
 	quest.101721D3950838D5.quest_desc: ["Острее некуда. Пока."]
 	quest.101721D3950838D5.title: "Алмазный клинок"
-	quest.10AE310D0657D901.quest_desc: ["Добудьте слезу гаста."]
-	quest.10AE310D0657D901.title: "Не плачь"
 	quest.10C446A70FEAD0DF.quest_desc: ["Три палки и три нити."]
 	quest.10C446A70FEAD0DF.title: "Робин Гуд"
-	quest.110BD02248AD929B.quest_desc: ["Победите своего первого зомби."]
-	quest.110BD02248AD929B.title: "Первая кровь"
 	quest.11224FB70ACBDF2B.quest_desc: ["Призовите иссушителя. Только подальше от дома."]
 	quest.11224FB70ACBDF2B.title: "Три головы"
-	quest.11E1BAA3A01310E5.quest_desc: ["Лодка с сундуком."]
-	quest.11E1BAA3A01310E5.title: "Плавучий склад"
-	quest.12D8CD6AAEFA6547.quest_desc: ["Попадите во что-нибудь стрелой."]
-	quest.12D8CD6AAEFA6547.title: "Прицелиться"
-	quest.1329A53AC5C209F3.quest_desc: ["Один блок в незере равен восьми в обычном мире. Пройдите так 7 километров."]
-	quest.1329A53AC5C209F3.title: "Короткий путь"
-	quest.133A363762B226DF.quest_desc: ["Доберитесь до джунглей."]
-	quest.133A363762B226DF.title: "Дебри"
-	quest.139001159C4A5657.quest_desc: ["Пройдите спавнер испытаний и получите ключ."]
-	quest.139001159C4A5657.title: "Ключ испытаний"
 	quest.142B9FA3B8A66465.quest_desc: ["Огненный стержень и три булыжника."]
 	quest.142B9FA3B8A66465.title: "Алхимик"
 	quest.145A933B01281BB3.quest_desc: ["Победите любого враждебного моба."]
 	quest.145A933B01281BB3.title: "Охотник на монстров"
-	quest.14C486563462E98B.quest_desc: ["Лодка на синем льду летит очень быстро."]
-	quest.14C486563462E98B.title: "Ледяная трасса"
-	quest.1514EB3729930BC3.quest_desc: ["Постройте что-нибудь из эндерняка."]
-	quest.1514EB3729930BC3.title: "Местный стиль"
 	quest.1568402126A05A1D.quest_desc: ["Найдите адскую крепость."]
 	quest.1568402126A05A1D.title: "Крепость"
-	quest.15F077FE80B7E5C3.quest_desc: ["Свисают с лиан в пышных пещерах."]
-	quest.15F077FE80B7E5C3.title: "Светящиеся ягоды"
-	quest.1620F9059BECFCA1.quest_desc: ["Самое спокойное место незера."]
-	quest.1620F9059BECFCA1.title: "Искажённый лес"
-	quest.1682D36B40A17F9D.quest_desc: ["Победите 20 пауков."]
-	quest.1682D36B40A17F9D.title: "Арахнофобия"
-	quest.1733BD2491CE04BD.quest_desc: ["Вагонетка и 16 рельсов для первой дороги."]
-	quest.1733BD2491CE04BD.title: "Поехали"
-	quest.17396B2DFE86A781.quest_desc: ["Каменный топор рубит быстрее и больно бьёт."]
-	quest.17396B2DFE86A781.title: "Дровосек"
 	quest.177DA6D727C28F91.quest_desc: ["Покормите двух животных одного вида."]
 	quest.177DA6D727C28F91.title: "Демография"
 	quest.17DE07F8FE316E71.quest_desc: ["Жемчуг и огненный порошок. Берите с запасом: глаза ломаются."]
 	quest.17DE07F8FE316E71.title: "Всевидящее око"
-	quest.184C0FDFFF8D7DAB.quest_desc: ["Выловите 30 рыб."]
-	quest.184C0FDFFF8D7DAB.title: "Профессиональный клёв"
 	quest.188E5AEB8474A333.quest_desc: ["Кварц даёт много опыта."]
 	quest.188E5AEB8474A333.title: "Белые прожилки"
 	quest.196A681C6B06216F.quest_desc: ["Добудьте череп скелета-иссушителя. Добыча III поможет."]
 	quest.196A681C6B06216F.title: "Жуткий череп"
 	quest.1AC08504CDBFEDB7.quest_desc: ["Бросьте жемчуг в маленький портал."]
 	quest.1AC08504CDBFEDB7.title: "Дальние острова"
-	quest.1B86F051AAF585ED.quest_desc: ["Отбейте рейд и защитите жителей."]
-	quest.1B86F051AAF585ED.title: "Герой деревни"
-	quest.1BD49E36BBA11F63.quest_desc: ["Шесть свёкл и миска."]
-	quest.1BD49E36BBA11F63.title: "Борщ (почти)"
-	quest.1C1DBF66FCED14C7.quest_desc: ["Перенесите улей с тремя пчёлами инструментом с «Шёлковым касанием»."]
-	quest.1C1DBF66FCED14C7.title: "Шёлковые руки"
-	quest.1CFAC34CD8B21B9D.quest_desc: ["Победите 10 утопленников."]
-	quest.1CFAC34CD8B21B9D.title: "Водяные"
-	quest.1D056D1B731EFEC7.quest_desc: ["Незеритовая мотыга. Зачем? Затем."]
-	quest.1D056D1B731EFEC7.title: "Самое разумное вложение"
-	quest.1D392F9B7F35D8D5.quest_desc: ["Победите разорителя в рейде."]
-	quest.1D392F9B7F35D8D5.title: "Укротить разорителя"
 	quest.1D6FD8F6A0632605.quest_desc: ["Порох и бумага."]
 	quest.1D6FD8F6A0632605.title: "Реактивная тяга"
-	quest.1D7A29150EBDFE35.quest_desc: ["Верблюды живут в пустынных деревнях и любят кактусы."]
-	quest.1D7A29150EBDFE35.title: "Корабль пустыни"
 	quest.1DF618360BF3609A.quest_desc: ["Четыре доски в инвентаре дают верстак. Без него дальше никуда."]
 	quest.1DF618360BF3609A.title: "Рукоблудие"
-	quest.1E166FC8766E18CD.quest_desc: ["Пирамида из четырёх уровней."]
-	quest.1E166FC8766E18CD.title: "Маяковод"
-	quest.1E17443A0392F687.quest_desc: ["Подкрадитесь рядом со скалк-сенсором, чтобы он вас не услышал."]
-	quest.1E17443A0392F687.title: "Бесшумный шаг"
-	quest.1FD668E5B9D2661D.quest_desc: ["Найдите вишнёвую рощу."]
-	quest.1FD668E5B9D2661D.title: "Сакура"
 	quest.20009632806FC597.quest_desc: ["Подойдите к дубу и держите левую кнопку мыши. Всё великое начинается с одного бревна."]
 	quest.20009632806FC597.title: "Начало"
-	quest.202271160A17AA8B.quest_desc: ["Четыре слитка и редстоун. Стрелка смотрит на точку спавна мира."]
-	quest.202271160A17AA8B.title: "Где я"
-	quest.2040758B56B08261.quest_desc: ["Добудьте щитки броненосца кисточкой и сделайте броню волку."]
-	quest.2040758B56B08261.title: "Пёс в доспехах"
-	quest.206188C7142788C3.quest_desc: ["Найдите грибные поля."]
-	quest.206188C7142788C3.title: "Остров без ночных страхов"
-	quest.2285CAB6E5B22C4B.quest_desc: ["Победите 8 зимогоров."]
-	quest.2285CAB6E5B22C4B.title: "Морозные стрелки"
-	quest.22F368CDA4224269.quest_desc: ["Нужен незерский кварц."]
-	quest.22F368CDA4224269.title: "Всевидящий"
-	quest.2331E2BE5959AB43.quest_desc: ["Редчайшая добыча зловещих хранилищ."]
-	quest.2331E2BE5959AB43.title: "Тяжёлое сердце"
-	quest.238283659E27D433.quest_desc: ["Победите 20 скелетов."]
-	quest.238283659E27D433.title: "Костяной разбор"
-	quest.239B14E35FDE19D3.quest_desc: ["Три тростника в ряд."]
-	quest.239B14E35FDE19D3.title: "Бумажные дела"
-	quest.23B2242819157D73.quest_desc: ["Вагонетка с динамитом для больших раскопок."]
-	quest.23B2242819157D73.title: "Взрывной экспресс"
-	quest.24814FDF3F2073C3.quest_desc: ["Молоко снимает яд."]
-	quest.24814FDF3F2073C3.title: "Ядовитое гнездо"
 	quest.24B7476CBCCEA873.quest_desc: ["Больше всего алмазов на Y около -59. Не копайте прямо вниз."]
 	quest.24B7476CBCCEA873.title: "Алмазы!"
-	quest.24F8994CB9E4FF91.quest_desc: ["Ищите яйцо нюхача кисточкой в тёплых океанских руинах."]
-	quest.24F8994CB9E4FF91.title: "Привет из прошлого"
-	quest.25C267578BBC9731.quest_desc: ["Лук внутри булыжной коробки."]
-	quest.25C267578BBC9731.title: "Раздатчик"
-	quest.2616040BE3FBD3B3.quest_desc: ["Сердце моря и восемь раковин наутилуса."]
-	quest.2616040BE3FBD3B3.title: "Подводная власть"
-	quest.266C00A31777AAD1.quest_desc: ["Посетите тёмный лес. Берегитесь мобов даже днём."]
-	quest.266C00A31777AAD1.title: "Тёмный лес"
-	quest.26AA48D6B459A9FF.quest_desc: ["Костные блоки из муки."]
-	quest.26AA48D6B459A9FF.title: "Запасы удобрений"
-	quest.26D93F7F73219DF1.quest_desc: ["Осторожно: пауки и пещерные пауки."]
-	quest.26D93F7F73219DF1.title: "Заброшенная шахта"
-	quest.27582808348F9953.quest_desc: ["Порох делает зелье взрывным."]
-	quest.27582808348F9953.title: "Ловите!"
-	quest.2759308EC7C42DBB.quest_desc: ["Разведите черепах водорослями и соберите щитки с подросших малышей."]
-	quest.2759308EC7C42DBB.title: "Черепаший панцирь"
 	quest.27C3FC90F59AB24D.quest_desc: ["Три палки и две нити."]
 	quest.27C3FC90F59AB24D.title: "Удочка"
 	quest.2879ECFDDEF992B5.quest_desc: ["Переносит предметы сама."]
 	quest.2879ECFDDEF992B5.title: "Воронка"
 	quest.28BD534BB63B3617.quest_desc: ["Книга, два алмаза и четыре обсидиана."]
 	quest.28BD534BB63B3617.title: "Стол чародея"
-	quest.28CC6649BE2EA50D.quest_desc: ["Лишние растения превращаются в костную муку."]
-	quest.28CC6649BE2EA50D.title: "Безотходное производство"
 	quest.2AB304D2BFFA6AB3.quest_desc: ["Восемь досок по кругу. Два сундука рядом образуют большой."]
 	quest.2AB304D2BFFA6AB3.title: "Всё своё храню в коробке"
 	quest.2AEC7329E505FD0D.quest_desc: ["Финал! От касания яйцо телепортируется: подкопайте блок под ним, заранее поставив ниже факел."]
@@ -191,244 +61,74 @@
 	quest.2BDFC845586D2B17.title: "Первые соседи"
 	quest.2C54C922BCF7EE1B.quest_desc: ["Яблоко в кольце из золотых слитков. Спасает в бою."]
 	quest.2C54C922BCF7EE1B.title: "Золотое яблочко"
-	quest.2C5C61CF31B1B517.quest_desc: ["Убейте скелета с расстояния 50 блоков и больше."]
-	quest.2C5C61CF31B1B517.title: "Дуэль снайперов"
-	quest.2C70C618D60C4D6D.quest_desc: ["Стекло, око Края и слеза гаста."]
-	quest.2C70C618D60C4D6D.title: "Кристалл Края"
 	quest.2DA82ABB442FEA4B.quest_desc: ["Наденьте любую часть железной брони."]
 	quest.2DA82ABB442FEA4B.title: "Одень-ка это"
 	quest.2DC99C6987378D53.quest_desc: ["Стекло, звезда и обсидиан на пирамиде из металла."]
 	quest.2DC99C6987378D53.title: "Маяк"
-	quest.2DD28D197F59E8FB.quest_desc: ["Нужны для стрел."]
-	quest.2DD28D197F59E8FB.title: "Пух и перья"
-	quest.2E33A18127705A35.quest_desc: ["Посетите все биомы незера."]
-	quest.2E33A18127705A35.title: "Адский турист"
-	quest.2E3D5D7292A3DE69.quest_desc: ["Победите каждый вид враждебных мобов."]
-	quest.2E3D5D7292A3DE69.title: "Монстробой"
 	quest.2F01ED44E0666ECF.quest_desc: ["Переплавьте песок в стекло."]
 	quest.2F01ED44E0666ECF.title: "Окно в мир"
-	quest.2FCDD453CA1D1CF1.quest_desc: ["Лазурит нужен для зачарования."]
-	quest.2FCDD453CA1D1CF1.title: "Синяя глубина"
 	quest.30BEB7E4683F8337.quest_desc: ["Заполните рамки портала и прыгайте."]
 	quest.30BEB7E4683F8337.title: "Конец?"
-	quest.31517081A34498D7.quest_desc: ["Молнией от «Громовержца» поразите жителя. Тссс."]
-	quest.31517081A34498D7.title: "Громовержец"
-	quest.32A19D303333D62B.quest_desc: ["Сухой бетон из песка и гравия твердеет в воде."]
-	quest.32A19D303333D62B.title: "Яркие краски"
 	quest.32ABF3A7EAE07769.quest_desc: ["Сварите любое зелье."]
 	quest.32ABF3A7EAE07769.title: "Первое зелье"
-	quest.32C135C454BF3EFB.quest_desc: ["Создайте пустую карту и откройте её в руке."]
-	quest.32C135C454BF3EFB.title: "Картограф"
-	quest.32C3A39D73936CB3.quest_desc: ["Светящиеся кальмары живут в тёмных водоёмах под землёй."]
-	quest.32C3A39D73936CB3.title: "Светящийся след"
 	quest.32D2400C84D866FD.quest_desc: ["Уголь виден на склонах гор и в пещерах."]
 	quest.32D2400C84D866FD.title: "Чёрное золото"
 	quest.33E5EF7111642075.quest_desc: ["Зажгите портал из обсидиана и войдите. Наденьте что-нибудь золотое."]
 	quest.33E5EF7111642075.title: "Нам нужно поглубже"
-	quest.3416ABE70492DE1F.quest_desc: ["Поставьте костёр под улей и наберите мёд бутылочкой."]
-	quest.3416ABE70492DE1F.title: "Без единого укуса"
 	quest.34801F9B2E89BFE3.quest_desc: ["Золото лежит глубоко, а в бэдлендс встречается и наверху."]
 	quest.34801F9B2E89BFE3.title: "Золотая лихорадка"
-	quest.354BAACE6708A247.quest_desc: ["Найдите пышные пещеры."]
-	quest.354BAACE6708A247.title: "Подземный сад"
 	quest.36D5D76701183427.quest_desc: ["Переплавьте сырое железо в печи."]
 	quest.36D5D76701183427.title: "Железный аргумент"
 	quest.36F8AFF5F6A29899.quest_desc: ["Соберите саженцы из листвы и посадите их. Лес не бесконечен."]
 	quest.36F8AFF5F6A29899.title: "Лесник поневоле"
-	quest.372F5C3476F9F541.quest_desc: ["Переключается каждым импульсом."]
-	quest.372F5C3476F9F541.title: "Медная лампа"
 	quest.37EAF63E87CD335D.quest_desc: ["Размельчите стержни."]
 	quest.37EAF63E87CD335D.title: "Огненный порошок"
 	quest.3804426564F032F3.quest_desc: ["Четыре лома и четыре золотых слитка."]
 	quest.3804426564F032F3.title: "Незерит"
-	quest.385A09548B6BD21B.quest_desc: ["Плавит руду вдвое быстрее обычной."]
-	quest.385A09548B6BD21B.title: "Доменная печь"
 	quest.388F24E6F505C2E7.quest_desc: ["Вода на источнике лавы даёт обсидиан. Добывается алмазной киркой или отливается по форме."]
 	quest.388F24E6F505C2E7.title: "Ледяная лава"
 	quest.39E26F06A65F7AA9.quest_desc: ["Поставьте кафедру и меняйте жителю профессию, пока не выпадет «Починка»."]
 	quest.39E26F06A65F7AA9.title: "Библиотекарь мечты"
-	quest.3A3542CEA4552E35.quest_desc: ["Не спите три ночи, и прилетят фантомы."]
-	quest.3A3542CEA4552E35.title: "Бессонница"
-	quest.3A7535BAB86A4E47.quest_desc: ["Железный слиток и кремень из гравия."]
-	quest.3A7535BAB86A4E47.title: "Искра"
-	quest.3B8984C96D371E31.quest_desc: ["Запеките клубни в печи."]
-	quest.3B8984C96D371E31.title: "Печёная картошка"
-	quest.3C2EF11DF62E5B93.quest_desc: ["Первая броня. В кожаных сапогах не проваливаются в рыхлый снег."]
-	quest.3C2EF11DF62E5B93.title: "Кожанка"
-	quest.3C4A7CA8BF9ACFB9.quest_desc: ["Ищите в деревнях или выбивайте из зомби."]
-	quest.3C4A7CA8BF9ACFB9.title: "Морковка спереди"
 	quest.3C514F7C9F2FFC75.quest_desc: ["Эндермены появляются ночью и в незере. Нужны жемчуга."]
 	quest.3C514F7C9F2FFC75.title: "Не смотри в глаза"
 	quest.3CD6030BD3C1F953.quest_desc: ["Запас стейков на долгий поход."]
 	quest.3CD6030BD3C1F953.title: "Шашлыки"
-	quest.3DB2937CFB46B93D.quest_desc: ["Медь часто встречается на средних высотах. Со временем она окисляется."]
-	quest.3DB2937CFB46B93D.title: "Зелёный металл"
-	quest.3E99E41FB9322DEB.quest_desc: ["Посетите пустыню."]
-	quest.3E99E41FB9322DEB.title: "Пески"
 	quest.40ECBD0B1200BC9F.quest_desc: ["Вещи остаются внутри, даже когда ящик сломан."]
 	quest.40ECBD0B1200BC9F.title: "Карманный склад"
-	quest.4129E50E2B6CC209.quest_desc: ["Выменяйте у пиглинов."]
-	quest.4129E50E2B6CC209.title: "Плачущий камень"
-	quest.414E0F7662DBDA47.quest_desc: ["Доплывите до тёплого океана."]
-	quest.414E0F7662DBDA47.title: "Тёплое море"
-	quest.41B0D2FEBD2F2BB1.quest_desc: ["Стекло, кварц и плиты."]
-	quest.41B0D2FEBD2F2BB1.title: "Солнечный датчик"
-	quest.41DFAB84430468DD.quest_desc: ["Иглобрюх даёт зелье подводного дыхания."]
-	quest.41DFAB84430468DD.title: "Дышим глубже"
-	quest.42A6402D222561A3.quest_desc: ["Победите 15 разбойников."]
-	quest.42A6402D222561A3.title: "Ответный визит"
 	quest.4373DAF119062055.quest_desc: ["Добудьте булыжник деревянной киркой."]
 	quest.4373DAF119062055.title: "Каменный век"
-	quest.4374E8D5DB2FF18D.quest_desc: ["Посетите снежные равнины."]
-	quest.4374E8D5DB2FF18D.title: "Мороз и солнце"
-	quest.441C270DECC2ECCF.quest_desc: ["Стержни нужны для глаз Края и зелий."]
-	quest.441C270DECC2ECCF.title: "Запас на будущее"
-	quest.4468E947F89A1995.quest_desc: ["Соберите все три вида жабьих ламп."]
-	quest.4468E947F89A1995.title: "Три лампы"
-	quest.448CB9C064C56C5B.quest_desc: ["Как раздатчик, только проще."]
-	quest.448CB9C064C56C5B.title: "Выбрасыватель"
-	quest.44F89E0945F42AC7.quest_desc: ["Магмовый крем нужен для зелья огнестойкости."]
-	quest.44F89E0945F42AC7.title: "Огнеупорный"
 	quest.45BAB3F4F9E1C83F.quest_desc: ["Три слитка. Пригодится для воды, лавы и молока."]
 	quest.45BAB3F4F9E1C83F.title: "Ведёрко"
-	quest.45FBC284F0911743.quest_desc: ["Надёжное оружие на долгое время."]
-	quest.45FBC284F0911743.title: "Клинок"
-	quest.463DE697D25ABD1F.quest_desc: ["Победите 5 чешуйниц."]
-	quest.463DE697D25ABD1F.title: "Кто в стенах"
-	quest.46D5CF922FADE09F.quest_desc: ["Победите заклинателя и выживите благодаря тотему."]
-	quest.46D5CF922FADE09F.title: "Обмануть смерть"
-	quest.4858A068E88D4FB3.quest_desc: ["Добавьте в грибной суп цветок и получите эффект."]
-	quest.4858A068E88D4FB3.title: "Подозрительно вкусно"
-	quest.48C88FCBBB935133.quest_desc: ["Найдите иглу. Под ковром бывает секрет."]
-	quest.48C88FCBBB935133.title: "Уютная берлога"
-	quest.49CC2C1D1BB4EB4F.quest_desc: ["Вырежьте тыкву ножницами. Эндермены не злятся на того, кто в ней."]
-	quest.49CC2C1D1BB4EB4F.title: "Тыквоголовый"
 	quest.49DD2307092A0EEB.quest_desc: ["Копайте в незере около Y=15. Кровати там взрываются."]
 	quest.49DD2307092A0EEB.title: "Древние обломки"
-	quest.4AC337E04F970631.quest_desc: ["Редкая пластинка из бастиона."]
-	quest.4AC337E04F970631.title: "Свиной бит"
 	quest.4AED262A58401935.quest_desc: ["Найдите затонувший корабль."]
 	quest.4AED262A58401935.title: "Кладоискатель"
-	quest.4D4A973C64B855C7.quest_desc: ["Нити, палки, железо и крюк."]
-	quest.4D4A973C64B855C7.title: "Арбалетчик"
-	quest.4D520C19BDB0FBA9.quest_desc: ["Тяжёлое ядро и стержень вихря."]
-	quest.4D520C19BDB0FBA9.title: "Булава"
-	quest.4DB5856CF800DFE7.quest_desc: ["Найдите пирамиду. Не прыгайте на нажимную плиту в центре."]
-	quest.4DB5856CF800DFE7.title: "Гробница"
-	quest.4DE32D468CD73E61.quest_desc: ["Найдите хижину ведьмы."]
-	quest.4DE32D468CD73E61.title: "Ведьмин дом"
-	quest.4E0E64C783B68771.quest_desc: ["Растёт на песке и земле у воды."]
-	quest.4E0E64C783B68771.title: "Сладкий тростник"
-	quest.4E5241FE6E82919B.quest_desc: ["Два гриба и миска."]
-	quest.4E5241FE6E82919B.title: "Грибной суп"
-	quest.4EBB5AE75A33B33D.quest_desc: ["Сёдла лежат в сундуках данжей, крепостей и храмов."]
-	quest.4EBB5AE75A33B33D.title: "В седло"
-	quest.4F4F2AB222EF2611.quest_desc: ["Горшок из кирпичей и мак."]
-	quest.4F4F2AB222EF2611.title: "Цветочки"
-	quest.4F50E3B9DCADE473.quest_desc: ["Подпишите базу или сундуки."]
-	quest.4F50E3B9DCADE473.title: "Здесь был я"
-	quest.4F6C0D149CA38D91.quest_desc: ["Снимает чары и возвращает часть опыта."]
-	quest.4F6C0D149CA38D91.title: "Точильный круг"
 	quest.4F7C998CE41E6809.quest_desc: ["Добывает всё, включая древние обломки."]
 	quest.4F7C998CE41E6809.title: "Алмазная кирка"
-	quest.4FE6C1CC8BFC7595.quest_desc: ["Приручите все виды кошек."]
-	quest.4FE6C1CC8BFC7595.title: "Кошачий каталог"
-	quest.50202C9E65309A99.quest_desc: ["Возьмите на поводок всех трёх лягушек."]
-	quest.50202C9E65309A99.title: "Квакающий отряд"
 	quest.50BC816BAA64C777.quest_desc: ["Соберите всю алмазную броню."]
 	quest.50BC816BAA64C777.title: "Покрытый алмазами"
 	quest.51A46E3075F2A2AB.quest_desc: ["Соберите полный комплект железной брони."]
 	quest.51A46E3075F2A2AB.title: "Ходячая консервная банка"
-	quest.5288AD415943C0A7.quest_desc: ["Найдите храм в джунглях. Берегитесь растяжек."]
-	quest.5288AD415943C0A7.title: "Индиана Джонс"
-	quest.52F8FCDD1B0228A7.quest_desc: ["Не горит в лаве."]
-	quest.52F8FCDD1B0228A7.title: "Высшая кирка"
-	quest.53DEA15D745ABBD1.quest_desc: ["Взберитесь на острые пики."]
-	quest.53DEA15D745ABBD1.title: "Покоритель вершин"
-	quest.5411253EA7898A27.quest_desc: ["Переплавьте бревно, если угля рядом нет."]
-	quest.5411253EA7898A27.title: "Уголь из дерева"
-	quest.54865BE2DC899523.quest_desc: ["Жарит еду без топлива."]
-	quest.54865BE2DC899523.title: "Посиделки у костра"
 	quest.54AC5BB625FB49A5.quest_desc: ["Железная кирка открывает золото, редстоун и алмазы."]
 	quest.54AC5BB625FB49A5.title: "Настоящая кирка"
 	quest.54C7F812E7D9862D.quest_desc: ["Бросайте глаза и идите за ними до крепости."]
 	quest.54C7F812E7D9862D.title: "Следуй за оком"
-	quest.56888C361EDAB8D7.quest_desc: ["Укажет на место последней смерти."]
-	quest.56888C361EDAB8D7.title: "Где я умер"
-	quest.57C593DDBC628225.quest_desc: ["Воронка на колёсах для ферм."]
-	quest.57C593DDBC628225.title: "Сборщик урожая"
-	quest.593772450DC03397.quest_desc: ["Ещё одна деталь из кварца."]
-	quest.593772450DC03397.title: "Сравнение"
 	quest.5956115B6E215223.quest_desc: ["Полный комплект незеритовой брони."]
 	quest.5956115B6E215223.title: "Непробиваемый"
-	quest.596BF5A90659FD6D.quest_desc: ["Разведите все виды животных."]
-	quest.596BF5A90659FD6D.title: "Ноев ковчег"
-	quest.5984F179AD02C645.quest_desc: ["Победите 5 хоглинов."]
-	quest.5984F179AD02C645.title: "Адский бекон"
-	quest.59B569C3E1889B29.quest_desc: ["Девять пшениц. Смягчает падение."]
-	quest.59B569C3E1889B29.title: "Сеновал"
 	quest.59DA900BD5A2EAD3.quest_desc: ["Добудьте огненный стержень."]
 	quest.59DA900BD5A2EAD3.title: "В огонь"
-	quest.5A384244E67E0DAF.quest_desc: ["Храните броню красиво."]
-	quest.5A384244E67E0DAF.title: "Манекен"
-	quest.5A7A426BF3DDEC59.quest_desc: ["Найдите океанический монумент."]
-	quest.5A7A426BF3DDEC59.title: "Подводный дворец"
-	quest.5B27B9D5153EF869.quest_desc: ["Зелье слабости и золотое яблоко вылечат зомби-жителя."]
-	quest.5B27B9D5153EF869.title: "Доктор"
 	quest.5B58E3DA6F2D8443.quest_desc: ["Электрические рельсы разгоняют вагонетку."]
 	quest.5B58E3DA6F2D8443.title: "Железная дорога"
 	quest.5B966820832A79AB.quest_desc: ["Четыре кристалла на выходном портале вернут дракона."]
 	quest.5B966820832A79AB.title: "Конец... снова"
-	quest.5BA5CC90C705E103.quest_desc: ["Палки и кожа. Покажите свои трофеи."]
-	quest.5BA5CC90C705E103.title: "Выставка"
-	quest.5BFB0DD3A5C81693.quest_desc: ["Съешьте всё съедобное, что есть в игре. Это испытание на терпение."]
-	quest.5BFB0DD3A5C81693.title: "Гурман"
-	quest.5C06A7775570A1B1.quest_desc: ["Четыре железных блока и резная тыква."]
-	quest.5C06A7775570A1B1.title: "Страж деревни"
-	quest.5C9BD482A99D9A71.quest_desc: ["Стрижёт овец, не причиняя вреда."]
-	quest.5C9BD482A99D9A71.title: "Цирюльник"
-	quest.5CAD1ADDE6EA21D5.quest_desc: ["Победите 5 болотников."]
-	quest.5CAD1ADDE6EA21D5.title: "Болотники"
-	quest.5CCABD161A5ADE01.quest_desc: ["Тыква, сахар и яйцо."]
-	quest.5CCABD161A5ADE01.title: "Пирог"
 	quest.5D21DC8AEA60A751.quest_desc: ["Свинины там злые. Берегите спину."]
 	quest.5D21DC8AEA60A751.title: "Руины бастиона"
-	quest.5D2E7A8171E8500B.quest_desc: ["Дверь не пустит зомби внутрь. Обычно."]
-	quest.5D2E7A8171E8500B.title: "Стук-стук"
-	quest.5D3B47CFE689609F.quest_desc: ["Золотая вещь на вас успокаивает пиглинов."]
-	quest.5D3B47CFE689609F.title: "Свой среди свиней"
 	quest.5D661F1F7A01F869.quest_desc: ["Железной руды много на высоте около Y=16 и высоко в горах."]
 	quest.5D661F1F7A01F869.title: "Ржавые камушки"
 	quest.5D79CDCF9579E1BF.quest_desc: ["Доски, булыжник, железо и редстоун."]
 	quest.5D79CDCF9579E1BF.title: "Толкай"
-	quest.5E3CB1B57B103331.quest_desc: ["Победите всех трёх. Молоко снимает утомление."]
-	quest.5E3CB1B57B103331.title: "Старшие стражи"
-	quest.5E780562169D4BC1.quest_desc: ["Найдите подводные руины."]
-	quest.5E780562169D4BC1.title: "Затонувшие руины"
 	quest.5F333DEAF15F3143.quest_desc: ["Разбейте высокую траву."]
 	quest.5F333DEAF15F3143.title: "Семечки"
-	quest.5F653B5D0B2E9025.quest_desc: ["Освободите тихоню на аванпосте, дайте ему предмет и получите подарок."]
-	quest.5F653B5D0B2E9025.title: "Маленький помощник"
-	quest.5F7294E2448C6671.quest_desc: ["Семь палок дают три лестницы."]
-	quest.5F7294E2448C6671.title: "Выше и выше"
-	quest.5FC9DCF5455EA5A3.quest_desc: ["Глина лежит на дне водоёмов."]
-	quest.5FC9DCF5455EA5A3.title: "Кирпичный дом"
-	quest.60343ABB269ACE9D.quest_desc: ["Убейте гаста его же шаром."]
-	quest.60343ABB269ACE9D.title: "Возврат отправителю"
-	quest.6055033058A93E1F.quest_desc: ["Молоко, сахар, яйцо и пшеница. Съешьте кусочек."]
-	quest.6055033058A93E1F.title: "Тортик"
-	quest.60C208843FA91127.quest_desc: ["Посетите все биомы обычного мира."]
-	quest.60C208843FA91127.title: "Вокруг света"
-	quest.6235728A906D71FD.quest_desc: ["Покажет время суток даже в шахте."]
-	quest.6235728A906D71FD.title: "Который час"
-	quest.6319D32A1F4D7863.quest_desc: ["Получите все эффекты разом. Вершина безумия."]
-	quest.6319D32A1F4D7863.title: "Как мы сюда попали"
-	quest.63285AE16BB7D71F.quest_desc: ["Соты и нить."]
-	quest.63285AE16BB7D71F.title: "Романтика"
-	quest.6337B7CD7F8C5133.quest_desc: ["Откопайте зарытый клад."]
-	quest.6337B7CD7F8C5133.title: "Крестик на карте"
-	quest.63F3D6FBF3A6CEC3.quest_desc: ["Изумруды есть в горах, но проще выменять их у жителей."]
-	quest.63F3D6FBF3A6CEC3.title: "Зелёный камешек"
 	quest.643807A83DC83D2B.quest_desc: ["Отразите стрелу щитом (правая кнопка мыши)."]
 	quest.643807A83DC83D2B.title: "Не сегодня"
 	quest.64578CA7851A2A4D.quest_desc: ["Пятнадцать полок дают максимальный уровень зачарования."]
@@ -437,148 +137,50 @@
 	quest.64DBA96E86468FA3.title: "Безумие"
 	quest.654B6D2A6290DFBF.quest_desc: ["Сначала разбейте кристаллы на столбах, потом бейте дракона."]
 	quest.654B6D2A6290DFBF.title: "Освободить Край"
-	quest.655C5B41F1DC247F.quest_desc: ["Откройте сундук в бастионе."]
-	quest.655C5B41F1DC247F.title: "Ограбление века"
 	quest.657385DD8866561D.quest_desc: ["Найдите древний город. Вардена лучше не будить."]
 	quest.657385DD8866561D.title: "Древний город"
-	quest.659E806A11B46147.quest_desc: ["Соберите облако бутылочкой. Нужно возродить дракона или успеть в первом бою."]
-	quest.659E806A11B46147.title: "Дыхание дракона"
-	quest.65DA106493D9E505.quest_desc: ["Откройте хранилище ключом."]
-	quest.65DA106493D9E505.title: "Хранилище"
-	quest.6647528192E94B85.quest_desc: ["Аксолотли живут в пышных пещерах."]
-	quest.6647528192E94B85.title: "Милашка в ведре"
-	quest.6682D92DF8CC0C5B.quest_desc: ["Высушите водоросли и сложите в блок. Отличное топливо."]
-	quest.6682D92DF8CC0C5B.title: "Морская капуста"
-	quest.66CDE3DFB5AACF69.quest_desc: ["Готовит еду вдвое быстрее печи."]
-	quest.66CDE3DFB5AACF69.title: "Коптильня"
-	quest.66E4D5AC538846C7.quest_desc: ["Трезубец изредка падает с утопленников."]
-	quest.66E4D5AC538846C7.title: "Посейдон"
-	quest.6732DB8DC9A54881.quest_desc: ["Спуститесь в глубинную тьму. Крадитесь и не шумите."]
-	quest.6732DB8DC9A54881.title: "Тише"
 	quest.67563DCBAB249CE5.quest_desc: ["Пять досок. Лодка быстрее плавания и умеет «похищать» мобов."]
 	quest.67563DCBAB249CE5.title: "Семь футов под килем"
-	quest.67A58229CCCDF05B.quest_desc: ["Ищите лягушек на болотах."]
-	quest.67A58229CCCDF05B.title: "Головастик"
 	quest.67EF4376E0F80CC5.quest_desc: ["Уголь на палку. На свету враждебные мобы не появляются."]
 	quest.67EF4376E0F80CC5.title: "Да будет свет"
-	quest.682F20460AED7935.quest_desc: ["Редстоун-пыль на палке."]
-	quest.682F20460AED7935.title: "Сигнал"
-	quest.689143CE83931A3B.quest_desc: ["Лучший меч в игре."]
-	quest.689143CE83931A3B.title: "Высший клинок"
 	quest.6A3D1E818BA5966D.quest_desc: ["Зачерпните лаву. Осторожно у края!"]
 	quest.6A3D1E818BA5966D.title: "Горячая штучка"
 	quest.6A6F2FE4A21FC36F.quest_desc: ["Нарост растёт в крепостях на песке душ."]
 	quest.6A6F2FE4A21FC36F.title: "Основа основ"
-	quest.6AF9D3095C550431.quest_desc: ["Победите вихря и заберите его стержень."]
-	quest.6AF9D3095C550431.title: "Ветрогон"
 	quest.6BDD560A632790C9.quest_desc: ["Поймайте первую рыбу."]
 	quest.6BDD560A632790C9.title: "Рыбак"
-	quest.6BE9F70831AE0D9B.quest_desc: ["Здесь водятся хоглины."]
-	quest.6BE9F70831AE0D9B.title: "Багровый лес"
 	quest.6C70FC14E1A5F241.quest_desc: ["Ищите редстоун в самых глубоких слоях."]
 	quest.6C70FC14E1A5F241.title: "Красная пыль"
 	quest.6D05186C665BB11F.quest_desc: ["Два булыжника и палка. Ночь уже близко."]
 	quest.6D05186C665BB11F.title: "Есть чем ответить"
-	quest.6D58961646D96883.quest_desc: ["Растут в тайге. Кусты колются."]
-	quest.6D58961646D96883.title: "Ягодный куст"
-	quest.6D60CA92B52A7F39.quest_desc: ["Получите все обычные эффекты зелий одновременно."]
-	quest.6D60CA92B52A7F39.title: "Коктейльная карта"
-	quest.6D7D7C183EE4B2ED.quest_desc: ["Найдите аванпост разбойников."]
-	quest.6D7D7C183EE4B2ED.title: "Разбойничье гнездо"
-	quest.6D82F81CD8EFA44D.quest_desc: ["Победите 10 кадавров."]
-	quest.6D82F81CD8EFA44D.title: "Сухари"
 	quest.6DAA002979789DE9.quest_desc: ["Лук, стак стрел и ведро воды."]
 	quest.6DAA002979789DE9.title: "Собраться на войну"
-	quest.6DE654BD8609A6B1.quest_desc: ["Бирку можно поймать на удочку или выменять у библиотекаря."]
-	quest.6DE654BD8609A6B1.title: "Как тебя зовут"
-	quest.6E18C570A5E165E5.quest_desc: ["Метните трезубец в моба."]
-	quest.6E18C570A5E165E5.title: "Бросок бога"
-	quest.6F0B67F98411AC19.quest_desc: ["Приручите любое животное, например волка костями."]
-	quest.6F0B67F98411AC19.title: "Лучший друг"
 	quest.6F37CAC41594CBA7.quest_desc: ["Два источника в яме 2 на 2 дают бесконечную воду."]
 	quest.6F37CAC41594CBA7.title: "Бесконечный источник"
 	quest.6F8E6E3366E4C5C1.quest_desc: ["Нужно три белых шерсти, по одной с белых овец."]
 	quest.6F8E6E3366E4C5C1.title: "Стрижка под ноль"
-	quest.70A151D605EB884B.quest_desc: ["Заряжается заранее, бьёт сильно."]
-	quest.70A151D605EB884B.title: "Арбалет"
 	quest.70BB95F8EBA8ED43.quest_desc: ["Восемь булыжников. Плавит руду и жарит еду."]
 	quest.70BB95F8EBA8ED43.title: "Жар-печь"
-	quest.7109E41F0312BCA5.quest_desc: ["Оседлайте страйдера с искажённым грибом на удочке."]
-	quest.7109E41F0312BCA5.title: "Лавоход"
 	quest.7125B02C8D2F1DAF.quest_desc: ["Зачаруйте любой предмет."]
 	quest.7125B02C8D2F1DAF.title: "Чародей"
 	quest.713782A30384DE9D.quest_desc: ["Шаблон лежит в сундуках бастионов. Его можно копировать."]
 	quest.713782A30384DE9D.title: "Рецепт из прошлого"
 	quest.7138D232F577C481.quest_desc: ["Накопите стак изумрудов."]
 	quest.7138D232F577C481.title: "Купец первой гильдии"
-	quest.717FB143E2572B5F.quest_desc: ["Железная дверь открывается только сигналом."]
-	quest.717FB143E2572B5F.title: "Без стука не войти"
-	quest.7197A6F6805463E1.quest_desc: ["Кальмары плавают в реках и океанах."]
-	quest.7197A6F6805463E1.title: "Чернильное пятно"
-	quest.71AC531A5FBC05E9.quest_desc: ["Оседлайте свинью и управляйте ею морковкой на удочке."]
-	quest.71AC531A5FBC05E9.title: "Свиное родео"
-	quest.71ADB95F53F3AFFD.quest_desc: ["Пройдите по карте сокровищ из корабля."]
-	quest.71ADB95F53F3AFFD.title: "Сердце моря"
 	quest.71D2AC27F4A12281.quest_desc: ["Поспите в кровати: это пропускает ночь и ставит точку возрождения."]
 	quest.71D2AC27F4A12281.title: "Сладких снов"
 	quest.72C0EE3D43C1D02F.quest_desc: ["Каменная кирка добывает железо. Деревянную можно сжечь."]
 	quest.72C0EE3D43C1D02F.title: "Обновка"
 	quest.72CC768AD63135CB.quest_desc: ["Совершите первую сделку с жителем."]
 	quest.72CC768AD63135CB.title: "Хрмм"
-	quest.73A4B676A7F2828B.quest_desc: ["Нужен светокамень из незера."]
-	quest.73A4B676A7F2828B.title: "Умный дом"
-	quest.741D6FFD87D97339.quest_desc: ["Козёл, врезавшись в твёрдый блок, теряет рог."]
-	quest.741D6FFD87D97339.title: "Боевой рог"
 	quest.742B9C54E4B5EC2B.quest_desc: ["Найдите город и его сундуки."]
 	quest.742B9C54E4B5EC2B.title: "Город Края"
-	quest.74DADB4EE8CB72DF.quest_desc: ["Заберите голову дракона с носа корабля."]
-	quest.74DADB4EE8CB72DF.title: "Трофей"
-	quest.754E3AD36933B195.quest_desc: ["Посетите болото."]
-	quest.754E3AD36933B195.title: "Трясина"
-	quest.7565D93364A256E7.quest_desc: ["Полностью зарядите якорь светокамнем."]
-	quest.7565D93364A256E7.title: "Якорь возрождения"
-	quest.75A4C5DF918C28B3.quest_desc: ["Соберите восемь осколков эха."]
-	quest.75A4C5DF918C28B3.title: "Эхо прошлого"
-	quest.76939020E86561FD.quest_desc: ["Победите иссушителя."]
-	quest.76939020E86561FD.title: "Звезда Незера"
 	quest.7732134052715FBF.quest_desc: ["Бумага и кожа."]
 	quest.7732134052715FBF.title: "Грамотей"
 	quest.77F21877662019EB.quest_desc: ["Три пшеницы в ряд дают буханку."]
 	quest.77F21877662019EB.title: "Хлеб насущный"
-	quest.78648B103A803F6F.quest_desc: ["Поршень, который тянет обратно."]
-	quest.78648B103A803F6F.title: "Липучка"
-	quest.79D0779734D04F7F.quest_desc: ["Восемь досок и алмаз."]
-	quest.79D0779734D04F7F.title: "Меломан"
-	quest.79E530E6A2828DFF.quest_desc: ["Пролевитируйте на 50 блоков вверх."]
-	quest.79E530E6A2828DFF.title: "Отсюда видно всё"
-	quest.7AF585BD2A2AC63D.quest_desc: ["Победите 10 лавовых кубов."]
-	quest.7AF585BD2A2AC63D.title: "Прыгучая лава"
-	quest.7C24EB52C57568E7.quest_desc: ["Найдите камеры испытаний: медь и туф глубоко под землёй."]
-	quest.7C24EB52C57568E7.title: "Испытательные камеры"
-	quest.7C3640078A42AE67.quest_desc: ["Ведро по корове. Молоко снимает все эффекты."]
-	quest.7C3640078A42AE67.title: "Молоко"
-	quest.7C3751C0AE268CE1.quest_desc: ["Пиглины боятся огня душ."]
-	quest.7C3751C0AE268CE1.title: "Синее пламя"
 	quest.7CC44266E58B43DB.quest_desc: ["Одно содержимое в любом месте мира."]
 	quest.7CC44266E58B43DB.title: "Сундук всегда с вами"
-	quest.7D8C47824D9E69B1.quest_desc: ["Бросьте пиглину золото."]
-	quest.7D8C47824D9E69B1.title: "Отвлекающий манёвр"
-	quest.7E15C92963430BE1.quest_desc: ["Слизни водятся на болотах и в особых чанках."]
-	quest.7E15C92963430BE1.title: "Желе"
-	quest.7E52798242A34BA9.quest_desc: ["Золотая морковь нужна для зелий ночного зрения."]
-	quest.7E52798242A34BA9.title: "Кошачье зрение"
-	quest.7ECD1F7A377E2C7F.quest_desc: ["Найдите разрушенный портал."]
-	quest.7ECD1F7A377E2C7F.title: "Кто это построил"
-	quest.7F108D30B0C93AAB.quest_desc: ["Повторители усиливают и задерживают сигнал."]
-	quest.7F108D30B0C93AAB.title: "Задержка"
-	quest.7F284A6D8F403E69.quest_desc: ["Порох и песок. Стройте подальше от дома."]
-	quest.7F284A6D8F403E69.title: "Подрывник"
-	quest.7F2878B9EE00554B.quest_desc: ["Блок под ним меняет инструмент."]
-	quest.7F2878B9EE00554B.title: "Оркестр"
-	quest.7F2ABBD8AA5835ED.quest_desc: ["Соберите горшок из черепков или кирпичей."]
-	quest.7F2ABBD8AA5835ED.title: "Гончар"
-	quest.7FAA6506082D8D21.quest_desc: ["Открывается, даже когда сверху стоит блок."]
-	quest.7FAA6506082D8D21.title: "Бочка"
 	reward_table.08E35F375A3CDE8D.title: "Адский лутбокс"
 	reward_table.0EB164C289E5FFC1.title: "Легендарный лутбокс"
 	reward_table.148D58F2ABC6D8A5.title: "Краевой лутбокс"
