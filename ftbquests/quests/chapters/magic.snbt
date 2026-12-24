@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "magic"
+	group: ""
+	icon: { id: "minecraft:enchanting_table" }
+	id: "1E3F405735D3140F"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["54AC5BB625FB49A5"]
+			icon: { id: "minecraft:diamond" }
+			id: "24B7476CBCCEA873"
+			rewards: [
+				{
+					id: "26070A03E9476555"
+					count: 32
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "2A3247EB57E4E425"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					id: "315DF40D6DD9E42B"
+					advancement: "minecraft:story/mine_diamond"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["24B7476CBCCEA873"]
+			icon: { id: "minecraft:diamond_pickaxe" }
+			id: "4F7C998CE41E6809"
+			rewards: [
+				{
+					id: "3E14084B57B8526B"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "0008ADF139269219"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "53F129F9A881021D"
+					item: { count: 1, id: "minecraft:diamond_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24B7476CBCCEA873"]
+			icon: { id: "minecraft:diamond_sword" }
+			id: "101721D3950838D5"
+			rewards: [
+				{
+					id: "4FB3C31BC5C55D23"
+					count: 16
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					id: "4B0909A3B4F23925"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "10491024C1CE6AC5"
+					item: { count: 1, id: "minecraft:diamond_sword" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24B7476CBCCEA873"]
+			icon: { id: "minecraft:diamond_chestplate" }
+			id: "50BC816BAA64C777"
+			rewards: [
+				{
+					id: "194B5548DA8405D5"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "7181A1D4C824AECF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4CD17EAB7432E66B"
+					advancement: "minecraft:story/shiny_gear"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["239B14E35FDE19D3", "09C1750228677225"]
+			icon: { id: "minecraft:book" }
+			id: "7732134052715FBF"
+			rewards: [
+				{
+					id: "373A6867A112706B"
+					count: 12
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					id: "53B1E7319D0A51ED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "244994198E5D2031"
+					count: 3L
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7732134052715FBF"]
+			icon: { id: "minecraft:bookshelf" }
+			id: "64578CA7851A2A4D"
+			rewards: [
+				{
+					id: "3347BB410CCA5C17"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "0D8B460CDE274CFD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4877F6D31D90B397"
+					count: 15L
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["24B7476CBCCEA873", "388F24E6F505C2E7", "7732134052715FBF"]
+			icon: { id: "minecraft:enchanting_table" }
+			id: "28BD534BB63B3617"
+			rewards: [
+				{
+					id: "47DAE352C2AFB285"
+					count: 16
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+				{
+					id: "7766354B755BF7C3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					id: "2A91B48F284524ED"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["28BD534BB63B3617"]
+			icon: { id: "minecraft:enchanted_book" }
+			id: "7125B02C8D2F1DAF"
+			rewards: [
+				{
+					id: "7BEC8E3349F22B8F"
+					count: 16
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "1345330E5B2F29A7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "03A1C856322323A1"
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7125B02C8D2F1DAF", "64578CA7851A2A4D"]
+			icon: { id: "minecraft:experience_bottle" }
+			id: "0598B14A10386033"
+			rewards: [
+				{
+					id: "3C359CBE9E960979"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "63CE9AE9791B8367"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "668D57044CC46911"
+					stat: "minecraft:enchant_item"
+					type: "stat"
+					value: 10
+				}
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59DA900BD5A2EAD3"]
+			icon: { id: "minecraft:brewing_stand" }
+			id: "142B9FA3B8A66465"
+			rewards: [
+				{
+					id: "61610FFC730F7A97"
+					count: 6
+					item: { count: 1, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+				{
+					id: "4D89BA0A10B8EC7D"
+					count: 6
+					item: { count: 1, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+				{
+					id: "5FC3591B93100711"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0960E43358635D4F"
+					item: { count: 1, id: "minecraft:brewing_stand" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["142B9FA3B8A66465"]
+			icon: { id: "minecraft:potion" }
+			id: "32ABF3A7EAE07769"
+			rewards: [
+				{
+					id: "54907E20266BAADF"
+					count: 8
+					item: { count: 1, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					id: "0A2023C91E07CDB5"
+					count: 8
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "4A9D5FB0AEB1E513"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0BF0A475F60BDB1B"
+					advancement: "minecraft:nether/brew_potion"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["32ABF3A7EAE07769"]
+			icon: { id: "minecraft:magma_cream" }
+			id: "44F89E0945F42AC7"
+			rewards: [
+				{
+					id: "3833526129335BE5"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "5FA85AB7CF58A087"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7460AE8876216445"
+					count: 4L
+					item: { count: 1, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["32ABF3A7EAE07769"]
+			icon: { id: "minecraft:dragon_breath" }
+			id: "6D60CA92B52A7F39"
+			rewards: [
+				{
+					id: "7F23AFEC78C6F899"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "254FDE072CAFB70D"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1B4EF8869DEEFDC1"
+					advancement: "minecraft:nether/all_potions"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6D60CA92B52A7F39", "2DC99C6987378D53"]
+			icon: { id: "minecraft:milk_bucket" }
+			id: "6319D32A1F4D7863"
+			rewards: [
+				{
+					id: "254AA6CCAE0DD4E1"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "007D7C1264D35E5D"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "07DE947AF5FED59D"
+					advancement: "minecraft:nether/all_effects"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4F7C998CE41E6809", "33E5EF7111642075"]
+			icon: { id: "minecraft:ancient_debris" }
+			id: "49DD2307092A0EEB"
+			rewards: [
+				{
+					id: "68385D59AEE8412F"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "63BBAFF872B2BA1D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "393918A455F25C53"
+					count: 4L
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49DD2307092A0EEB", "34801F9B2E89BFE3"]
+			icon: { id: "minecraft:netherite_ingot" }
+			id: "3804426564F032F3"
+			rewards: [
+				{
+					id: "0ABE1AF4B85F28C3"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "6ACAED12A99F2827"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "24A93AEBF8821AD3"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D21DC8AEA60A751"]
+			icon: { id: "minecraft:netherite_upgrade_smithing_template" }
+			id: "713782A30384DE9D"
+			rewards: [
+				{
+					id: "0AF43F30DBE4F74B"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "2E27A763C976B093"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "108FAE9AFF9575CF"
+					item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3804426564F032F3", "713782A30384DE9D"]
+			icon: { id: "minecraft:netherite_chestplate" }
+			id: "5956115B6E215223"
+			rewards: [
+				{
+					id: "05F763154B4B4803"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "568DA903CD3A1A8D"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "539DADF2D5F92C0D"
+					advancement: "minecraft:nether/netherite_armor"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["713782A30384DE9D"]
+			icon: { id: "minecraft:smithing_table" }
+			id: "053F1A232259AC61"
+			rewards: [
+				{
+					id: "4D1F28039D33BBDF"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "2F503507E4213E19"
+					count: 2
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "5BB796AA28C89B21"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "53828AF397BE452F"
+					advancement: "minecraft:adventure/trim_with_any_armor_pattern"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 10.5d
+		}
+	]
+}

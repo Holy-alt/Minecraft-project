@@ -1,0 +1,53 @@
+{
+	icon: { id: "minecraft:shulker_box" }
+	id: "6A5500D07E433777"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 7
+			id: "288F27AAD3CA17DB"
+			item: { count: 1, id: "minecraft:diamond" }
+			weight: 9.0f
+		}
+		{
+			id: "6DCF06D6E26D8D29"
+			item: { count: 1, id: "minecraft:diamond_block" }
+			weight: 4.0f
+		}
+		{
+			count: 5
+			id: "6AC9E452A626A94D"
+			item: { count: 1, id: "minecraft:golden_apple" }
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "2B71639D9D606D79"
+			item: { count: 1, id: "minecraft:ancient_debris" }
+			weight: 5.0f
+		}
+		{
+			count: 48
+			id: "26003F868F9BD74B"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+			weight: 7.0f
+		}
+		{
+			id: "4032CCB196211D01"
+			item: { count: 1, id: "minecraft:totem_of_undying" }
+			weight: 2.0f
+		}
+		{
+			id: "7631A0B57C2D5A63"
+			item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+			weight: 2.0f
+		}
+		{
+			count: 5
+			id: "242C5972A0EE0A49"
+			item: { count: 1, id: "minecraft:emerald_block" }
+			weight: 5.0f
+		}
+	]
+}

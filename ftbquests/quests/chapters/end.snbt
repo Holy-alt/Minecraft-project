@@ -1,0 +1,507 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "end"
+	group: ""
+	icon: { id: "minecraft:dragon_egg" }
+	id: "0B7B2D234C9C9149"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["59DA900BD5A2EAD3"]
+			icon: { id: "minecraft:blaze_powder" }
+			id: "37EAF63E87CD335D"
+			rewards: [
+				{
+					id: "74F1B70E7C0CBD2F"
+					count: 3
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "0DC90594AAAF60FB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4FC294F69130A4A3"
+					count: 12L
+					item: { count: 1, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["37EAF63E87CD335D", "3C514F7C9F2FFC75"]
+			icon: { id: "minecraft:ender_eye" }
+			id: "17DE07F8FE316E71"
+			rewards: [
+				{
+					id: "2C1D273832338FFF"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "78532612F8594253"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6EE0FB97009D7BC1"
+					count: 12L
+					item: { count: 1, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["17DE07F8FE316E71"]
+			icon: { id: "minecraft:end_portal_frame" }
+			id: "54C7F812E7D9862D"
+			rewards: [
+				{
+					id: "452976EEE89F0515"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "320002C5B36A46AF"
+					count: 32
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "2FCB91F55C778C27"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "505CAAE628DE9233"
+					advancement: "minecraft:story/follow_ender_eye"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["54C7F812E7D9862D"]
+			icon: { id: "minecraft:bow" }
+			id: "6DAA002979789DE9"
+			rewards: [
+				{
+					id: "12A8B57C285E7EC7"
+					count: 4
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "7AA3B60782C3A54D"
+					count: 4
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "6C701D95723D61DD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6E085D88D205456B"
+					item: { count: 1, id: "minecraft:bow" }
+					type: "item"
+				}
+				{
+					id: "28C50F9C22FD215B"
+					count: 64L
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "4A5EC8B844EAE8C9"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6DAA002979789DE9", "50BC816BAA64C777"]
+			icon: { id: "minecraft:end_stone" }
+			id: "30BEB7E4683F8337"
+			rewards: [
+				{
+					id: "00A81786C7786703"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "385372CDE3DB62C5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69534B3C827A4725"
+					advancement: "minecraft:story/enter_the_end"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["30BEB7E4683F8337"]
+			icon: { id: "minecraft:dragon_head" }
+			id: "654B6D2A6290DFBF"
+			rewards: [
+				{
+					id: "7B52D4E5F83DCA71"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "1AAA9E6749A8CD09"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "56744D886B300E25"
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 12.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["654B6D2A6290DFBF"]
+			icon: { id: "minecraft:dragon_breath" }
+			id: "659E806A11B46147"
+			rewards: [
+				{
+					id: "421DEE05BA54B263"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "43E9C7B6577CFCCB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "79AB240E06C422E3"
+					advancement: "minecraft:end/dragon_breath"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["654B6D2A6290DFBF"]
+			icon: { id: "minecraft:ender_pearl" }
+			id: "1AC08504CDBFEDB7"
+			rewards: [
+				{
+					id: "6F6233682B9E73E1"
+					count: 16
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "5F23B3B4757158D1"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "067EBFD25114660B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3EA95455D8BDC2C1"
+					advancement: "minecraft:end/enter_end_gateway"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 3.375d
+		}
+		{
+			dependencies: ["1AC08504CDBFEDB7"]
+			icon: { id: "minecraft:purpur_block" }
+			id: "742B9C54E4B5EC2B"
+			rewards: [
+				{
+					id: "0523A9C0CC121CF1"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "6FC3C0264E3D4C05"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6821047135E50037"
+					structure: "minecraft:end_city"
+					type: "structure"
+				}
+			]
+			x: 17.5d
+			y: 3.375d
+		}
+		{
+			dependencies: ["742B9C54E4B5EC2B"]
+			icon: { id: "minecraft:shulker_shell" }
+			id: "004F62DD530B9BBD"
+			rewards: [
+				{
+					id: "4A902DF4CF340D43"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "6EBF6DD2041FA625"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7C4844859CDAD3F9"
+					count: 2L
+					item: { count: 1, id: "minecraft:shulker_shell" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["004F62DD530B9BBD", "2AB304D2BFFA6AB3"]
+			icon: { id: "minecraft:shulker_box" }
+			id: "40ECBD0B1200BC9F"
+			rewards: [
+				{
+					id: "2C2B423A0C5D6C77"
+					count: 2
+					item: { count: 1, id: "minecraft:shulker_shell" }
+					type: "item"
+				}
+				{
+					id: "4AB8FE15B78F1081"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1ABEDAB83C0E4E57"
+					item: { count: 1, id: "minecraft:shulker_box" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["742B9C54E4B5EC2B"]
+			icon: { id: "minecraft:elytra" }
+			id: "07CC15E62D8734DB"
+			rewards: [
+				{
+					id: "75087900F4845F77"
+					count: 64
+					item: { count: 1, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+				{
+					id: "2ECEF1457224C7A3"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "0AB9264F0496903B"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "728206FDB0393581"
+					advancement: "minecraft:end/elytra"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["07CC15E62D8734DB", "06ED93E4A8294777"]
+			icon: { id: "minecraft:firework_rocket" }
+			id: "1D6FD8F6A0632605"
+			rewards: [
+				{
+					id: "56D387C90F43006F"
+					count: 32
+					item: { count: 1, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					id: "53661C7DA9A81061"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "54295289CC8C0429"
+					count: 32L
+					item: { count: 1, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["004F62DD530B9BBD"]
+			icon: { id: "minecraft:chorus_fruit" }
+			id: "79E530E6A2828DFF"
+			rewards: [
+				{
+					id: "192B5D1B36DB903F"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "581436E276BB3261"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5E5E3AC2A275B6F3"
+					advancement: "minecraft:end/levitate"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["654B6D2A6290DFBF", "10AE310D0657D901"]
+			icon: { id: "minecraft:end_crystal" }
+			id: "5B966820832A79AB"
+			rewards: [
+				{
+					id: "3DC7427C5B60E60D"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "7F9F1F1D84120F7D"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "00F19B5B92F4801F"
+					advancement: "minecraft:end/respawn_dragon"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["654B6D2A6290DFBF"]
+			icon: { id: "minecraft:dragon_egg" }
+			id: "2AEC7329E505FD0D"
+			rewards: [
+				{
+					id: "35A5C17853ADE93F"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "4595440B915F5F57"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "2A0FC54A02DC4B37"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "4FAC17AADCB25C35"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "24F153087ECFA8B5"
+					advancement: "minecraft:end/dragon_egg"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 7.5d
+		}
+	]
+}

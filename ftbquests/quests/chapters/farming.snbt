@@ -1,0 +1,597 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farming"
+	group: ""
+	icon: { id: "minecraft:bread" }
+	id: "355E4A964218121F"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["20009632806FC597"]
+			icon: { id: "minecraft:wheat_seeds" }
+			id: "5F333DEAF15F3143"
+			rewards: [
+				{
+					id: "72999486AD9F714F"
+					count: 8
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "430D161D4902D6CB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "43E000F12B9876BF"
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5F333DEAF15F3143", "0E2246F77B1B1B06"]
+			icon: { id: "minecraft:stone_hoe" }
+			id: "2B45FC62C402345F"
+			rewards: [
+				{
+					id: "3F1A7335AEAF2795"
+					count: 8
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "5AD0EFA965A68F19"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3A4197E659FA1E07"
+					item: { count: 1, id: "minecraft:stone_hoe" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2B45FC62C402345F"]
+			icon: { id: "minecraft:wheat" }
+			id: "2B5E9877A8714701"
+			rewards: [
+				{
+					id: "7EA65F257CA4848B"
+					count: 8
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "2A2CEE13ABEF3005"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "57EE9007AC2F8895"
+					advancement: "minecraft:husbandry/plant_seed"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:bread" }
+			id: "77F21877662019EB"
+			rewards: [
+				{
+					id: "2EC3222EC08AC363"
+					count: 9
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "5217F71D8481C92B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2EEBAB8DAB713329"
+					count: 3L
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:carrot" }
+			id: "3C4A7CA8BF9ACFB9"
+			rewards: [
+				{
+					id: "07E7062D1CD965C7"
+					count: 8
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					id: "00C3C91F30D019C7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1E161DDED728A6FD"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:potato" }
+			id: "3B8984C96D371E31"
+			rewards: [
+				{
+					id: "0359C0A24CFDA819"
+					count: 16
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					id: "193D73F30D9B73CD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "30596291093C8ACB"
+					count: 8L
+					item: { count: 1, id: "minecraft:baked_potato" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:beetroot_soup" }
+			id: "1BD49E36BBA11F63"
+			rewards: [
+				{
+					id: "6644EDF83884EE37"
+					count: 8
+					item: { count: 1, id: "minecraft:beetroot_seeds" }
+					type: "item"
+				}
+				{
+					id: "11C4C7EAA2981F79"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "6FF01978ED678F49"
+					item: { count: 1, id: "minecraft:beetroot_soup" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:sugar_cane" }
+			id: "4E0E64C783B68771"
+			rewards: [
+				{
+					id: "59EB701CAC898897"
+					count: 8
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "042A2459A0C59AEB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5251A4707991FB61"
+					count: 8L
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4E0E64C783B68771"]
+			icon: { id: "minecraft:paper" }
+			id: "239B14E35FDE19D3"
+			rewards: [
+				{
+					id: "4F05D967B32C525D"
+					count: 3
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "59E15CC73D2D2FCD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "62C4317F1BB4128D"
+					count: 16L
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4E0E64C783B68771"]
+			icon: { id: "minecraft:cake" }
+			id: "6055033058A93E1F"
+			rewards: [
+				{
+					id: "7DF4E3231C06B04F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "36DFEB64B445C87B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "488C98727341F23B"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2B45FC62C402345F"]
+			icon: { id: "minecraft:carved_pumpkin" }
+			id: "49CC2C1D1BB4EB4F"
+			rewards: [
+				{
+					id: "1658C1FC3602CF67"
+					count: 4
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					id: "070E5305F3012741"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4EDD3718598EA7ED"
+					item: { count: 1, id: "minecraft:carved_pumpkin" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["49CC2C1D1BB4EB4F"]
+			icon: { id: "minecraft:pumpkin_pie" }
+			id: "5CCABD161A5ADE01"
+			rewards: [
+				{
+					id: "548458EC8C82B1A5"
+					count: 8
+					item: { count: 1, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					id: "3D70E5703B48DB93"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7A8E0D01ED4BDB41"
+					count: 4L
+					item: { count: 1, id: "minecraft:pumpkin_pie" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["70BB95F8EBA8ED43", "110BD02248AD929B"]
+			icon: { id: "minecraft:cooked_beef" }
+			id: "3CD6030BD3C1F953"
+			rewards: [
+				{
+					id: "79232371CA67D853"
+					count: 4
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "71D4090C3BA7295F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1267435E8AA12509"
+					count: 16L
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:composter" }
+			id: "28CC6649BE2EA50D"
+			rewards: [
+				{
+					id: "6C2E6BEEDE5624C9"
+					count: 16
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "256B8A2549C288C3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "60B89B2A3A7EFEFB"
+					item: { count: 1, id: "minecraft:composter" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2F01ED44E0666ECF"]
+			icon: { id: "minecraft:honey_bottle" }
+			id: "3416ABE70492DE1F"
+			rewards: [
+				{
+					id: "695F189A58736ACB"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "68DE3BFEE97B371F"
+					count: 3
+					item: { count: 1, id: "minecraft:honeycomb" }
+					type: "item"
+				}
+				{
+					id: "41C4430F5FA7A443"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3E8B7502EA85BC95"
+					advancement: "minecraft:husbandry/safely_harvest_honey"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["20009632806FC597"]
+			icon: { id: "minecraft:fishing_rod" }
+			id: "27C3FC90F59AB24D"
+			rewards: [
+				{
+					id: "58B349888C55E2FD"
+					count: 4
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+				{
+					id: "3864133057DED4FF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0E3E2EB3C2E91261"
+					item: { count: 1, id: "minecraft:fishing_rod" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["27C3FC90F59AB24D"]
+			icon: { id: "minecraft:cod" }
+			id: "6BDD560A632790C9"
+			rewards: [
+				{
+					id: "094AED520597739D"
+					count: 6
+					item: { count: 1, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+				{
+					id: "2A1BE2355352016F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3D12BC92379FEB6F"
+					advancement: "minecraft:husbandry/fishy_business"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["6BDD560A632790C9"]
+			icon: { id: "minecraft:pufferfish" }
+			id: "184C0FDFFF8D7DAB"
+			rewards: [
+				{
+					id: "0B593C17B9D0561B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1171E01B86628E45"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "20061ABFDB5E0529"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 30
+				}
+			]
+			x: 5.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["34801F9B2E89BFE3", "048D565937969903"]
+			icon: { id: "minecraft:golden_apple" }
+			id: "2C54C922BCF7EE1B"
+			rewards: [
+				{
+					id: "0DCCC9626588FD7F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "1289C4E9B8FBD6DB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "185B00AF1F9017DF"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["6055033058A93E1F", "5CCABD161A5ADE01", "1BD49E36BBA11F63", "2C54C922BCF7EE1B"]
+			icon: { id: "minecraft:enchanted_golden_apple" }
+			id: "5BFB0DD3A5C81693"
+			rewards: [
+				{
+					id: "6E63E4E77F03F13D"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "1DB9D4532A5DF0A7"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5D891EF26D748EA1"
+					advancement: "minecraft:husbandry/balanced_diet"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 12.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3804426564F032F3"]
+			icon: { id: "minecraft:netherite_hoe" }
+			id: "1D056D1B731EFEC7"
+			rewards: [
+				{
+					id: "1856DE92586D6607"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "09A9EA2C5FA578BD"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "786C7E53A04CE0B7"
+					advancement: "minecraft:husbandry/obtain_netherite_hoe"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+	]
+}

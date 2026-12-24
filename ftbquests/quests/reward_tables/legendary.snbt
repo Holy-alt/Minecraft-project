@@ -1,0 +1,52 @@
+{
+	icon: { id: "minecraft:beacon" }
+	id: "0EB164C289E5FFC1"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 2
+			id: "0070CC3ADCFB2CC7"
+			item: { count: 1, id: "minecraft:netherite_ingot" }
+			weight: 6.0f
+		}
+		{
+			count: 3
+			id: "38DDE637CA77F2B7"
+			item: { count: 1, id: "minecraft:diamond_block" }
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "6D044F56F7D585B9"
+			item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+			weight: 7.0f
+		}
+		{
+			id: "3BC7B1200B20CA91"
+			item: { count: 1, id: "minecraft:totem_of_undying" }
+			weight: 6.0f
+		}
+		{
+			id: "2DEB11AB0A5078D5"
+			item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+			weight: 4.0f
+		}
+		{
+			count: 64
+			id: "4CFFDA5833AF03D1"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+			weight: 6.0f
+		}
+		{
+			id: "4903DCFCA6394E77"
+			item: { count: 1, id: "minecraft:shulker_box" }
+			weight: 4.0f
+		}
+		{
+			id: "774C883D163E69B3"
+			item: { count: 1, id: "minecraft:nether_star" }
+			weight: 2.0f
+		}
+	]
+}

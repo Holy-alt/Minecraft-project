@@ -1,0 +1,480 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "animals"
+	group: ""
+	icon: { id: "minecraft:lead" }
+	id: "01A54B25CD73F601"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B5E9877A8714701"]
+			icon: { id: "minecraft:wheat" }
+			id: "177DA6D727C28F91"
+			rewards: [
+				{
+					id: "5665EBE34035844B"
+					count: 12
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "115F1594E4BB4FC1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5D68466181D505F1"
+					advancement: "minecraft:husbandry/breed_an_animal"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["177DA6D727C28F91"]
+			icon: { id: "minecraft:leather" }
+			id: "09C1750228677225"
+			rewards: [
+				{
+					id: "1B6A554585DBA075"
+					count: 4
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "63302CD0CAC8EDBB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1DC607FD3DD0C1FB"
+					count: 8L
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["177DA6D727C28F91"]
+			icon: { id: "minecraft:egg" }
+			id: "0EA674BAF90208BB"
+			rewards: [
+				{
+					id: "68249155DA9EE5D9"
+					count: 16
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "595829DD523387F5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "77F455EC386B8A4D"
+					count: 8L
+					item: { count: 1, id: "minecraft:egg" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0EA674BAF90208BB"]
+			icon: { id: "minecraft:feather" }
+			id: "2DD28D197F59E8FB"
+			rewards: [
+				{
+					id: "63DEA0CB95202F87"
+					count: 8
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					id: "158997E5507706EF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "45EE2CDFBC6295AD"
+					count: 16L
+					item: { count: 1, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["177DA6D727C28F91", "45BAB3F4F9E1C83F"]
+			icon: { id: "minecraft:milk_bucket" }
+			id: "7C3640078A42AE67"
+			rewards: [
+				{
+					id: "15FE81A4F03D0E1D"
+					count: 16
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "7B6DED0D9CA699F5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "18AAEB7E13476577"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6D05186C665BB11F"]
+			icon: { id: "minecraft:bone" }
+			id: "6F0B67F98411AC19"
+			rewards: [
+				{
+					id: "1F285B293E30F13B"
+					count: 16
+					item: { count: 1, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					id: "1AE0CF5A9576975D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6F1D2499B94608D1"
+					advancement: "minecraft:husbandry/tame_an_animal"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["6F0B67F98411AC19"]
+			icon: { id: "minecraft:saddle" }
+			id: "4EBB5AE75A33B33D"
+			rewards: [
+				{
+					id: "4A8C5733128DDC51"
+					count: 4
+					item: { count: 1, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					id: "18F62FF6256BE2F7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "471318AE7CCFB5B1"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F0B67F98411AC19"]
+			icon: { id: "minecraft:name_tag" }
+			id: "6DE654BD8609A6B1"
+			rewards: [
+				{
+					id: "57933674776B630F"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+				{
+					id: "05C29DA2418A464D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0B455F16183C89A7"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6F0B67F98411AC19"]
+			icon: { id: "minecraft:cod" }
+			id: "4FE6C1CC8BFC7595"
+			rewards: [
+				{
+					id: "0FBB66C108097D81"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "35BA28309DAD46DD"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "10AD4A37F72D347F"
+					advancement: "minecraft:husbandry/complete_catalogue"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["6F0B67F98411AC19"]
+			icon: { id: "minecraft:wolf_armor" }
+			id: "2040758B56B08261"
+			rewards: [
+				{
+					id: "0D3CCFF232AED72B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "623B4C19D4039287"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7686723499B35405"
+					item: { count: 1, id: "minecraft:wolf_armor" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3DB2937CFB46B93D", "2DD28D197F59E8FB"]
+			icon: { id: "minecraft:brush" }
+			id: "0ED5E4AF5C5A43EB"
+			rewards: [
+				{
+					id: "31C6ECB7811AC09F"
+					count: 6
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "03670C194990DA75"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "035D2DAF924D5D77"
+					item: { count: 1, id: "minecraft:brush" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["177DA6D727C28F91"]
+			icon: { id: "minecraft:golden_carrot" }
+			id: "596BF5A90659FD6D"
+			rewards: [
+				{
+					id: "2C3EB223B9D94571"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "7B62D3F79DBEE8C9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "141D0BD64A6D608D"
+					advancement: "minecraft:husbandry/bred_all_animals"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6F37CAC41594CBA7"]
+			icon: { id: "minecraft:axolotl_bucket" }
+			id: "6647528192E94B85"
+			rewards: [
+				{
+					id: "5D77FD18E3512AE1"
+					item: { count: 1, id: "minecraft:tropical_fish_bucket" }
+					type: "item"
+				}
+				{
+					id: "564F076D433F3161"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0CD0A4564F115349"
+					advancement: "minecraft:husbandry/axolotl_in_a_bucket"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6F37CAC41594CBA7"]
+			icon: { id: "minecraft:tadpole_bucket" }
+			id: "67A58229CCCDF05B"
+			rewards: [
+				{
+					id: "6AE16D48FBB38469"
+					count: 8
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					id: "3A9A7C320C39A635"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0A4A8E52E099C32B"
+					advancement: "minecraft:husbandry/tadpole_in_a_bucket"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["67A58229CCCDF05B", "33E5EF7111642075"]
+			icon: { id: "minecraft:ochre_froglight" }
+			id: "4468E947F89A1995"
+			rewards: [
+				{
+					id: "7B6D4468B4297D79"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "441139BA45151B01"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2F788307BB6875C7"
+					advancement: "minecraft:husbandry/froglights"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6D7D7C183EE4B2ED"]
+			icon: { id: "minecraft:amethyst_shard" }
+			id: "5F653B5D0B2E9025"
+			rewards: [
+				{
+					id: "78F15C883019EACD"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "5FDBAC3239E8BC1B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0E473F2E1FEB43E9"
+					advancement: "minecraft:husbandry/allay_deliver_item_to_player"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["0ED5E4AF5C5A43EB", "414E0F7662DBDA47"]
+			icon: { id: "minecraft:sniffer_egg" }
+			id: "24F8994CB9E4FF91"
+			rewards: [
+				{
+					id: "689420FA44B9908F"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "23487BE23C7079BB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "30791CF6D64EF0F7"
+					item: { count: 1, id: "minecraft:sniffer_egg" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+	]
+}

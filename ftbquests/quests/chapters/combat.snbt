@@ -1,0 +1,566 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "combat"
+	group: ""
+	icon: { id: "minecraft:bow" }
+	id: "44CF9FA3CA0F7B99"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["110BD02248AD929B"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "145A933B01281BB3"
+			rewards: [
+				{
+					id: "342CAA20CE168013"
+					count: 5
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					id: "21C9D528B3E7CA5B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5BB9EC5FA9EDAE15"
+					advancement: "minecraft:adventure/kill_a_mob"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["145A933B01281BB3"]
+			icon: { id: "minecraft:zombie_head" }
+			id: "0069EB16854E5927"
+			rewards: [
+				{
+					id: "0386364A116EFC31"
+					count: 5
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "1544B783A47A2109"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "77C2F3C2019C7C4B"
+					entity: "minecraft:zombie"
+					type: "kill"
+					value: 25L
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["145A933B01281BB3"]
+			icon: { id: "minecraft:bone" }
+			id: "238283659E27D433"
+			rewards: [
+				{
+					id: "16EE5A39FDD9401D"
+					count: 24
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "22A228AA5CB36B49"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4B180CA7239B3CB9"
+					entity: "minecraft:skeleton"
+					type: "kill"
+					value: 20L
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["145A933B01281BB3"]
+			icon: { id: "minecraft:spider_eye" }
+			id: "1682D36B40A17F9D"
+			rewards: [
+				{
+					id: "5D2BC56E277EA465"
+					count: 16
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+				{
+					id: "0D9960BAD1DEEE49"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5416DD2A08B17FC9"
+					entity: "minecraft:spider"
+					type: "kill"
+					value: 20L
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["643807A83DC83D2B"]
+			icon: { id: "minecraft:gunpowder" }
+			id: "06ED93E4A8294777"
+			rewards: [
+				{
+					id: "2E76203AF06EF675"
+					count: 12
+					item: { count: 1, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					id: "7A3E7B44CB0ACC29"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "012793F21ACE10BB"
+					entity: "minecraft:creeper"
+					type: "kill"
+					value: 15L
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["06ED93E4A8294777"]
+			icon: { id: "minecraft:tnt" }
+			id: "7F284A6D8F403E69"
+			rewards: [
+				{
+					id: "08C5D3A985470C29"
+					count: 32
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					id: "43CC8DA28F951741"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0193A0424F670749"
+					count: 4L
+					item: { count: 1, id: "minecraft:tnt" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["1682D36B40A17F9D"]
+			icon: { id: "minecraft:bow" }
+			id: "10C446A70FEAD0DF"
+			rewards: [
+				{
+					id: "02A3A618A3738B13"
+					count: 24
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "433818F35AC2716F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2CCA3013A5639759"
+					item: { count: 1, id: "minecraft:bow" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["10C446A70FEAD0DF"]
+			icon: { id: "minecraft:arrow" }
+			id: "12D8CD6AAEFA6547"
+			rewards: [
+				{
+					id: "118878CE28BC9D13"
+					count: 16
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "6AAA3FE8B0B27D8F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5767FBB0C218E1E9"
+					advancement: "minecraft:adventure/shoot_arrow"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["12D8CD6AAEFA6547"]
+			icon: { id: "minecraft:spectral_arrow" }
+			id: "2C5C61CF31B1B517"
+			rewards: [
+				{
+					id: "29D6BCA68B93F297"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "339DEED8B1986EBF"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "37270214B71ECEED"
+					advancement: "minecraft:adventure/sniper_duel"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["145A933B01281BB3", "51A46E3075F2A2AB"]
+			icon: { id: "minecraft:ender_pearl" }
+			id: "3C514F7C9F2FFC75"
+			rewards: [
+				{
+					id: "06FDFF669EF58E21"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "053DC23F226C04D9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4A3D743F389D2BC5"
+					count: 12L
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["145A933B01281BB3"]
+			icon: { id: "minecraft:slime_ball" }
+			id: "7E15C92963430BE1"
+			rewards: [
+				{
+					id: "606E7AD12EBCE4E7"
+					count: 2
+					item: { count: 1, id: "minecraft:slime_block" }
+					type: "item"
+				}
+				{
+					id: "0ABB3413A5733CC1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "42E1E174337E165F"
+					count: 16L
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["71D2AC27F4A12281"]
+			icon: { id: "minecraft:phantom_membrane" }
+			id: "3A3542CEA4552E35"
+			rewards: [
+				{
+					id: "031E41BE3916A04F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "71F0A114B3CB0FEB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7ACEE070FD3560FB"
+					item: { count: 1, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["145A933B01281BB3", "67EF4376E0F80CC5"]
+			icon: { id: "minecraft:mossy_cobblestone" }
+			id: "7C24EB52C57568E7"
+			rewards: [
+				{
+					id: "2F5F47E46D525759"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "196F15A1089F653B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0B918CFE7EDDA70D"
+					structure: "minecraft:trial_chambers"
+					type: "structure"
+				}
+			]
+			x: 2.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7C24EB52C57568E7"]
+			icon: { id: "minecraft:trial_key" }
+			id: "139001159C4A5657"
+			rewards: [
+				{
+					id: "62ABADD302BF0537"
+					count: 16
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "69402F34CA0235CD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "515F331D08D6AE4F"
+					item: { count: 1, id: "minecraft:trial_key" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["139001159C4A5657"]
+			icon: { id: "minecraft:vault" }
+			id: "65DA106493D9E505"
+			rewards: [
+				{
+					id: "45EE47A6BB13AAC9"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "173A3C96140EEC77"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5A6838467A9AC4FD"
+					advancement: "minecraft:adventure/under_lock_and_key"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7C24EB52C57568E7"]
+			icon: { id: "minecraft:wind_charge" }
+			id: "6AF9D3095C550431"
+			rewards: [
+				{
+					id: "43048E5B4792950B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "587D1FCCAC3BEECB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4697AC7765B1D8AB"
+					item: { count: 1, id: "minecraft:breeze_rod" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["65DA106493D9E505"]
+			icon: { id: "minecraft:heavy_core" }
+			id: "2331E2BE5959AB43"
+			rewards: [
+				{
+					id: "0F70201BABCA87E3"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "5D87D217B6373DE5"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3F74A7F40CB30B6D"
+					item: { count: 1, id: "minecraft:heavy_core" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2331E2BE5959AB43", "6AF9D3095C550431"]
+			icon: { id: "minecraft:mace" }
+			id: "4D520C19BDB0FBA9"
+			rewards: [
+				{
+					id: "0D496249BA692939"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "6956F8D71363E6AD"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3A3D4D9EFD7625E5"
+					item: { count: 1, id: "minecraft:mace" }
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0069EB16854E5927", "238283659E27D433", "1682D36B40A17F9D", "06ED93E4A8294777"]
+			icon: { id: "minecraft:diamond_sword" }
+			id: "2E3D5D7292A3DE69"
+			rewards: [
+				{
+					id: "7D6D918262200973"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "49B5D6249CEA6081"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "75C7603708DEC117"
+					advancement: "minecraft:adventure/kill_all_mobs"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["657385DD8866561D"]
+			icon: { id: "minecraft:sculk_catalyst" }
+			id: "64DBA96E86468FA3"
+			rewards: [
+				{
+					id: "2D54E964FDF13EFB"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "0A9B492CD486B9F9"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6977AD40A0158D11"
+					entity: "minecraft:warden"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+	]
+}

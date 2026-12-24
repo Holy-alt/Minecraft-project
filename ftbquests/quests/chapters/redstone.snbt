@@ -1,0 +1,373 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "redstone"
+	group: ""
+	icon: { id: "minecraft:piston" }
+	id: "0A90AC7917FA3E87"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6C70FC14E1A5F241"]
+			icon: { id: "minecraft:redstone_torch" }
+			id: "682F20460AED7935"
+			rewards: [
+				{
+					id: "7FFD3A49E4A4FA83"
+					count: 16
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "7905A99243BBF465"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3BC74586071E41F9"
+					item: { count: 1, id: "minecraft:redstone_torch" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["682F20460AED7935"]
+			icon: { id: "minecraft:lever" }
+			id: "04989E5300783265"
+			rewards: [
+				{
+					id: "556894EBEEC1AFAF"
+					count: 2
+					item: { count: 1, id: "minecraft:repeater" }
+					type: "item"
+				}
+				{
+					id: "0748D880E9909B81"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "46E653872978DBBB"
+					item: { count: 1, id: "minecraft:lever" }
+					type: "item"
+				}
+				{
+					id: "2287EEFCF845CC5B"
+					item: { count: 1, id: "minecraft:stone_button" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["682F20460AED7935"]
+			icon: { id: "minecraft:piston" }
+			id: "5D79CDCF9579E1BF"
+			rewards: [
+				{
+					id: "6E5FF4295D844609"
+					count: 2
+					item: { count: 1, id: "minecraft:piston" }
+					type: "item"
+				}
+				{
+					id: "4D6F32B5AAB42F81"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1D56766437C70769"
+					item: { count: 1, id: "minecraft:piston" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5D79CDCF9579E1BF", "7E15C92963430BE1"]
+			icon: { id: "minecraft:sticky_piston" }
+			id: "78648B103A803F6F"
+			rewards: [
+				{
+					id: "503C475EEE9BA471"
+					count: 6
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					id: "77887E605575948D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "60EF1CB31D13FF0B"
+					item: { count: 1, id: "minecraft:sticky_piston" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["04989E5300783265"]
+			icon: { id: "minecraft:repeater" }
+			id: "7F108D30B0C93AAB"
+			rewards: [
+				{
+					id: "66A80335E790358B"
+					count: 24
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "3435C74904A01FFB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1A4EFE17013C8E1D"
+					count: 4L
+					item: { count: 1, id: "minecraft:repeater" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D79CDCF9579E1BF"]
+			icon: { id: "minecraft:observer" }
+			id: "22F368CDA4224269"
+			rewards: [
+				{
+					id: "7A74C304F8708849"
+					count: 16
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "779268A53B05812F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5AA4BDBED1383111"
+					item: { count: 1, id: "minecraft:observer" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7F108D30B0C93AAB"]
+			icon: { id: "minecraft:comparator" }
+			id: "593772450DC03397"
+			rewards: [
+				{
+					id: "2E423F97DFE99ABB"
+					count: 12
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "32263447D3EBC1E5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6036A111DBD55AB5"
+					item: { count: 1, id: "minecraft:comparator" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AB304D2BFFA6AB3", "36D5D76701183427"]
+			icon: { id: "minecraft:hopper" }
+			id: "2879ECFDDEF992B5"
+			rewards: [
+				{
+					id: "25ACB063581B6EAB"
+					count: 4
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					id: "79F517273174440B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "67D0C9F22A3CCE0B"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["10C446A70FEAD0DF", "682F20460AED7935"]
+			icon: { id: "minecraft:dispenser" }
+			id: "25C267578BBC9731"
+			rewards: [
+				{
+					id: "6F44527A9899F063"
+					count: 32
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "6F0BCAD79C6A89E3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "598C0E660B4E56A7"
+					item: { count: 1, id: "minecraft:dispenser" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["682F20460AED7935"]
+			icon: { id: "minecraft:dropper" }
+			id: "448CB9C064C56C5B"
+			rewards: [
+				{
+					id: "4C27C02F15A39A37"
+					count: 12
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "3377DFB8426E97BF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "62BAE032A62D875B"
+					item: { count: 1, id: "minecraft:dropper" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["448CB9C064C56C5B", "36D5D76701183427"]
+			icon: { id: "minecraft:crafter" }
+			id: "090565122ACBF65F"
+			rewards: [
+				{
+					id: "68A678276E8975B7"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "0EA789E54BFFE4A3"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1CDC10893AF0D321"
+					item: { count: 1, id: "minecraft:crafter" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1733BD2491CE04BD", "6C70FC14E1A5F241", "34801F9B2E89BFE3"]
+			icon: { id: "minecraft:powered_rail" }
+			id: "5B58E3DA6F2D8443"
+			rewards: [
+				{
+					id: "343928CBD87D0A87"
+					count: 64
+					item: { count: 1, id: "minecraft:rail" }
+					type: "item"
+				}
+				{
+					id: "26F5B8899486FDA7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1854B05FC59720ED"
+					count: 16L
+					item: { count: 1, id: "minecraft:powered_rail" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["04989E5300783265"]
+			icon: { id: "minecraft:redstone_lamp" }
+			id: "73A4B676A7F2828B"
+			rewards: [
+				{
+					id: "205FD7086D10B02D"
+					count: 4
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					id: "7800316127CA6A17"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5A8AE5769008645B"
+					count: 4L
+					item: { count: 1, id: "minecraft:redstone_lamp" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+	]
+}

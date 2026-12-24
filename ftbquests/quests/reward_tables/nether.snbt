@@ -1,0 +1,55 @@
+{
+	icon: { id: "minecraft:blackstone" }
+	id: "08E35F375A3CDE8D"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 12
+			id: "2B5DAFCB20DF23B9"
+			item: { count: 1, id: "minecraft:gold_ingot" }
+			weight: 10.0f
+		}
+		{
+			count: 32
+			id: "32171E8674CFCB8D"
+			item: { count: 1, id: "minecraft:quartz" }
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "75B1BC5726D953FD"
+			item: { count: 1, id: "minecraft:golden_apple" }
+			weight: 6.0f
+		}
+		{
+			count: 12
+			id: "36C541C944B61303"
+			item: { count: 1, id: "minecraft:obsidian" }
+			weight: 6.0f
+		}
+		{
+			count: 4
+			id: "428CE4714390ADDF"
+			item: { count: 1, id: "minecraft:blaze_rod" }
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "5D6FF7D1F3F31BFD"
+			item: { count: 1, id: "minecraft:magma_cream" }
+			weight: 5.0f
+		}
+		{
+			id: "04635A3C0B8BB277"
+			item: { count: 1, id: "minecraft:ancient_debris" }
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "4927745E2988201B"
+			item: { count: 1, id: "minecraft:glowstone" }
+			weight: 6.0f
+		}
+	]
+}
