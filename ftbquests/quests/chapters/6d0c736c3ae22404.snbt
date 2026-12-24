@@ -116,9 +116,9 @@
 			tasks: [
 				{
 					id: "7BEE8B515F2488D7"
-					advancement: "minecraft:story/mine_stone"
-					criterion: ""
-					type: "advancement"
+					count: 8L
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -205,9 +205,8 @@
 			tasks: [
 				{
 					id: "381E4F59E67CCC23"
-					advancement: "minecraft:story/smelt_iron"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -235,9 +234,8 @@
 			tasks: [
 				{
 					id: "0349410B745FD065"
-					advancement: "minecraft:story/iron_tools"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
 				}
 			]
 			x: 14.0d
@@ -265,9 +263,8 @@
 			tasks: [
 				{
 					id: "315DF40D6DD9E42B"
-					advancement: "minecraft:story/mine_diamond"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
 				}
 			]
 			x: 16.0d
@@ -328,9 +325,8 @@
 			tasks: [
 				{
 					id: "7608369413FC51D7"
-					advancement: "minecraft:story/enter_the_nether"
-					criterion: ""
-					type: "advancement"
+					dimension: "minecraft:the_nether"
+					type: "dimension"
 				}
 			]
 			x: 20.0d
@@ -391,9 +387,8 @@
 			tasks: [
 				{
 					id: "0AE4C6E8064A5215"
-					advancement: "minecraft:nether/obtain_blaze_rod"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:blaze_rod" }
+					type: "item"
 				}
 			]
 			x: 24.0d
@@ -485,9 +480,8 @@
 			tasks: [
 				{
 					id: "505CAAE628DE9233"
-					advancement: "minecraft:story/follow_ender_eye"
-					criterion: ""
-					type: "advancement"
+					structure: "minecraft:stronghold"
+					type: "structure"
 				}
 			]
 			x: 30.0d
@@ -514,9 +508,8 @@
 			tasks: [
 				{
 					id: "69534B3C827A4725"
-					advancement: "minecraft:story/enter_the_end"
-					criterion: ""
-					type: "advancement"
+					dimension: "minecraft:the_end"
+					type: "dimension"
 				}
 			]
 			x: 32.0d
@@ -543,9 +536,9 @@
 			tasks: [
 				{
 					id: "56744D886B300E25"
-					advancement: "minecraft:end/kill_dragon"
-					criterion: ""
-					type: "advancement"
+					entity: "minecraft:ender_dragon"
+					type: "kill"
+					value: 1L
 				}
 			]
 			x: 34.0d
@@ -582,9 +575,8 @@
 			tasks: [
 				{
 					id: "24F153087ECFA8B5"
-					advancement: "minecraft:end/dragon_egg"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:dragon_egg" }
+					type: "item"
 				}
 			]
 			x: 36.0d
@@ -664,9 +656,9 @@
 			tasks: [
 				{
 					id: "57EE9007AC2F8895"
-					advancement: "minecraft:husbandry/plant_seed"
-					criterion: ""
-					type: "advancement"
+					count: 8L
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -702,6 +694,88 @@
 		}
 		{
 			dependencies: ["77F21877662019EB"]
+			icon: { id: "minecraft:carrot" }
+			id: "3C4A7CA8BF9ACFB9"
+			rewards: [
+				{
+					id: "07E7062D1CD965C7"
+					count: 8
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					id: "00C3C91F30D019C7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1E161DDED728A6FD"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3C4A7CA8BF9ACFB9"]
+			icon: { id: "minecraft:sugar_cane" }
+			id: "4E0E64C783B68771"
+			rewards: [
+				{
+					id: "59EB701CAC898897"
+					count: 8
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "042A2459A0C59AEB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5251A4707991FB61"
+					count: 8L
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4E0E64C783B68771"]
+			icon: { id: "minecraft:cake" }
+			id: "6055033058A93E1F"
+			rewards: [
+				{
+					id: "7DF4E3231C06B04F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "36DFEB64B445C87B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "488C98727341F23B"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6055033058A93E1F"]
 			icon: { id: "minecraft:wheat" }
 			id: "177DA6D727C28F91"
 			rewards: [
@@ -720,13 +794,13 @@
 			tasks: [
 				{
 					id: "5D68466181D505F1"
-					advancement: "minecraft:husbandry/breed_an_animal"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:animals_bred"
+					type: "stat"
+					value: 2
 				}
 			]
 			x: 0.0d
-			y: 7.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["177DA6D727C28F91"]
@@ -754,7 +828,7 @@
 				}
 			]
 			x: 0.0d
-			y: 9.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["1DF618360BF3609A"]
@@ -857,9 +931,9 @@
 			tasks: [
 				{
 					id: "3D12BC92379FEB6F"
-					advancement: "minecraft:husbandry/fishy_business"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 2.0d
@@ -892,6 +966,33 @@
 			y: -7.5d
 		}
 		{
+			dependencies: ["1DF618360BF3609A"]
+			icon: { id: "minecraft:oak_door" }
+			id: "5D2E7A8171E8500B"
+			rewards: [
+				{
+					id: "1CDF113E4432F033"
+					count: 8
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "723D977EE8D2766F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "314FBE6C707BF8E3"
+					item: { count: 1, id: "minecraft:oak_door" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
 			dependencies: ["4373DAF119062055"]
 			icon: { id: "minecraft:stone_pickaxe" }
 			id: "72C0EE3D43C1D02F"
@@ -911,9 +1012,8 @@
 			tasks: [
 				{
 					id: "24F04D1F2DD90F11"
-					advancement: "minecraft:story/upgrade_tools"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:stone_pickaxe" }
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -966,9 +1066,9 @@
 			tasks: [
 				{
 					id: "5BB9EC5FA9EDAE15"
-					advancement: "minecraft:adventure/kill_a_mob"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:mob_kills"
+					type: "stat"
+					value: 10
 				}
 			]
 			x: 6.0d
@@ -1000,6 +1100,33 @@
 			]
 			x: 6.0d
 			y: -6.0d
+		}
+		{
+			dependencies: ["10C446A70FEAD0DF"]
+			icon: { id: "minecraft:crossbow" }
+			id: "4D4A973C64B855C7"
+			rewards: [
+				{
+					id: "10866DB789FE4AFF"
+					count: 32
+					item: { count: 1, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "77DB6335FB3E4FAB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1EB62B69F42F12E7"
+					item: { count: 1, id: "minecraft:crossbow" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["4373DAF119062055"]
@@ -1055,6 +1182,33 @@
 			]
 			x: 6.0d
 			y: 3.0d
+		}
+		{
+			dependencies: ["048D565937969903"]
+			icon: { id: "minecraft:stone_shovel" }
+			id: "0D42185796D2B08B"
+			rewards: [
+				{
+					id: "4D40E62C673521BF"
+					count: 4
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					id: "6F5DD1CEC3ACA9E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "271429610E50D871"
+					item: { count: 1, id: "minecraft:stone_shovel" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["70BB95F8EBA8ED43"]
@@ -1141,6 +1295,33 @@
 			y: -4.5d
 		}
 		{
+			dependencies: ["3CD6030BD3C1F953"]
+			icon: { id: "minecraft:carved_pumpkin" }
+			id: "49CC2C1D1BB4EB4F"
+			rewards: [
+				{
+					id: "1658C1FC3602CF67"
+					count: 4
+					item: { count: 1, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+				{
+					id: "070E5305F3012741"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4EDD3718598EA7ED"
+					item: { count: 1, id: "minecraft:carved_pumpkin" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
 			dependencies: ["70BB95F8EBA8ED43"]
 			icon: { id: "minecraft:glass" }
 			id: "2F01ED44E0666ECF"
@@ -1216,9 +1397,9 @@
 			tasks: [
 				{
 					id: "1547300548617687"
-					advancement: "minecraft:adventure/sleep_in_bed"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:sleep_in_bed"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 10.0d
@@ -1271,9 +1452,9 @@
 			tasks: [
 				{
 					id: "5EE2E0FF79B05181"
-					advancement: "minecraft:adventure/trade"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:traded_with_villager"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 10.0d
@@ -1327,9 +1508,8 @@
 			tasks: [
 				{
 					id: "2195B1963D616785"
-					advancement: "minecraft:story/deflect_arrow"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1409,13 +1589,66 @@
 			tasks: [
 				{
 					id: "1E1ED01479754C35"
-					advancement: "minecraft:story/lava_bucket"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
 				}
 			]
 			x: 12.0d
 			y: -6.0d
+		}
+		{
+			dependencies: ["6A3D1E818BA5966D"]
+			icon: { id: "minecraft:shears" }
+			id: "5C9BD482A99D9A71"
+			rewards: [
+				{
+					id: "4F0F67779004CF5B"
+					count: 16
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "722B22504C370E1F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1A794C60CA978FF3"
+					item: { count: 1, id: "minecraft:shears" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C9BD482A99D9A71"]
+			icon: { id: "minecraft:compass" }
+			id: "202271160A17AA8B"
+			rewards: [
+				{
+					id: "7EC45A368832A107"
+					count: 16
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					id: "67880E3663FBF047"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4B60C19B5C675CE1"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.0d
 		}
 		{
 			dependencies: ["36D5D76701183427"]
@@ -1437,9 +1670,8 @@
 			tasks: [
 				{
 					id: "5B43B86387CB0273"
-					advancement: "minecraft:story/obtain_armor"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1727,9 +1959,23 @@
 			tasks: [
 				{
 					id: "4CD17EAB7432E66B"
-					advancement: "minecraft:story/shiny_gear"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:diamond_helmet" }
+					type: "item"
+				}
+				{
+					id: "4D6874665271290B"
+					item: { count: 1, id: "minecraft:diamond_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0ABB2545F4C87D99"
+					item: { count: 1, id: "minecraft:diamond_leggings" }
+					type: "item"
+				}
+				{
+					id: "1DB4796C3A7EA711"
+					item: { count: 1, id: "minecraft:diamond_boots" }
+					type: "item"
 				}
 			]
 			x: 16.0d
@@ -1792,6 +2038,34 @@
 		}
 		{
 			dependencies: ["28BD534BB63B3617"]
+			icon: { id: "minecraft:lapis_lazuli" }
+			id: "2FCDD453CA1D1CF1"
+			rewards: [
+				{
+					id: "7CBF1FD0470D5C0B"
+					count: 8
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+				{
+					id: "1A0F3C6921A2CD45"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4CA5BDE2589E1857"
+					count: 12L
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2FCDD453CA1D1CF1"]
 			icon: { id: "minecraft:enchanted_book" }
 			id: "7125B02C8D2F1DAF"
 			rewards: [
@@ -1810,13 +2084,13 @@
 			tasks: [
 				{
 					id: "03A1C856322323A1"
-					advancement: "minecraft:story/enchant_item"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:enchant_item"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 16.0d
-			y: 4.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["7125B02C8D2F1DAF"]
@@ -1844,7 +2118,7 @@
 				}
 			]
 			x: 16.0d
-			y: 6.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["388F24E6F505C2E7"]
@@ -2069,9 +2343,8 @@
 			tasks: [
 				{
 					id: "539DADF2D5F92C0D"
-					advancement: "minecraft:nether/netherite_armor"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:netherite_chestplate" }
+					type: "item"
 				}
 			]
 			x: 20.0d
@@ -2097,9 +2370,8 @@
 			tasks: [
 				{
 					id: "7079BBDF0858EEFB"
-					advancement: "minecraft:nether/get_wither_skull"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
 				}
 			]
 			x: 22.0d
@@ -2125,9 +2397,9 @@
 			tasks: [
 				{
 					id: "43C0204C593D762B"
-					advancement: "minecraft:nether/summon_wither"
-					criterion: ""
-					type: "advancement"
+					entity: "minecraft:wither"
+					type: "kill"
+					value: 1L
 				}
 			]
 			x: 22.0d
@@ -2153,9 +2425,8 @@
 			tasks: [
 				{
 					id: "54A709C86C476C87"
-					advancement: "minecraft:nether/create_beacon"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:beacon" }
+					type: "item"
 				}
 			]
 			x: 22.0d
@@ -2248,9 +2519,9 @@
 			tasks: [
 				{
 					id: "0BF0A475F60BDB1B"
-					advancement: "minecraft:nether/brew_potion"
-					criterion: ""
-					type: "advancement"
+					stat: "minecraft:interact_with_brewingstand"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 24.0d
@@ -2385,31 +2656,57 @@
 		}
 		{
 			dependencies: ["657385DD8866561D"]
-			icon: { id: "minecraft:sculk_catalyst" }
-			id: "64DBA96E86468FA3"
+			icon: { id: "minecraft:dark_oak_log" }
+			id: "0F8172B304EDD567"
 			rewards: [
 				{
-					id: "2D54E964FDF13EFB"
-					table_id: 1058738174108762049L
+					id: "023CE747B8B20A09"
+					table_id: 7662031236512298871L
 					type: "loot"
 				}
 				{
-					id: "0A9B492CD486B9F9"
+					id: "7375F5BFD3D22B43"
 					type: "xp_levels"
-					xp_levels: 40
+					xp_levels: 10
 				}
 			]
 			shape: "diamond"
 			tasks: [
 				{
-					id: "6977AD40A0158D11"
-					entity: "minecraft:warden"
-					type: "kill"
-					value: 1L
+					id: "1BFB654968B4AC83"
+					structure: "minecraft:mansion"
+					type: "structure"
 				}
 			]
 			x: 32.0d
 			y: -3.0d
+		}
+		{
+			dependencies: ["0F8172B304EDD567"]
+			icon: { id: "minecraft:totem_of_undying" }
+			id: "46D5CF922FADE09F"
+			rewards: [
+				{
+					id: "4D1F2E882F473251"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "2DDD88531ABBAE55"
+					type: "xp_levels"
+					xp_levels: 7
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3C903252D7A8833B"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["654B6D2A6290DFBF"]
@@ -2437,9 +2734,8 @@
 			tasks: [
 				{
 					id: "3EA95455D8BDC2C1"
-					advancement: "minecraft:end/enter_end_gateway"
-					criterion: ""
-					type: "advancement"
+					biome: "minecraft:end_highlands"
+					type: "biome"
 				}
 			]
 			x: 34.0d
@@ -2498,9 +2794,8 @@
 			tasks: [
 				{
 					id: "728206FDB0393581"
-					advancement: "minecraft:end/elytra"
-					criterion: ""
-					type: "advancement"
+					item: { count: 1, id: "minecraft:elytra" }
+					type: "item"
 				}
 			]
 			x: 34.0d
@@ -2590,34 +2885,6 @@
 			]
 			x: 34.0d
 			y: 3.0d
-		}
-		{
-			dependencies: ["40ECBD0B1200BC9F"]
-			icon: { id: "minecraft:end_crystal" }
-			id: "5B966820832A79AB"
-			rewards: [
-				{
-					id: "3DC7427C5B60E60D"
-					table_id: 1058738174108762049L
-					type: "loot"
-				}
-				{
-					id: "7F9F1F1D84120F7D"
-					type: "xp_levels"
-					xp_levels: 30
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "00F19B5B92F4801F"
-					advancement: "minecraft:end/respawn_dragon"
-					criterion: ""
-					type: "advancement"
-				}
-			]
-			x: 34.0d
-			y: 4.5d
 		}
 	]
 }
