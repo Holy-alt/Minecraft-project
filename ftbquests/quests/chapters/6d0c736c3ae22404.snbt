@@ -1,0 +1,55 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6d0c736c3ae22404"
+	group: ""
+	id: "6D0C736C3AE22404"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["20009632806FC597"]
+			icon: {
+				id: "minecraft:wooden_pickaxe"
+			}
+			id: "0E2246F77B1B1B06"
+			tasks: [{
+				id: "02F404B8CEA70825"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "20009632806FC597"
+			rewards: [{
+				id: "073D6360AE677DBB"
+				item: { count: 1, id: "minecraft:oak_log" }
+				random_bonus: 3
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B6CF94D7451EF8B"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["20009632806FC597"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "1DF618360BF3609A"
+			tasks: [{
+				id: "616FFB7B0852F3CF"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 7.5d
+		}
+	]
+}
