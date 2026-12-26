@@ -1107,4 +1107,374 @@
 	quest.4A4723EF591B5F4B.title: "Нож мастера"
 	chapter.619861CB5E1B54FF.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
 	chapter.619861CB5E1B54FF.title: "Кухня"
+	quest.1580C3B1081F3E64.quest_desc: ["Iron's Spells: основа всей магии."]
+	quest.1580C3B1081F3E64.title: "Тайная эссенция"
+	quest.6AF37658371A78C0.quest_desc: ["Нужны для создания свитков."]
+	quest.6AF37658371A78C0.title: "Чернила"
+	quest.43BED2B9A3291EA0.quest_desc: ["Носите заклинания с собой."]
+	quest.43BED2B9A3291EA0.title: "Первая книга заклинаний"
+	quest.6CAD20F4B917E694.quest_desc: ["Больше ячеек."]
+	quest.6CAD20F4B917E694.title: "Железная книга"
+	quest.5E4756BC468FA95D.quest_desc: ["Ещё больше силы."]
+	quest.5E4756BC468FA95D.title: "Золотая книга"
+	quest.590BE327053989B3.quest_desc: ["Книга опытного мага."]
+	quest.590BE327053989B3.title: "Алмазная книга"
+	quest.15018EF3AD7BEF57.quest_desc: ["Вершина волшебных фолиантов."]
+	quest.15018EF3AD7BEF57.title: "Незеритовая книга"
+	quest.2BC9F4B694368233.quest_desc: ["Свитки посильнее."]
+	quest.2BC9F4B694368233.title: "Необычные чернила"
+	quest.292F314890FE0BC2.quest_desc: ["Для серьёзных заклинаний."]
+	quest.292F314890FE0BC2.title: "Редкие чернила"
+	quest.75F78C7187396E46.quest_desc: ["Редкость и мощь."]
+	quest.75F78C7187396E46.title: "Эпические чернила"
+	quest.14FC8B7798F5FC34.quest_desc: ["Лучшие из чернил."]
+	quest.14FC8B7798F5FC34.title: "Легендарные чернила"
+	quest.7DC795CDE148B0CC.quest_desc: ["Из неё шьют мантии."]
+	quest.7DC795CDE148B0CC.title: "Волшебная ткань"
+	quest.5ED7AAAB49635A1D.quest_desc: ["Настоящий маг начинается со шляпы."]
+	quest.5ED7AAAB49635A1D.title: "Шляпа волшебника"
+	quest.2022122114CD8589.quest_desc: ["Больше маны."]
+	quest.2022122114CD8589.title: "Мантия волшебника"
+	quest.7291FA62814B7566.quest_desc: ["Заготовки для стихий."]
+	quest.7291FA62814B7566.title: "Пустые руны"
+	quest.18AF84AF6D97FE9E.quest_desc: ["Сила пламени."]
+	quest.18AF84AF6D97FE9E.title: "Руна огня"
+	quest.684E95C8FD1FE9A7.quest_desc: ["Сила холода."]
+	quest.684E95C8FD1FE9A7.title: "Руна льда"
+	quest.3552A5197D9A4348.quest_desc: ["Сила грозы."]
+	quest.3552A5197D9A4348.title: "Руна молнии"
+	quest.293DBE0E519DCDF2.quest_desc: ["Усиливает снаряжение мага."]
+	quest.293DBE0E519DCDF2.title: "Сфера улучшения"
+	quest.3B3128A75DCE302E.quest_desc: ["Украшение с пользой."]
+	quest.3B3128A75DCE302E.title: "Кольцо маны"
+	quest.151F1EC21EBFC8DC.quest_desc: ["Редкий магический металл."]
+	quest.151F1EC21EBFC8DC.title: "Мифрил"
+	quest.26C9798972AB9E6C.quest_desc: ["Усиливает заклинания."]
+	quest.26C9798972AB9E6C.title: "Посох"
+	quest.22582D49B5C547BF.quest_desc: ["Найдите катакомбы под землёй."]
+	quest.22582D49B5C547BF.title: "Катакомбы"
+	quest.49BCE6BC049DBF81.quest_desc: ["Победите владыку катакомб."]
+	quest.49BCE6BC049DBF81.title: "Мёртвый король"
+	quest.1837A1BF0888106B.quest_desc: ["Наряд великого мага. Вершина ветки!"]
+	quest.1837A1BF0888106B.title: "Шлем архизаклинателя"
+	chapter.3874E9B445025CBC.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.3874E9B445025CBC.title: "Заклинания"
+	quest.4EDEDBBD92796936.quest_desc: ["Apothic Enchanting меняет привычные чары."]
+	quest.4EDEDBBD92796936.title: "Наука о чарах"
+	quest.7683661AEC760AC0.quest_desc: ["Больше силы зачарования."]
+	quest.7683661AEC760AC0.title: "Адская полка"
+	quest.11C4E9E005690FD6.quest_desc: ["Дары океана."]
+	quest.11C4E9E005690FD6.title: "Морская полка"
+	quest.63C4F17951D3B9CC.quest_desc: ["Улучшенная версия."]
+	quest.63C4F17951D3B9CC.title: "Наполненная адская полка"
+	quest.7A800ED6A10C2205.quest_desc: ["Улучшенная версия."]
+	quest.7A800ED6A10C2205.title: "Наполненная морская полка"
+	quest.62C1F006CE2D627E.quest_desc: ["Мощь глубин."]
+	quest.62C1F006CE2D627E.title: "Глубинная полка"
+	quest.34117AAF8CA31C43.quest_desc: ["Чары высшего уровня."]
+	quest.34117AAF8CA31C43.title: "Краевая полка"
+	quest.34390587CF41D1B5.quest_desc: ["Почти предел возможного."]
+	quest.34390587CF41D1B5.title: "Драконья полка"
+	quest.508AE6AA12E1948D.quest_desc: ["Убирает нежелательные чары."]
+	quest.508AE6AA12E1948D.title: "Фильтрующая полка"
+	quest.390B551D99875F6F.quest_desc: ["Открывает сокровищные чары."]
+	quest.390B551D99875F6F.title: "Полка сокровищ"
+	quest.21721091322F3380.quest_desc: ["Показывает больше подсказок."]
+	quest.21721091322F3380.title: "Полка прозрения"
+	quest.5A841195DFA88EB2.quest_desc: ["Хранит чары из книг."]
+	quest.5A841195DFA88EB2.title: "Библиотека чар"
+	quest.4DC6F35CF8462F62.quest_desc: ["Почти бездонное хранилище."]
+	quest.4DC6F35CF8462F62.title: "Краевая библиотека"
+	quest.65AE7C0F9B792B90.quest_desc: ["Вернёт часть чар."]
+	quest.65AE7C0F9B792B90.title: "Том разбора"
+	quest.2F3457AAF2228A56.quest_desc: ["Возвращает больше."]
+	quest.2F3457AAF2228A56.title: "Улучшенный том разбора"
+	quest.677461498FB72F22.quest_desc: ["Снимает чары целиком."]
+	quest.677461498FB72F22.title: "Том извлечения"
+	quest.1E805425E872161E.quest_desc: ["Снимает проклятия."]
+	quest.1E805425E872161E.title: "Призматическая паутина"
+	quest.6834793D1BDEDA18.quest_desc: ["Apotheosis: разбирайте добычу на материалы."]
+	quest.6834793D1BDEDA18.title: "Стол разборки"
+	quest.1A49CC377D3928A4.quest_desc: ["Материал из обычных находок."]
+	quest.1A49CC377D3928A4.title: "Загадочный лом"
+	quest.18D5C0A72B0AED1A.quest_desc: ["Материал необычных вещей."]
+	quest.18D5C0A72B0AED1A.title: "Древняя ткань"
+	quest.65043B4E68745DF1.quest_desc: ["Материал редких вещей."]
+	quest.65043B4E68745DF1.title: "Осколки кристалла"
+	quest.7CBDBC2BC4999ACD.quest_desc: ["Материал эпических вещей."]
+	quest.7CBDBC2BC4999ACD.title: "Тайные пески"
+	quest.736AEFC582E3BDB7.quest_desc: ["Материал мифических вещей."]
+	quest.736AEFC582E3BDB7.title: "Божественная жемчужина"
+	quest.41BB3D03D1B5B710.quest_desc: ["Меняет свойства предмета."]
+	quest.41BB3D03D1B5B710.title: "Простая перековка"
+	quest.29928C034593B9CC.quest_desc: ["Доступны высокие редкости."]
+	quest.29928C034593B9CC.title: "Стол перековки"
+	quest.1688903EB27CE9DE.quest_desc: ["Тонкая настройка свойств."]
+	quest.1688903EB27CE9DE.title: "Стол дополнения"
+	quest.147E3F9E5A8EA7F6.quest_desc: ["Соединяет самоцветы."]
+	quest.147E3F9E5A8EA7F6.title: "Стол огранки"
+	quest.43B6021415BCECAF.quest_desc: ["Храните коллекцию."]
+	quest.43B6021415BCECAF.title: "Шкатулка самоцветов"
+	quest.1D9AAD6B3FBE0B17.quest_desc: ["Для большой коллекции."]
+	quest.1D9AAD6B3FBE0B17.title: "Краевая шкатулка"
+	quest.69302614D18D8A03.quest_desc: ["Добавляет гнездо для камня."]
+	quest.69302614D18D8A03.title: "Знак гнезда"
+	quest.5C73F13CC49DB632.quest_desc: ["Достаёт камни обратно."]
+	quest.5C73F13CC49DB632.title: "Знак изъятия"
+	quest.275CAEADF244AF11.quest_desc: ["Улучшает предмет."]
+	quest.275CAEADF244AF11.title: "Знак усиления"
+	quest.66B49BB548EA2A64.quest_desc: ["Убирает имя свойства."]
+	quest.66B49BB548EA2A64.title: "Знак забвения"
+	quest.121CB03D9C3C515D.quest_desc: ["Перерождает вещь."]
+	quest.121CB03D9C3C515D.title: "Знак возрождения"
+	quest.488334C736E9206B.quest_desc: ["Добудьте спаунер шёлковым касанием."]
+	quest.488334C736E9206B.title: "Свой спаунер"
+	quest.7583ADB3A88E01BA.quest_desc: ["Основа улучшений."]
+	quest.7583ADB3A88E01BA.title: "Руна спаунера"
+	quest.3597D22C84E34AF8.quest_desc: ["Спаунер больше не шумит."]
+	quest.3597D22C84E34AF8.title: "Тишина"
+	quest.400945BD051229C5.quest_desc: ["Выключатель для спаунера."]
+	quest.400945BD051229C5.title: "Управление редстоуном"
+	quest.6FA8AAFEAC6CE932.quest_desc: ["Мобы стоят смирно."]
+	quest.6FA8AAFEAC6CE932.title: "Без разума"
+	quest.6EEA3BE43BEE93BA.quest_desc: ["Предел мощи спаунера. Вершина ветки!"]
+	quest.6EEA3BE43BEE93BA.title: "Высшее улучшение"
+	chapter.6D56CE14D33B933A.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.6D56CE14D33B933A.title: "Апофеоз"
+	quest.7AAC782B94428A47.quest_desc: ["Впереди пещеры, звери и новые биомы."]
+	quest.7AAC782B94428A47.title: "В дикие земли"
+	quest.52572413D8CC13CF.quest_desc: ["Alex's Mobs: узнайте всё о зверях."]
+	quest.52572413D8CC13CF.title: "Словарь животных"
+	quest.7AEC8B8CBC6C550B.quest_desc: ["Не злите гризли."]
+	quest.7AEC8B8CBC6C550B.title: "Медвежий мех"
+	quest.25352CF02C06A03E.quest_desc: ["Быстрее по песку."]
+	quest.25352CF02C06A03E.title: "Ботинки бегуна"
+	quest.136D2D028119CBB1.quest_desc: ["Отлично плавает."]
+	quest.136D2D028119CBB1.title: "Крокодиловый нагрудник"
+	quest.1D2988FF0A109FA5.quest_desc: ["Трофей из снегов."]
+	quest.1D2988FF0A109FA5.title: "Лосиный рог"
+	quest.13C9BC04F5F265F0.quest_desc: ["Из хвоста енота."]
+	quest.13C9BC04F5F265F0.title: "Шапка охотника"
+	quest.706B73DCF4C8B803.quest_desc: ["Экзотическая кухня."]
+	quest.706B73DCF4C8B803.title: "Бургер из кенгуру"
+	quest.4C649F5A3680AE3E.quest_desc: ["Помогают уклоняться."]
+	quest.4C649F5A3680AE3E.title: "Поножи эму"
+	quest.34088B2ED50E1B82.quest_desc: ["Осторожно в воде."]
+	quest.34088B2ED50E1B82.title: "Акулий зуб"
+	quest.2D59E9E30532B012.quest_desc: ["Деликатес."]
+	quest.2D59E9E30532B012.title: "Хвост омара"
+	quest.294E04836BE01DD1.quest_desc: ["Из хоботков комаров."]
+	quest.294E04836BE01DD1.title: "Кровавый распылитель"
+	quest.703FE82531A623C9.quest_desc: ["Приручите орлана."]
+	quest.703FE82531A623C9.title: "Перчатка сокольника"
+	quest.4A2545A9EC936E56.quest_desc: ["Потанцуем с тараканом."]
+	quest.4A2545A9EC936E56.title: "Маракас"
+	quest.7D224C31BA7B6F0E.quest_desc: ["Бросьте в глаза врагу."]
+	quest.7D224C31BA7B6F0E.title: "Карманный песок"
+	quest.43874183CACD1DAF.quest_desc: ["Крылья из охотника на тарантулов."]
+	quest.43874183CACD1DAF.title: "Осиные крылья"
+	quest.41C2E78D0D5C0A6E.quest_desc: ["Меняет предметы за опыт."]
+	quest.41C2E78D0D5C0A6E.title: "Стол превращений"
+	quest.2F5BC17C4F2586BC.quest_desc: ["Победите гиганта Края."]
+	quest.2F5BC17C4F2586BC.title: "Червь пустоты"
+	quest.73A950AD7CB07AF0.quest_desc: ["Alex's Caves: пять миров под землёй ждут."]
+	quest.73A950AD7CB07AF0.title: "Пещерный кодекс"
+	quest.18F5CC15532ECF21.quest_desc: ["Отыщите магнитные пещеры."]
+	quest.18F5CC15532ECF21.title: "Магнитные пещеры"
+	quest.56C5AF5DFDAF0ED3.quest_desc: ["Магнитный металл."]
+	quest.56C5AF5DFDAF0ED3.title: "Алый неодим"
+	quest.5BA0DAB989CF57BD.quest_desc: ["Противоположный полюс."]
+	quest.5BA0DAB989CF57BD.title: "Лазурный неодим"
+	quest.4AA50EE56E83477D.quest_desc: ["Там ещё живут динозавры."]
+	quest.4AA50EE56E83477D.title: "Первобытные пещеры"
+	quest.60D5CEE6F8E12023.quest_desc: ["Застывшее время."]
+	quest.60D5CEE6F8E12023.title: "Янтарь"
+	quest.2DFD6926FB790454.quest_desc: ["Очень сытно."]
+	quest.2DFD6926FB790454.title: "Стейк динозавра"
+	quest.10FBC56C7A43E02C.quest_desc: ["Победите ящера-хищника."]
+	quest.10FBC56C7A43E02C.title: "Тремозавр"
+	quest.3676B58AA231452C.quest_desc: ["Берите защиту от радиации."]
+	quest.3676B58AA231452C.title: "Токсичные пещеры"
+	quest.5395D277FDD5D8D5.quest_desc: ["Светятся в темноте."]
+	quest.5395D277FDD5D8D5.title: "Урановые стержни"
+	quest.6689F414547305FA.quest_desc: ["Победите тремозиллу."]
+	quest.6689F414547305FA.title: "Ужас отходов"
+	quest.17A0D5364849AB69.quest_desc: ["Глубоководные пещеры."]
+	quest.17A0D5364849AB69.title: "Бездонная пучина"
+	quest.3FF215DBCF082713.quest_desc: ["Дар глубоководных."]
+	quest.3FF215DBCF082713.title: "Жемчуг"
+	quest.4E691675E7C6E9C5.quest_desc: ["Охота на морское чудище."]
+	quest.4E691675E7C6E9C5.title: "Крушитель корпусов"
+	quest.617707DC8CC4624A.quest_desc: ["Темнота и шорохи."]
+	quest.617707DC8CC4624A.title: "Покинутые лощины"
+	quest.7C3F364FD0A64B33.quest_desc: ["Пахнет соответственно."]
+	quest.7C3F364FD0A64B33.title: "Гуанитовый камень"
+	quest.41CCC5879DFFAE45.quest_desc: ["Страшнейший житель лощин."]
+	quest.41CCC5879DFFAE45.title: "Покинутый"
+	quest.4E29414FA22A30E5.quest_desc: ["Мир из сладостей."]
+	quest.4E29414FA22A30E5.title: "Сладкая полость"
+	quest.795FC38174B98999.quest_desc: ["Награда сладкоежке."]
+	quest.795FC38174B98999.title: "Шоколадное мороженое"
+	quest.3F8EF675F7594005.quest_desc: ["Biomes O' Plenty: дар новых биомов."]
+	quest.3F8EF675F7594005.title: "Розовый кварц"
+	quest.746BC488C9D17142.quest_desc: ["Деревья до небес."]
+	quest.746BC488C9D17142.title: "Секвойный лес"
+	quest.1091FA3C59A68060.quest_desc: ["Самое душистое место."]
+	quest.1091FA3C59A68060.title: "Лавандовое поле"
+	quest.1307DDA72E2E8436.quest_desc: ["Зимняя красота."]
+	quest.1307DDA72E2E8436.title: "Сад подснежных цветов"
+	quest.72D04872994BC907.quest_desc: ["Фиолетовые кроны."]
+	quest.72D04872994BC907.title: "Жакарандовая поляна"
+	quest.4CD18FB5CD1349BA.quest_desc: ["Волшебное место с необычными деревьями."]
+	quest.4CD18FB5CD1349BA.title: "Мистическая роща"
+	quest.69DEAC556FAC9C09.quest_desc: ["Жара и пальмы."]
+	quest.69DEAC556FAC9C09.title: "Тропики"
+	quest.181D4D95366B8AE9.quest_desc: ["Горячая точка."]
+	quest.181D4D95366B8AE9.title: "Вулкан"
+	quest.11750136DBBC5ACC.quest_desc: ["Здесь давно никто не живёт."]
+	quest.11750136DBBC5ACC.title: "Пустошь"
+	quest.75D449820EEC475F.quest_desc: ["Сияние в Незере."]
+	quest.75D449820EEC475F.title: "Кристальная бездна"
+	quest.76177468503916E8.quest_desc: ["Огненный биом Незера."]
+	quest.76177468503916E8.title: "Извергающееся пекло"
+	quest.649DE365A72D1316.quest_desc: ["Морская красота без моря."]
+	quest.649DE365A72D1316.title: "Рифы Края"
+	quest.516E6A788F76EB2B.quest_desc: ["Самое странное место ветки."]
+	quest.516E6A788F76EB2B.title: "Порча Края"
+	chapter.3ED16BC6E84D0B74.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.3ED16BC6E84D0B74.title: "Дикий мир"
+	quest.15AB1F7BBC9EF589.quest_desc: ["Подготовьте лучшее снаряжение."]
+	quest.15AB1F7BBC9EF589.title: "Охотник на боссов"
+	quest.7A04664D5BB2E853.quest_desc: ["Bygone Nether: древние обломки новых крепостей."]
+	quest.7A04664D5BB2E853.title: "Заброшенный Незер"
+	quest.767BB78D91FF3DA9.quest_desc: ["Найдите цитадель в Незере."]
+	quest.767BB78D91FF3DA9.title: "Цитадель"
+	quest.5C52B7FD7D8D8D42.quest_desc: ["Темные коридоры."]
+	quest.5C52B7FD7D8D8D42.title: "Катакомбы Незера"
+	quest.39440317955AE320.quest_desc: ["Победите нового врага Незера."]
+	quest.39440317955AE320.title: "Рейтер"
+	quest.622B1DA429243F4A.quest_desc: ["Крепкий противник из Незера."]
+	quest.622B1DA429243F4A.title: "Корпор"
+	quest.6AFFB6BA4BB3246A.quest_desc: ["Надёжная защита перед боссами."]
+	quest.6AFFB6BA4BB3246A.title: "Позолоченный щит"
+	quest.3D6F6D19635DDD90.quest_desc: ["Aquamirae: согрейтесь перед плаванием."]
+	quest.3D6F6D19635DDD90.title: "Ледяные воды"
+	quest.1112B99D12CE23C6.quest_desc: ["Оружие из глубин."]
+	quest.1112B99D12CE23C6.title: "Жуткий клинок"
+	quest.3B6DB5924E72B9D0.quest_desc: ["Защита из добычи ледяных морей."]
+	quest.3B6DB5924E72B9D0.title: "Жуткий доспех"
+	quest.7100AF4660E54FE1.quest_desc: ["Его огонёк обманчив."]
+	quest.7100AF4660E54FE1.title: "Удильщик"
+	quest.476C5155AC02D660.quest_desc: ["Длинный и злой."]
+	quest.476C5155AC02D660.title: "Морской угорь"
+	quest.45273BA93E39E8C5.quest_desc: ["Хранительница ледяного лабиринта."]
+	quest.45273BA93E39E8C5.title: "Мать лабиринта"
+	quest.561362068EB32CF1.quest_desc: ["Главный босс замёрзших кораблей."]
+	quest.561362068EB32CF1.title: "Капитан Корнелия"
+	quest.2B24F6852866E887.quest_desc: ["Награда покорителя морей."]
+	quest.2B24F6852866E887.title: "Бездонный шлем"
+	quest.7E2B4853EADEAC60.quest_desc: ["Cataclysm: первые следы катаклизма."]
+	quest.7E2B4853EADEAC60.title: "Древний металл"
+	quest.7EAD138F23639ED9.quest_desc: ["Страж на пути к великим."]
+	quest.7EAD138F23639ED9.title: "Голем Края"
+	quest.358497D6E5EC9EFF.quest_desc: ["Найдите разрушенную цитадель."]
+	quest.358497D6E5EC9EFF.title: "Руины цитадели"
+	quest.5396438919465350.quest_desc: ["Первый великий босс."]
+	quest.5396438919465350.title: "Страж Края"
+	quest.74E1303B740D792C.quest_desc: ["Здесь спит машина."]
+	quest.74E1303B740D792C.title: "Древняя фабрика"
+	quest.4173563D390A117A.quest_desc: ["Механический кошмар."]
+	quest.4173563D390A117A.title: "Предвестник"
+	quest.24C0A4DE0D37E6F4.quest_desc: ["Ищите в Незере."]
+	quest.24C0A4DE0D37E6F4.title: "Пылающая арена"
+	quest.5CCBA0CA9A736429.quest_desc: ["Соберите пепел."]
+	quest.5CCBA0CA9A736429.title: "Горящий ревенант"
+	quest.10B6BC015C1CA2D4.quest_desc: ["Владыка пламени."]
+	quest.10B6BC015C1CA2D4.title: "Игнис"
+	quest.4C691BEEC4EF7EB4.quest_desc: ["Огромное и неудержимое."]
+	quest.4C691BEEC4EF7EB4.title: "Незеритовое чудовище"
+	quest.7CE01BD7C90D7631.quest_desc: ["Тайна пустыни."]
+	quest.7CE01BD7C90D7631.title: "Проклятая пирамида"
+	quest.619BE85741C0B34E.quest_desc: ["Пустынный исполин."]
+	quest.619BE85741C0B34E.title: "Древний пережиток"
+	quest.66F80E8F914F5A3C.quest_desc: ["Страж пирамиды."]
+	quest.66F80E8F914F5A3C.title: "Кобольдиатор"
+	quest.606EC9F75CE57CD3.quest_desc: ["Возьмите запас воздуха."]
+	quest.606EC9F75CE57CD3.title: "Затонувший город"
+	quest.1C0ADEDBEF08604E.quest_desc: ["Чудовище бездны."]
+	quest.1C0ADEDBEF08604E.title: "Левиафан"
+	quest.642598C22BB41F24.quest_desc: ["Город бурь."]
+	quest.642598C22BB41F24.title: "Акрополь"
+	quest.49ADCAED9E4A92C8.quest_desc: ["Повелительница шторма."]
+	quest.49ADCAED9E4A92C8.title: "Сцилла"
+	quest.149324F09C017ADF.quest_desc: ["Кто-то заперт во льдах."]
+	quest.149324F09C017ADF.title: "Ледяная тюрьма"
+	quest.1F170BA3350E8BFC.quest_desc: ["Проклятый воин."]
+	quest.1F170BA3350E8BFC.title: "Маледиктус"
+	quest.4D5C2EE7C7FB9B15.quest_desc: ["Легендарное оружие. Вершина охоты!"]
+	quest.4D5C2EE7C7FB9B15.title: "Испепелитель"
+	chapter.25B340FB24279E04.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.25B340FB24279E04.title: "Боссы"
+	quest.4CE1E109F769AB17.quest_desc: ["Draconic Evolution: ищите руду дракония."]
+	quest.4CE1E109F769AB17.title: "Драконий прах"
+	quest.437705D818F06DA6.quest_desc: ["Основа эндгейма."]
+	quest.437705D818F06DA6.title: "Слитки дракония"
+	quest.57D5E7C13F5C23EA.quest_desc: ["Нужно почти везде."]
+	quest.57D5E7C13F5C23EA.title: "Дракониевое ядро"
+	quest.7E766D8859F69CED.quest_desc: ["Сердце алтаря слияния."]
+	quest.7E766D8859F69CED.title: "Ядро слияния"
+	quest.7A565DBB3C59B986.quest_desc: ["Расставьте вокруг ядра."]
+	quest.7A565DBB3C59B986.title: "Инжекторы"
+	quest.122928011AE6B90C.quest_desc: ["Получается после победы над Драконом Края."]
+	quest.122928011AE6B90C.title: "Сердце дракона"
+	quest.2C89D78BAABA1325.quest_desc: ["Первый уровень силы."]
+	quest.2C89D78BAABA1325.title: "Ядро виверны"
+	quest.216F82C40B086B38.quest_desc: ["Копает как никогда."]
+	quest.216F82C40B086B38.title: "Кирка виверны"
+	quest.5731150035EA3F66.quest_desc: ["Энергетический клинок."]
+	quest.5731150035EA3F66.title: "Меч виверны"
+	quest.3F15C7CEA5F53B71.quest_desc: ["Энергетическая защита."]
+	quest.3F15C7CEA5F53B71.title: "Нагрудник виверны"
+	quest.4B4ADDB9297750E6.quest_desc: ["Крафт следующего уровня."]
+	quest.4B4ADDB9297750E6.title: "Инжекторы виверны"
+	quest.700DD47F006BF68B.quest_desc: ["Передают энергию без проводов."]
+	quest.700DD47F006BF68B.title: "Энергокристаллы"
+	quest.3574109DE36D8CD3.quest_desc: ["Гигантский накопитель."]
+	quest.3574109DE36D8CD3.title: "Энергетическое ядро"
+	quest.3E2A43448E01AAC9.quest_desc: ["Без них ядро не соберётся."]
+	quest.3E2A43448E01AAC9.title: "Стабилизаторы"
+	quest.20AFDD5255EBAEE3.quest_desc: ["Ввод и вывод энергии."]
+	quest.20AFDD5255EBAEE3.title: "Энергопилоны"
+	quest.233143F1E34D42F2.quest_desc: ["Первое питание."]
+	quest.233143F1E34D42F2.title: "Генератор"
+	quest.1E72B4EB0CBDCF19.quest_desc: ["Автоматически бьёт мобов."]
+	quest.1E72B4EB0CBDCF19.title: "Мясорубка"
+	quest.32E6ABD6F1BF7049.quest_desc: ["Собирает дроп вокруг."]
+	quest.32E6ABD6F1BF7049.title: "Магнит"
+	quest.203086718E9E036C.quest_desc: ["Телепортация в кармане."]
+	quest.203086718E9E036C.title: "Дислокатор"
+	quest.3F3B3DA9215E0AE2.quest_desc: ["Следующая ступень."]
+	quest.3F3B3DA9215E0AE2.title: "Пробуждённое ядро"
+	quest.48C5AFCD1BD8513D.quest_desc: ["Металл драконов."]
+	quest.48C5AFCD1BD8513D.title: "Пробуждённый драконий"
+	quest.164D28EFD7B92CA8.quest_desc: ["Почти неуязвимость."]
+	quest.164D28EFD7B92CA8.title: "Драконический нагрудник"
+	quest.473D1B65AD7ED9B7.quest_desc: ["Оружие против хаоса."]
+	quest.473D1B65AD7ED9B7.title: "Драконический меч"
+	quest.4605AEED3B0E83CF.quest_desc: ["Для дальнего боя."]
+	quest.4605AEED3B0E83CF.title: "Драконический лук"
+	quest.4C914E5C03342ABF.quest_desc: ["Победите хранителя на дальних островах Края."]
+	quest.4C914E5C03342ABF.title: "Страж Хаоса"
+	quest.30D51AFCF09D421E.quest_desc: ["Добудьте из кристалла хаоса."]
+	quest.30D51AFCF09D421E.title: "Осколок хаоса"
+	quest.3C0CC571E3B126B6.quest_desc: ["Высшая технология."]
+	quest.3C0CC571E3B126B6.title: "Хаотическое ядро"
+	quest.535A08B573E260C2.quest_desc: ["Предел защиты."]
+	quest.535A08B573E260C2.title: "Хаотический нагрудник"
+	quest.3327D44E8457A63B.quest_desc: ["Огромная мощь и огромный риск. Следите за полем."]
+	quest.3327D44E8457A63B.title: "Реактор"
+	quest.755464E5F2B7F388.quest_desc: ["Конец пути. Вы прошли сборку!"]
+	quest.755464E5F2B7F388.title: "Посох хаоса"
+	chapter.5EB9552DBF892736.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.5EB9552DBF892736.title: "Эндгейм"
 }

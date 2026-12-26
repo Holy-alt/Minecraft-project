@@ -1,0 +1,1565 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3ed16bc6e84d0b74"
+	group: ""
+	icon: { id: "alexsmobs:animal_dictionary" }
+	id: "3ED16BC6E84D0B74"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "minecraft:compass" }
+			id: "7AAC782B94428A47"
+			rewards: [
+				{
+					id: "4185DFBFFF85A570"
+					count: 32
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					id: "37BFB80942B9FDBA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1DF7A3E41357EF82"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7AAC782B94428A47"]
+			icon: { id: "alexsmobs:animal_dictionary" }
+			id: "52572413D8CC13CF"
+			rewards: [
+				{
+					id: "71AF43BF84E9DB22"
+					count: 16
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					id: "7E54A6D74353F3B2"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "4AF872FE2CBEE2A9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "317359B839B6EB0B"
+					item: { count: 1, id: "alexsmobs:animal_dictionary" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["52572413D8CC13CF"]
+			icon: { id: "alexsmobs:bear_fur" }
+			id: "7AEC8B8CBC6C550B"
+			rewards: [
+				{
+					id: "657F5557D7702A70"
+					count: 8
+					item: { count: 1, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
+					id: "6408E6CD08E1592B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "731D941991BD2184"
+					item: { count: 1, id: "alexsmobs:bear_fur" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AEC8B8CBC6C550B"]
+			icon: { id: "alexsmobs:roadrunner_boots" }
+			id: "25352CF02C06A03E"
+			rewards: [
+				{
+					id: "4A02565402C0BF94"
+					count: 16
+					item: { count: 1, id: "minecraft:feather" }
+					type: "item"
+				}
+				{
+					id: "176F98EC06EB6AD4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "156F762A55094942"
+					item: { count: 1, id: "alexsmobs:roadrunner_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25352CF02C06A03E"]
+			icon: { id: "alexsmobs:crocodile_chestplate" }
+			id: "136D2D028119CBB1"
+			rewards: [
+				{
+					id: "41648D9AEA9A7631"
+					count: 16
+					item: { count: 1, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+				{
+					id: "354A9D5978926A54"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "1368AA3C819C4F70"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3A6E7781F231873A"
+					item: { count: 1, id: "alexsmobs:crocodile_chestplate" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52572413D8CC13CF"]
+			icon: { id: "alexsmobs:moose_antler" }
+			id: "1D2988FF0A109FA5"
+			rewards: [
+				{
+					id: "2E91A3D44ED0363D"
+					count: 32
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					id: "4AB5ACECE8E69FFC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5048992A5A7DA060"
+					item: { count: 1, id: "alexsmobs:moose_antler" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1D2988FF0A109FA5"]
+			icon: { id: "alexsmobs:frontier_cap" }
+			id: "13C9BC04F5F265F0"
+			rewards: [
+				{
+					id: "72BE1799D8506BB9"
+					count: 8
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "7C0355B4D6607F95"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "6D4A684FC9B2AD5D"
+					item: { count: 1, id: "alexsmobs:frontier_cap" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["13C9BC04F5F265F0"]
+			icon: { id: "alexsmobs:kangaroo_burger" }
+			id: "706B73DCF4C8B803"
+			rewards: [
+				{
+					id: "22BF1A9195BE0EDA"
+					count: 16
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					id: "742993AE77316C8E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "6A7C981DB050C7E2"
+					item: { count: 1, id: "alexsmobs:kangaroo_burger" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["706B73DCF4C8B803"]
+			icon: { id: "alexsmobs:emu_leggings" }
+			id: "4C649F5A3680AE3E"
+			rewards: [
+				{
+					id: "5C14545C4BA53A38"
+					count: 8
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "5F261D402C31F3A3"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "2BA8A0D7AFACA806"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3C8BFF319CDD5D6F"
+					item: { count: 1, id: "alexsmobs:emu_leggings" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["52572413D8CC13CF"]
+			icon: { id: "alexsmobs:shark_tooth" }
+			id: "34088B2ED50E1B82"
+			rewards: [
+				{
+					id: "286FD847982FE482"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "736666D048162369"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "160747258F0B4A6E"
+					item: { count: 1, id: "alexsmobs:shark_tooth" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["34088B2ED50E1B82"]
+			icon: { id: "alexsmobs:cooked_lobster_tail" }
+			id: "2D59E9E30532B012"
+			rewards: [
+				{
+					id: "689CB76D73AD7381"
+					count: 32
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					id: "3695BC1BD19CE2B9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4DC72E1D1A2EDC39"
+					item: { count: 1, id: "alexsmobs:cooked_lobster_tail" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2D59E9E30532B012"]
+			icon: { id: "alexsmobs:blood_sprayer" }
+			id: "294E04836BE01DD1"
+			rewards: [
+				{
+					id: "176A63D471D5607C"
+					count: 8
+					item: { count: 1, id: "alexsmobs:blood_sac" }
+					type: "item"
+				}
+				{
+					id: "632E825F6EA9F127"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "3ECC6AE6F60FAB10"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "16E656AA263FC332"
+					item: { count: 1, id: "alexsmobs:blood_sprayer" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["52572413D8CC13CF"]
+			icon: { id: "alexsmobs:falconry_glove" }
+			id: "703FE82531A623C9"
+			rewards: [
+				{
+					id: "4B95929041F22B24"
+					count: 4
+					item: { count: 1, id: "minecraft:rabbit_foot" }
+					type: "item"
+				}
+				{
+					id: "693800332B8632C3"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "1E595CB1A20D35CD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "270B53EE63A8679C"
+					item: { count: 1, id: "alexsmobs:falconry_glove" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["703FE82531A623C9"]
+			icon: { id: "alexsmobs:maraca" }
+			id: "4A2545A9EC936E56"
+			rewards: [
+				{
+					id: "5E472E7FD141A3C5"
+					count: 16
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "2A2E00DFCFE07DFB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "20FA8C963E1A43E0"
+					item: { count: 1, id: "alexsmobs:maraca" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["52572413D8CC13CF"]
+			icon: { id: "alexsmobs:pocket_sand" }
+			id: "7D224C31BA7B6F0E"
+			rewards: [
+				{
+					id: "4B1BADE1C08E9774"
+					count: 64
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					id: "27A8FEA7A649054A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "69AEC1BC5628B0D3"
+					item: { count: 1, id: "alexsmobs:pocket_sand" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7D224C31BA7B6F0E"]
+			icon: { id: "alexsmobs:tarantula_hawk_elytra" }
+			id: "43874183CACD1DAF"
+			rewards: [
+				{
+					id: "3C406C01EB7964DF"
+					count: 32
+					item: { count: 1, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+				{
+					id: "1F99AB2456D4CB80"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "35C9DFE9948171C8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6F2A9F865C7F6C15"
+					item: { count: 1, id: "alexsmobs:tarantula_hawk_elytra" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["43874183CACD1DAF"]
+			icon: { id: "alexsmobs:transmutation_table" }
+			id: "41C2E78D0D5C0A6E"
+			rewards: [
+				{
+					id: "40DB58BACC88F4B7"
+					count: 32
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "2C325825031392EB"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1E1276CFBBB59065"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7344AF8937DA98A4"
+					item: { count: 1, id: "alexsmobs:transmutation_table" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["41C2E78D0D5C0A6E"]
+			icon: { id: "alexsmobs:dimensional_carver" }
+			id: "2F5BC17C4F2586BC"
+			rewards: [
+				{
+					id: "6D2F3C812320CF41"
+					count: 4
+					item: { count: 1, id: "minecraft:shulker_shell" }
+					type: "item"
+				}
+				{
+					id: "597095D086C4C595"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "7F08E63303E8E5E7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E09A9E556E6923A"
+					entity: "alexsmobs:void_worm"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7AAC782B94428A47"]
+			icon: { id: "alexscaves:cave_book" }
+			id: "73A950AD7CB07AF0"
+			rewards: [
+				{
+					id: "2DA16B1C58831DEF"
+					count: 64
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "7BD9E74859E4CEFF"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "23997E6E4FE878F4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2BBCF2CA3E66B7A4"
+					item: { count: 1, id: "alexscaves:cave_book" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "18F5CC15532ECF21"
+			rewards: [
+				{
+					id: "1EBD160FB8E1BBF0"
+					count: 32
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "3016774B9FAF9587"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "455AA602AE834483"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "65003CB4A700D856"
+					biome: "alexscaves:magnetic_caves"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["18F5CC15532ECF21"]
+			icon: { id: "alexscaves:scarlet_neodymium_ingot" }
+			id: "56C5AF5DFDAF0ED3"
+			rewards: [
+				{
+					id: "2994A82A5B50A47F"
+					count: 32
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "79B30A10D8528BB8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2ECBC9DF42638450"
+					count: 4L
+					item: { count: 1, id: "alexscaves:scarlet_neodymium_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["56C5AF5DFDAF0ED3"]
+			icon: { id: "alexscaves:azure_neodymium_ingot" }
+			id: "5BA0DAB989CF57BD"
+			rewards: [
+				{
+					id: "62FD3185F90D310E"
+					count: 32
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+				{
+					id: "518D1F12335371E1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "51FEE9F798FC56FF"
+					count: 4L
+					item: { count: 1, id: "alexscaves:azure_neodymium_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "4AA50EE56E83477D"
+			rewards: [
+				{
+					id: "5D58EBD3A976C9AA"
+					count: 32
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					id: "23E3A2C2E2AE8052"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "1F71D6158B11FDD5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "203F33BA565AB069"
+					biome: "alexscaves:primordial_caves"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4AA50EE56E83477D"]
+			icon: { id: "alexscaves:amber" }
+			id: "60D5CEE6F8E12023"
+			rewards: [
+				{
+					id: "3DFF94850623A6B4"
+					count: 8
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "2F3BC7C29F5FEAED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "240D4848773B065A"
+					count: 8L
+					item: { count: 1, id: "alexscaves:amber" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["60D5CEE6F8E12023"]
+			icon: { id: "alexscaves:cooked_dinosaur_chop" }
+			id: "2DFD6926FB790454"
+			rewards: [
+				{
+					id: "50468F90DB1ADFC6"
+					count: 16
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "76F783FD13739C55"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "4FA46C72540D75AC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "73F2327F86D5AFDC"
+					item: { count: 1, id: "alexscaves:cooked_dinosaur_chop" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2DFD6926FB790454"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "10FBC56C7A43E02C"
+			rewards: [
+				{
+					id: "1D8F74E00DFB6C70"
+					count: 4
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "3812F1CEF04D5D52"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "2A64D2D9F32622A5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6616A5E6AC154DA9"
+					entity: "alexscaves:tremorsaurus"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "3676B58AA231452C"
+			rewards: [
+				{
+					id: "76F8EF40724B61A7"
+					count: 2
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "4872171FEC2C3F62"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "308CFB1C723B78B3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4DB9A78F873A5996"
+					biome: "alexscaves:toxic_caves"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3676B58AA231452C"]
+			icon: { id: "alexscaves:uranium_rod" }
+			id: "5395D277FDD5D8D5"
+			rewards: [
+				{
+					id: "7E894E20818E6D0B"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "2A0DB487846F805F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "474E12FD90598769"
+					count: 4L
+					item: { count: 1, id: "alexscaves:uranium_rod" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5395D277FDD5D8D5"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "6689F414547305FA"
+			rewards: [
+				{
+					id: "5E9EDC40D5192550"
+					count: 4
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					id: "2E20CCD42EBADC9F"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "5DC70F611944B39E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4673A8E58F34E656"
+					entity: "alexscaves:tremorzilla"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "17A0D5364849AB69"
+			rewards: [
+				{
+					id: "67B470A6D6EDCE31"
+					count: 2
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "2EFDF8A7A3D19394"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "73461FE1CC4FA3DF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4CD9FD2217528655"
+					biome: "alexscaves:abyssal_chasm"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["17A0D5364849AB69"]
+			icon: { id: "alexscaves:block_of_pearl" }
+			id: "3FF215DBCF082713"
+			rewards: [
+				{
+					id: "38561EFF5DA8BD93"
+					count: 16
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "65323EC55C8E3756"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2070C383AE51079A"
+					item: { count: 1, id: "alexscaves:block_of_pearl" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3FF215DBCF082713"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "4E691675E7C6E9C5"
+			rewards: [
+				{
+					id: "3D18399A2875B30E"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "49185802D566960F"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "7A873F78C4CADBA3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7A9BAA25C54307B6"
+					entity: "alexscaves:hullbreaker"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "617707DC8CC4624A"
+			rewards: [
+				{
+					id: "46EAF4185D56DA74"
+					count: 64
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					id: "16E2D1B4947A52E0"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "340B68BCA179BC99"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "44598C9F95E5BFC9"
+					biome: "alexscaves:forlorn_hollows"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["617707DC8CC4624A"]
+			icon: { id: "alexscaves:guanostone" }
+			id: "7C3F364FD0A64B33"
+			rewards: [
+				{
+					id: "70A936F10046C5C8"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "6CF031CC01001941"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2CCADB39C9454AC1"
+					count: 16L
+					item: { count: 1, id: "alexscaves:guanostone" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7C3F364FD0A64B33"]
+			icon: { id: "minecraft:iron_sword" }
+			id: "41CCC5879DFFAE45"
+			rewards: [
+				{
+					id: "352A2DD31BBA25DF"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "56F7D55791692EE0"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "34B4E9E153BFF505"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "740C34B8ECFF942F"
+					entity: "alexscaves:forsaken"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["73A950AD7CB07AF0"]
+			icon: { id: "minecraft:grass_block" }
+			id: "4E29414FA22A30E5"
+			rewards: [
+				{
+					id: "34170A08BB37A8A2"
+					count: 32
+					item: { count: 1, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "7BC0E264B1306ECA"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "6D811681C8C062DC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4DBB07C69364D3DC"
+					biome: "alexscaves:candy_cavity"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4E29414FA22A30E5"]
+			icon: { id: "alexscaves:chocolate_ice_cream" }
+			id: "795FC38174B98999"
+			rewards: [
+				{
+					id: "4C6E5EE1150B1F6F"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+				{
+					id: "7D8A94768CC52A08"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "755C898955302958"
+					item: { count: 1, id: "alexscaves:chocolate_ice_cream" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7AAC782B94428A47"]
+			icon: { id: "biomesoplenty:rose_quartz_chunk" }
+			id: "3F8EF675F7594005"
+			rewards: [
+				{
+					id: "3E8A685A59285428"
+					count: 16
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "28F64D7F34D95F2C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "15FBA36CBCC834F4"
+					count: 4L
+					item: { count: 1, id: "biomesoplenty:rose_quartz_chunk" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3F8EF675F7594005"]
+			icon: { id: "minecraft:grass_block" }
+			id: "746BC488C9D17142"
+			rewards: [
+				{
+					id: "59EC69C54F715ECE"
+					item: { count: 1, id: "minecraft:iron_axe" }
+					type: "item"
+				}
+				{
+					id: "509B4588F748AD11"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "5EFD10CFBE03F706"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "22554FCD17075EEC"
+					biome: "biomesoplenty:redwood_forest"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["746BC488C9D17142"]
+			icon: { id: "minecraft:grass_block" }
+			id: "1091FA3C59A68060"
+			rewards: [
+				{
+					id: "7FFDAECE5E89D52E"
+					count: 8
+					item: { count: 1, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
+					id: "7FDD6A5697A4EC49"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "33982B4386A39E72"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "21481D7BA6C48D7D"
+					biome: "biomesoplenty:lavender_field"
+					type: "biome"
+				}
+			]
+			x: 6.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1091FA3C59A68060"]
+			icon: { id: "minecraft:grass_block" }
+			id: "1307DDA72E2E8436"
+			rewards: [
+				{
+					id: "3DD9DB22033377E3"
+					count: 16
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					id: "38912D5E3F34581A"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "3291D750817AE1B8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3AD374E160B5E168"
+					biome: "biomesoplenty:snowblossom_grove"
+					type: "biome"
+				}
+			]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1307DDA72E2E8436"]
+			icon: { id: "minecraft:grass_block" }
+			id: "72D04872994BC907"
+			rewards: [
+				{
+					id: "2DBC3932AD8B1598"
+					count: 32
+					item: { count: 1, id: "minecraft:cookie" }
+					type: "item"
+				}
+				{
+					id: "27D6C5B55C79FFB3"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "40D5CDD38A72838C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5D087C3CBDB43FCA"
+					biome: "biomesoplenty:jacaranda_glade"
+					type: "biome"
+				}
+			]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["72D04872994BC907"]
+			icon: { id: "minecraft:grass_block" }
+			id: "4CD18FB5CD1349BA"
+			rewards: [
+				{
+					id: "79E3142BF2AB8181"
+					count: 16
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "4A514E3F79D4B38F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "47A367B7F8AE2F69"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4164244BCB4D8263"
+					biome: "biomesoplenty:mystic_grove"
+					type: "biome"
+				}
+			]
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3F8EF675F7594005"]
+			icon: { id: "minecraft:grass_block" }
+			id: "69DEAC556FAC9C09"
+			rewards: [
+				{
+					id: "4E6FB5EDA7FD0180"
+					count: 32
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+				{
+					id: "669A20A3A536FB4E"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "36E512DC08B744D9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "14F61E2C0A4D3C73"
+					biome: "biomesoplenty:tropics"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["69DEAC556FAC9C09"]
+			icon: { id: "minecraft:grass_block" }
+			id: "181D4D95366B8AE9"
+			rewards: [
+				{
+					id: "1E2CAEE0CB76531A"
+					count: 16
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					id: "6E29F8246ACB4033"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "319371B1EE6D55C3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1CB73C4C443B2669"
+					biome: "biomesoplenty:volcano"
+					type: "biome"
+				}
+			]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["181D4D95366B8AE9"]
+			icon: { id: "minecraft:grass_block" }
+			id: "11750136DBBC5ACC"
+			rewards: [
+				{
+					id: "5E497751CD3B408F"
+					count: 2
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "447D034A15BD6DF4"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "4F17445EBBADEE40"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3CFEC6DDA97510F4"
+					biome: "biomesoplenty:wasteland"
+					type: "biome"
+				}
+			]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3F8EF675F7594005"]
+			icon: { id: "minecraft:grass_block" }
+			id: "75D449820EEC475F"
+			rewards: [
+				{
+					id: "2384874999069973"
+					count: 64
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "3ABF9C91B2AD8731"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "5D68DF4139A64D80"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7F94B70950AF7A48"
+					biome: "biomesoplenty:crystalline_chasm"
+					type: "biome"
+				}
+			]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["75D449820EEC475F"]
+			icon: { id: "minecraft:grass_block" }
+			id: "76177468503916E8"
+			rewards: [
+				{
+					id: "52DA6C4AA5D989A7"
+					count: 16
+					item: { count: 1, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+				{
+					id: "62E49515A49C909C"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "2709C6FED58D8F7F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "43E397AB1032A607"
+					biome: "biomesoplenty:erupting_inferno"
+					type: "biome"
+				}
+			]
+			x: 6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["76177468503916E8"]
+			icon: { id: "minecraft:grass_block" }
+			id: "649DE365A72D1316"
+			rewards: [
+				{
+					id: "27D1FA959CB69070"
+					count: 16
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "378B046DE27F5E8A"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "1CA02519B85A2AF3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "652E11ACCC23E3C8"
+					biome: "biomesoplenty:end_reef"
+					type: "biome"
+				}
+			]
+			x: 8.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["649DE365A72D1316"]
+			icon: { id: "minecraft:grass_block" }
+			id: "516E6A788F76EB2B"
+			rewards: [
+				{
+					id: "3C48CAB9612D2BEE"
+					item: { count: 1, id: "minecraft:elytra" }
+					type: "item"
+				}
+				{
+					id: "48B62327BBDFD52E"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "2FBE179EA1039DD4"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "34A6A6AD720BA78C"
+					biome: "biomesoplenty:end_corruption"
+					type: "biome"
+				}
+			]
+			x: 10.0d
+			y: 19.5d
+		}
+	]
+}
