@@ -1,0 +1,62 @@
+{
+	icon: { id: "minecraft:barrel" }
+	id: "559B1DB36633997D"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 64
+			id: "0E0A075F342D6D47"
+			item: { count: 1, id: "minecraft:torch" }
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "2AA6637102024FB7"
+			item: { count: 1, id: "minecraft:iron_ingot" }
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "41F8E2A2F6F82891"
+			item: { count: 1, id: "minecraft:gold_ingot" }
+			weight: 8.0f
+		}
+		{
+			count: 24
+			id: "5F128B7F2182331D"
+			item: { count: 1, id: "minecraft:redstone" }
+			weight: 7.0f
+		}
+		{
+			count: 16
+			id: "7DDECAE297DDA773"
+			item: { count: 1, id: "minecraft:lapis_lazuli" }
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "254BFADF0EC50FF3"
+			item: { count: 1, id: "minecraft:tnt" }
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "31B643EA554470DB"
+			item: { count: 1, id: "minecraft:diamond" }
+			weight: 3.0f
+		}
+		{
+			count: 16
+			id: "7C0E2B69656F6981"
+			item: { count: 1, id: "minecraft:golden_carrot" }
+			weight: 5.0f
+		}
+		{
+			count: 12
+			id: "0C09574399AFD285"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+			weight: 5.0f
+		}
+	]
+}

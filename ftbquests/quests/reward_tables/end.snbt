@@ -1,0 +1,56 @@
+{
+	icon: { id: "minecraft:end_stone_bricks" }
+	id: "148D58F2ABC6D8A5"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 16
+			id: "53E9D7290DE3C017"
+			item: { count: 1, id: "minecraft:ender_pearl" }
+			weight: 10.0f
+		}
+		{
+			count: 16
+			id: "120B140F3AB18397"
+			item: { count: 1, id: "minecraft:end_rod" }
+			weight: 5.0f
+		}
+		{
+			count: 24
+			id: "6F1978C68B029457"
+			item: { count: 1, id: "minecraft:chorus_fruit" }
+			weight: 5.0f
+		}
+		{
+			count: 8
+			id: "13BDD2B44C000267"
+			item: { count: 1, id: "minecraft:diamond" }
+			weight: 7.0f
+		}
+		{
+			count: 64
+			id: "69B671EE9D4CCB81"
+			item: { count: 1, id: "minecraft:experience_bottle" }
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "73A9E81E833D9AA5"
+			item: { count: 1, id: "minecraft:shulker_shell" }
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "604291C8C94D1165"
+			item: { count: 1, id: "minecraft:netherite_scrap" }
+			weight: 3.0f
+		}
+		{
+			count: 48
+			id: "455D3A76841DED83"
+			item: { count: 1, id: "minecraft:firework_rocket" }
+			weight: 6.0f
+		}
+	]
+}
