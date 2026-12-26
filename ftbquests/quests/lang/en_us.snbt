@@ -525,4 +525,248 @@
 	quest.6E636DF499C0EB6F.title: "Латунный экзоскелет"
 	quest.475AB6944E25C316.quest_desc: ["Летайте дольше и увереннее."]
 	quest.475AB6944E25C316.title: "Латунный ранец"
+	quest.48DC065E3B2F6519.quest_desc: ["Вычищает ствол после выстрела."]
+	quest.48DC065E3B2F6519.title: "Банник"
+	quest.4E3E71FC061C7665.quest_desc: ["Проталкивает заряд и снаряд в ствол."]
+	quest.4E3E71FC061C7665.title: "Досылатель"
+	quest.7E03188E4291EEE3.quest_desc: ["Заряжает пушку механически."]
+	quest.7E03188E4291EEE3.title: "Заряжатель"
+	quest.12C006DCBBAEF88B.quest_desc: ["Пушка на колёсах."]
+	quest.12C006DCBBAEF88B.title: "Лафет"
+	quest.4E88AE2187F4BB46.quest_desc: ["Отлейте и расточите первый ствол."]
+	quest.4E88AE2187F4BB46.title: "Чугунный ствол"
+	quest.137843DE6176D5BA.quest_desc: ["Закрывает ствол сзади и ускоряет перезарядку."]
+	quest.137843DE6176D5BA.title: "Казённик"
+	quest.1BDE069B5E07EAA1.quest_desc: ["Следующий по прочности пушечный металл."]
+	quest.1BDE069B5E07EAA1.title: "Бронза"
+	quest.70CCCCC5CBB0FB7E.quest_desc: ["Выдерживает более серьёзные заряды."]
+	quest.70CCCCC5CBB0FB7E.title: "Бронзовый ствол"
+	quest.54705BF82B2CE9AC.quest_desc: ["Дальше, точнее, мощнее."]
+	quest.54705BF82B2CE9AC.title: "Стальной ствол"
+	quest.23069383052029EB.quest_desc: ["Вершина пушечной металлургии."]
+	quest.23069383052029EB.title: "Незер-сталь"
+	quest.459CB0323422D460.quest_desc: ["Срабатывает при попадании."]
+	quest.459CB0323422D460.title: "Ударный взрыватель"
+	quest.4C5662E8354D73D7.quest_desc: ["Для тех, кому мало дырки в стене."]
+	quest.4C5662E8354D73D7.title: "Фугасный снаряд"
+	quest.225D16775EB807E0.quest_desc: ["Пробивает прочные укрытия."]
+	quest.225D16775EB807E0.title: "Бронебойный снаряд"
+	quest.5290E7285FA73A79.quest_desc: ["Накрывает целую площадь."]
+	quest.5290E7285FA73A79.title: "Шрапнель"
+	quest.3575B1888B3EACD5.quest_desc: ["Скорострельное орудие."]
+	quest.3575B1888B3EACD5.title: "Автопушка"
+	quest.5E3AF876E1A47BEC.quest_desc: ["Без него стрелять нечем."]
+	quest.5E3AF876E1A47BEC.title: "Ствол автопушки"
+	quest.6E8FE29E8CD6E969.quest_desc: ["Запаситесь лентой."]
+	quest.6E8FE29E8CD6E969.title: "Патроны автопушки"
+	quest.186C619FE0C3FA3D.quest_desc: ["Добывает и сразу переплавляет."]
+	quest.186C619FE0C3FA3D.title: "Пылающая кирка"
+	quest.2BAF294E9394F09B.quest_desc: ["Лесорубу с огоньком."]
+	quest.2BAF294E9394F09B.title: "Пылающий топор"
+	quest.3D3A368D55B9BA8F.quest_desc: ["Осторожно с деревянными постройками."]
+	quest.3D3A368D55B9BA8F.title: "Огнемёт"
+	quest.6346750E9D830FC1.quest_desc: ["Крюк-кошка из кухни."]
+	quest.6346750E9D830FC1.title: "Абордажный венчик"
+	quest.66BD9C9818E0573F.quest_desc: ["Переносите блоки на расстоянии."]
+	quest.66BD9C9818E0573F.title: "Магнитная блокопушка"
+	quest.3CD2D14FB7723E57.quest_desc: ["Дозаправка для снаряжения."]
+	quest.3CD2D14FB7723E57.title: "Топливный бак"
+	quest.49D7A7D154F57351.quest_desc: ["Деталь для продвинутых устройств."]
+	quest.49D7A7D154F57351.title: "Тепловой двигатель"
+	quest.5B8D3F9B81417312.quest_desc: ["Сила воды в компактном корпусе."]
+	quest.5B8D3F9B81417312.title: "Гидравлический двигатель"
+	quest.1B6CB17CD286A8E8.quest_desc: ["Ваш маленький помощник."]
+	quest.1B6CB17CD286A8E8.title: "Латунный дрон"
+	quest.5A348A11B514A552.quest_desc: ["Управляйте помощником издалека."]
+	quest.5A348A11B514A552.title: "Пульт дрона"
+	quest.10D4716592D29604.quest_desc: ["Лучший полёт из доступных."]
+	quest.10D4716592D29604.title: "Незеритовый ранец"
+	quest.6CC98FDA4E4D5782.quest_desc: ["Без охлаждения реактор долго не проживёт."]
+	quest.6CC98FDA4E4D5782.title: "Охладитель реактора"
+	quest.6E1B0B62455D19C0.quest_desc: ["Отсюда забирают мощность."]
+	quest.6E1B0B62455D19C0.title: "Выход реактора"
+	quest.7375FCCC5DA89579.quest_desc: ["Основа Applied Energistics. Ищите метеориты."]
+	quest.7375FCCC5DA89579.title: "Кристаллы истинного кварца"
+	quest.6BBFF86B736F2C35.quest_desc: ["Укажет на ближайший метеорит."]
+	quest.6BBFF86B736F2C35.title: "Метеоритный компас"
+	quest.2F65A783AFCA9561.quest_desc: ["Ищите загадочный куб в центре метеорита."]
+	quest.2F65A783AFCA9561.title: "Прессы из метеорита"
+	quest.31C8EFA787911CB4.quest_desc: ["Заряжает истинный кварц."]
+	quest.31C8EFA787911CB4.title: "Зарядник"
+	quest.3C022507B8D60E1D.quest_desc: ["Ручное питание для зарядника."]
+	quest.3C022507B8D60E1D.title: "Рукоятка"
+	quest.28F32E9FA05F2752.quest_desc: ["Нужен для флюиса."]
+	quest.28F32E9FA05F2752.title: "Заряженный кварц"
+	quest.2240169C5B4AC34B.quest_desc: ["Бросьте в воду заряженный кварц, редстоун и кварц Незера."]
+	quest.2240169C5B4AC34B.title: "Флюис"
+	quest.5AC19032F54E1EF0.quest_desc: ["Печатает схемы с помощью прессов."]
+	quest.5AC19032F54E1EF0.title: "Высекатель"
+	quest.2E27F17420C31DF8.quest_desc: ["Переплавленная кварцевая пыль."]
+	quest.2E27F17420C31DF8.title: "Кремний"
+	quest.6446005B58C0072E.quest_desc: ["Золото, кремний и редстоун."]
+	quest.6446005B58C0072E.title: "Логический процессор"
+	quest.4C121ABD5A99248C.quest_desc: ["Для ячеек и крафта."]
+	quest.4C121ABD5A99248C.title: "Вычислительный процессор"
+	quest.240E3DD43417B36C.quest_desc: ["Самый дорогой из трёх."]
+	quest.240E3DD43417B36C.title: "Инженерный процессор"
+	quest.61050FAF46128802.quest_desc: ["Нервы вашей сети."]
+	quest.61050FAF46128802.title: "Кабели"
+	quest.69E64FA29787160C.quest_desc: ["Показывают занятые каналы."]
+	quest.69E64FA29787160C.title: "Умные кабели"
+	quest.7AA8AAF8FFAB3C3B.quest_desc: ["Проводят 32 канала."]
+	quest.7AA8AAF8FFAB3C3B.title: "Плотные кабели"
+	quest.3FCC4B0CC4135763.quest_desc: ["Подаёт FE в сеть."]
+	quest.3FCC4B0CC4135763.title: "Приёмник энергии"
+	quest.49A966AC3A58B8AF.quest_desc: ["Запас на случай перебоев."]
+	quest.49A966AC3A58B8AF.title: "Энергоячейка"
+	quest.17CA1477E1247C9F.quest_desc: ["Большой резерв энергии."]
+	quest.17CA1477E1247C9F.title: "Плотная энергоячейка"
+	quest.6E8274B53A78EFAE.quest_desc: ["Простой топливный генератор сети."]
+	quest.6E8274B53A78EFAE.title: "Вибрационная камера"
+	quest.14A38EE603A1282F.quest_desc: ["Сюда вставляются ячейки."]
+	quest.14A38EE603A1282F.title: "Накопитель МЭ"
+	quest.6A8FCDFAA64359D3.quest_desc: ["Первое цифровое хранилище."]
+	quest.6A8FCDFAA64359D3.title: "Ячейка 1k"
+	quest.142BE03E629A374A.quest_desc: ["Вчетверо больше."]
+	quest.142BE03E629A374A.title: "Ячейка 4k"
+	quest.47DD243B9E02E02E.quest_desc: ["Уже серьёзный склад."]
+	quest.47DD243B9E02E02E.title: "Ячейка 16k"
+	quest.3EE6C86E798C938D.quest_desc: ["Хватит надолго."]
+	quest.3EE6C86E798C938D.title: "Ячейка 64k"
+	quest.3EFD83291233A01F.quest_desc: ["Складу позавидуют все."]
+	quest.3EFD83291233A01F.title: "Ячейка 256k"
+	quest.45BA85BDD8C54E0A.quest_desc: ["Жидкости тоже можно хранить."]
+	quest.45BA85BDD8C54E0A.title: "Жидкостная ячейка"
+	quest.50265BD64FA64E0D.quest_desc: ["Доступ ко всему складу."]
+	quest.50265BD64FA64E0D.title: "Терминал МЭ"
+	quest.6CC7AE3543A4D2E1.quest_desc: ["Верстак прямо в сети."]
+	quest.6CC7AE3543A4D2E1.title: "Терминал крафта"
+	quest.6CB45B22F621BAC9.quest_desc: ["Компактный доступ к одной ячейке."]
+	quest.6CB45B22F621BAC9.title: "Сундук МЭ"
+	quest.56582A5DBC6706A1.quest_desc: ["Забирает предметы в сеть."]
+	quest.56582A5DBC6706A1.title: "Шина импорта"
+	quest.47BA157AB2883656.quest_desc: ["Выдаёт предметы из сети."]
+	quest.47BA157AB2883656.title: "Шина экспорта"
+	quest.1626A8B74F6D8EB3.quest_desc: ["Подключает сундуки как хранилище."]
+	quest.1626A8B74F6D8EB3.title: "Шина хранения"
+	quest.287B779D66B1F80B.quest_desc: ["Держит запас нужных предметов."]
+	quest.287B779D66B1F80B.title: "Интерфейс МЭ"
+	quest.196B69D12EA24AFC.quest_desc: ["Сигнал по количеству предметов."]
+	quest.196B69D12EA24AFC.title: "Излучатель уровня"
+	quest.7F7B6CC006C5E83E.quest_desc: ["Даёт больше каналов для большой сети."]
+	quest.7F7B6CC006C5E83E.title: "Контроллер МЭ"
+	quest.76A07C7A5D8CCEA1.quest_desc: ["Передаёт каналы по одному кабелю."]
+	quest.76A07C7A5D8CCEA1.title: "P2P-туннель"
+	quest.29ACA0014559AE30.quest_desc: ["Заготовки для автокрафта."]
+	quest.29ACA0014559AE30.title: "Пустые шаблоны"
+	quest.124E9F854A7ECC60.quest_desc: ["Записывает рецепты."]
+	quest.124E9F854A7ECC60.title: "Терминал шаблонов"
+	quest.46EC6107A492EFA3.quest_desc: ["Отдаёт ингредиенты машинам."]
+	quest.46EC6107A492EFA3.title: "Поставщик шаблонов"
+	quest.65D6B5CC576260C1.quest_desc: ["Крафтит за вас."]
+	quest.65D6B5CC576260C1.title: "Молекулярный сборщик"
+	quest.264A59D8973626BD.quest_desc: ["Основа процессора крафта."]
+	quest.264A59D8973626BD.title: "Блок создания"
+	quest.1AC17CEF289F011F.quest_desc: ["Без неё задачи не запустить."]
+	quest.1AC17CEF289F011F.title: "Память крафта"
+	quest.7939BEE2D45CCF3A.quest_desc: ["Ускоряет автокрафт."]
+	quest.7939BEE2D45CCF3A.title: "Сопроцессор"
+	quest.55588F5BC867B5D0.quest_desc: ["Все шаблоны в одном окне."]
+	quest.55588F5BC867B5D0.title: "Терминал доступа к шаблонам"
+	quest.1B50E134EF7825E3.quest_desc: ["Ускоряют машины и шины."]
+	quest.1B50E134EF7825E3.title: "Карты ускорения"
+	quest.678FEF380B93CC87.quest_desc: ["Открывает беспроводной доступ."]
+	quest.678FEF380B93CC87.title: "Точка доступа"
+	quest.4E13CADB5AA675B5.quest_desc: ["Склад в кармане."]
+	quest.4E13CADB5AA675B5.title: "Беспроводной терминал крафта"
+	quest.545078609CAC1271.quest_desc: ["Кодируйте рецепты на ходу."]
+	quest.545078609CAC1271.title: "Беспроводные шаблоны"
+	quest.3CC211C6D97753EF.quest_desc: ["Собирает дроп прямо в сеть."]
+	quest.3CC211C6D97753EF.title: "Карта-магнит"
+	quest.3B2C421262D3FF86.quest_desc: ["Мост между измерениями."]
+	quest.3B2C421262D3FF86.title: "Квантовое кольцо"
+	quest.14C9A5870202453A.quest_desc: ["Сердце квантового моста."]
+	quest.14C9A5870202453A.title: "Квантовая камера"
+	quest.65FE20F0FD4E867B.quest_desc: ["Основа пространственного хранения."]
+	quest.65FE20F0FD4E867B.title: "Пространственные пилоны"
+	quest.4643EE8AB643B3A1.quest_desc: ["Убирает целую область в ячейку и возвращает обратно."]
+	quest.4643EE8AB643B3A1.title: "Пространственный порт"
+	quest.64010A50B81185FB.quest_desc: ["Create Applied Kinetics. Питайте сеть вращением."]
+	quest.64010A50B81185FB.title: "Кинетическое питание"
+	quest.2BC0DB00C93004E8.quest_desc: ["Связывает механизмы Create с сетью."]
+	quest.2BC0DB00C93004E8.title: "ME-прокси"
+	chapter.1B5E4ACDE95199B2.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.1B5E4ACDE95199B2.title: "Applied Energistics"
+	quest.720686A776D18CFE.quest_desc: ["Первый металл Oritech."]
+	quest.720686A776D18CFE.title: "Никель"
+	quest.1676A1B458C4FD39.quest_desc: ["Жжёт топливо и даёт энергию."]
+	quest.1676A1B458C4FD39.title: "Базовый генератор"
+	quest.1819612D7E974F4C.quest_desc: ["Доставляет энергию машинам."]
+	quest.1819612D7E974F4C.title: "Энергопровод"
+	quest.7C9AD74D4BAA8D6D.quest_desc: ["Больше пыли из руды."]
+	quest.7C9AD74D4BAA8D6D.title: "Измельчитель"
+	quest.152EE457923B70F8.quest_desc: ["Переплавляйте пыль в слитки."]
+	quest.152EE457923B70F8.title: "Пыль"
+	quest.2C2501D0D5315693.quest_desc: ["Автоматизируйте подачу."]
+	quest.2C2501D0D5315693.title: "Предметные трубы"
+	quest.3249AECEF22E7F4C.quest_desc: ["Для воды, нефти и прочего."]
+	quest.3249AECEF22E7F4C.title: "Жидкостные трубы"
+	quest.7765794A829AFA5E.quest_desc: ["Ещё выше выход из руды."]
+	quest.7765794A829AFA5E.title: "Кузня фрагментов"
+	quest.428C3A130D261F03.quest_desc: ["Делает компоненты."]
+	quest.428C3A130D261F03.title: "Сборщик"
+	quest.56CF185B4BAF774E.quest_desc: ["Нужны большинству машин."]
+	quest.56CF185B4BAF774E.title: "Моторы"
+	quest.7DB0CDB1AD648682.quest_desc: ["Создаёт сплавы."]
+	quest.7DB0CDB1AD648682.title: "Литейная"
+	quest.2671B607FC764BC0.quest_desc: ["Прочный материал для корпусов."]
+	quest.2671B607FC764BC0.title: "Сталь"
+	quest.2D3058D54CDC1B45.quest_desc: ["Шаг к электронике."]
+	quest.2D3058D54CDC1B45.title: "Пластик"
+	quest.737CB07D1CF8B51D.quest_desc: ["Мозг продвинутых машин."]
+	quest.737CB07D1CF8B51D.title: "Процессор"
+	quest.799CAB362159DE4B.quest_desc: ["Разделяет и обогащает материалы."]
+	quest.799CAB362159DE4B.title: "Центрифуга"
+	quest.2F7FD66E86CD1ED1.quest_desc: ["Топливо и пластик из нефти."]
+	quest.2F7FD66E86CD1ED1.title: "Нефтепереработка"
+	quest.245649921A69818D.quest_desc: ["Высокие технологии."]
+	quest.245649921A69818D.title: "Атомная кузня"
+	quest.1F6D6BBAC42170B2.quest_desc: ["Расширяют возможности машин."]
+	quest.1F6D6BBAC42170B2.title: "Ядра машин"
+	quest.5C96086B9A2C772B.quest_desc: ["Машины работают быстрее."]
+	quest.5C96086B9A2C772B.title: "Модуль скорости"
+	quest.3DF3F0CEC0B38B4E.quest_desc: ["Меньше расход энергии."]
+	quest.3DF3F0CEC0B38B4E.title: "Модуль эффективности"
+	quest.7B07653633DF375B.quest_desc: ["Больше продукции."]
+	quest.7B07653633DF375B.title: "Модуль выхода"
+	quest.363FBE9A99024BBB.quest_desc: ["Энергия без топлива."]
+	quest.363FBE9A99024BBB.title: "Солнечная панель"
+	quest.186BC1FD7230EC1F.quest_desc: ["Запас на ночь."]
+	quest.186BC1FD7230EC1F.title: "Накопитель энергии"
+	quest.6BB36A8F7EE4BF7D.quest_desc: ["Для целого завода."]
+	quest.6BB36A8F7EE4BF7D.title: "Большой накопитель"
+	quest.19CCCA1C1BAFE5AD.quest_desc: ["Бесконечная добыча из рудных узлов."]
+	quest.19CCCA1C1BAFE5AD.title: "Глубинный бур"
+	quest.186563D7EFDD866F.quest_desc: ["Режет, копает, заряжает."]
+	quest.186563D7EFDD866F.title: "Лазерная рука"
+	quest.1C102894B626BBCD.quest_desc: ["Удобный инструмент на энергии."]
+	quest.1C102894B626BBCD.title: "Ручной бур"
+	quest.2579D5D6397D15B0.quest_desc: ["Деревья больше не проблема."]
+	quest.2579D5D6397D15B0.title: "Бензопила"
+	quest.2E03E635BB56A9BE.quest_desc: ["Полёт на топливе."]
+	quest.2E03E635BB56A9BE.title: "Реактивный ранец"
+	quest.478781D12E1E0A34.quest_desc: ["Технологичная защита."]
+	quest.478781D12E1E0A34.title: "Экзоброня"
+	quest.2D4467DB036540D6.quest_desc: ["Начало атомной энергетики Oritech."]
+	quest.2D4467DB036540D6.title: "Контроллер реактора"
+	quest.334E9F72C60A3AA5.quest_desc: ["Источник тепла реактора."]
+	quest.334E9F72C60A3AA5.title: "Топливные стержни"
+	quest.36E668C33C0193DE.quest_desc: ["Следите за температурой."]
+	quest.36E668C33C0193DE.title: "Охлаждение"
+	quest.18FFAAD0D1DF203A.quest_desc: ["Постройте ускоритель частиц."]
+	quest.18FFAAD0D1DF203A.title: "Кольцо ускорителя"
+	quest.39B2DB6F4FB31306.quest_desc: ["Вершина технологий Oritech."]
+	quest.39B2DB6F4FB31306.title: "Ускоритель частиц"
+	chapter.6C4DAEDEBB9B2CFB.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.6C4DAEDEBB9B2CFB.title: "Oritech"
 }

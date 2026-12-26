@@ -1,0 +1,1120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6c4daedebb9b2cfb"
+	group: ""
+	icon: { id: "oritech:pulverizer_block" }
+	id: "6C4DAEDEBB9B2CFB"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "oritech:nickel_ingot" }
+			id: "720686A776D18CFE"
+			rewards: [
+				{
+					id: "7FCF5D4C664FC280"
+					count: 8
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "29A62F0C2430B38C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "67759B3431DD94BB"
+					count: 8L
+					item: { count: 1, id: "oritech:nickel_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.61d
+		}
+		{
+			dependencies: ["720686A776D18CFE"]
+			icon: { id: "oritech:basic_generator_block" }
+			id: "1676A1B458C4FD39"
+			rewards: [
+				{
+					id: "53901D1C8B178113"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "1C43C1E186B2050D"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "771339737E35543D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "732E7672EC51826B"
+					item: { count: 1, id: "oritech:basic_generator_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 12.61d
+		}
+		{
+			dependencies: ["1676A1B458C4FD39"]
+			icon: { id: "oritech:energy_pipe" }
+			id: "1819612D7E974F4C"
+			rewards: [
+				{
+					id: "1522770FDC75D7C1"
+					count: 16
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "4B073567647F911F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "743498FE3780A3B7"
+					count: 16L
+					item: { count: 1, id: "oritech:energy_pipe" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.61d
+		}
+		{
+			dependencies: ["1819612D7E974F4C"]
+			icon: { id: "oritech:pulverizer_block" }
+			id: "7C9AD74D4BAA8D6D"
+			rewards: [
+				{
+					id: "6C492154C4AF9A6B"
+					count: 32
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					id: "4D7BDAF34622347A"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "7BC78CCFDF7802C0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5B72D6DF94A4F214"
+					item: { count: 1, id: "oritech:pulverizer_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.719d
+		}
+		{
+			dependencies: ["7C9AD74D4BAA8D6D"]
+			icon: { id: "oritech:nickel_dust" }
+			id: "152EE457923B70F8"
+			rewards: [
+				{
+					id: "7C26835CBDD02801"
+					count: 32
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					id: "3ECDE7DDE18C92AB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "22284DC2B3872D5F"
+					count: 8L
+					item: { count: 1, id: "oritech:nickel_dust" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1819612D7E974F4C"]
+			icon: { id: "oritech:item_pipe" }
+			id: "2C2501D0D5315693"
+			rewards: [
+				{
+					id: "73C980ACCC196549"
+					count: 2
+					item: { count: 1, id: "oritech:item_filter_block" }
+					type: "item"
+				}
+				{
+					id: "6FE6F1104E87E354"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "246FC1C8CD5010BC"
+					count: 16L
+					item: { count: 1, id: "oritech:item_pipe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1819612D7E974F4C"]
+			icon: { id: "oritech:fluid_pipe" }
+			id: "3249AECEF22E7F4C"
+			rewards: [
+				{
+					id: "64F3697564A02154"
+					count: 4
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+				{
+					id: "611622E56CB90954"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5EFC0F8E7CA67339"
+					count: 16L
+					item: { count: 1, id: "oritech:fluid_pipe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["7C9AD74D4BAA8D6D"]
+			icon: { id: "oritech:fragment_forge_block" }
+			id: "7765794A829AFA5E"
+			rewards: [
+				{
+					id: "393DAC41F199D33B"
+					count: 24
+					item: { count: 1, id: "minecraft:raw_gold" }
+					type: "item"
+				}
+				{
+					id: "34B05E3A2C9BFE48"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "66FAFF0DFBFB913C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "196FE6D69941D66C"
+					item: { count: 1, id: "oritech:fragment_forge_block" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7C9AD74D4BAA8D6D"]
+			icon: { id: "oritech:assembler_block" }
+			id: "428C3A130D261F03"
+			rewards: [
+				{
+					id: "69D7C724AB3A50BD"
+					count: 32
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "5907F054AE87160F"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "282F566781939E9A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "49C710613C6E8453"
+					item: { count: 1, id: "oritech:assembler_block" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 11.438d
+		}
+		{
+			dependencies: ["428C3A130D261F03"]
+			icon: { id: "oritech:motor" }
+			id: "56CF185B4BAF774E"
+			rewards: [
+				{
+					id: "6EC3F9915517DB14"
+					count: 4
+					item: { count: 1, id: "oritech:magnetic_coil" }
+					type: "item"
+				}
+				{
+					id: "5F332B8546A696E4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "315DCD40E1CA550A"
+					count: 4L
+					item: { count: 1, id: "oritech:motor" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.688d
+		}
+		{
+			dependencies: ["428C3A130D261F03"]
+			icon: { id: "oritech:foundry_block" }
+			id: "7DB0CDB1AD648682"
+			rewards: [
+				{
+					id: "3C8EEFB87972E75E"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "1CD966F27D9DE4A0"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "584A3FC40008152E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "775B11AFB4A08E23"
+					item: { count: 1, id: "oritech:foundry_block" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 15.188d
+		}
+		{
+			dependencies: ["7DB0CDB1AD648682"]
+			icon: { id: "oritech:steel_ingot" }
+			id: "2671B607FC764BC0"
+			rewards: [
+				{
+					id: "2414941CE17184F2"
+					count: 8
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "4E43C8BADACB9718"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1B64FC2F120DB7F9"
+					count: 8L
+					item: { count: 1, id: "oritech:steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.875d
+		}
+		{
+			dependencies: ["56CF185B4BAF774E"]
+			icon: { id: "oritech:plastic_sheet" }
+			id: "2D3058D54CDC1B45"
+			rewards: [
+				{
+					id: "334EE9978E8F6277"
+					count: 16
+					item: { count: 1, id: "oritech:raw_biopolymer" }
+					type: "item"
+				}
+				{
+					id: "6F29AB557030D36E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "12D8B1BEBECA19B4"
+					count: 8L
+					item: { count: 1, id: "oritech:plastic_sheet" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.625d
+		}
+		{
+			dependencies: ["2D3058D54CDC1B45"]
+			icon: { id: "oritech:processing_unit" }
+			id: "737CB07D1CF8B51D"
+			rewards: [
+				{
+					id: "1CA641C18D196B5D"
+					count: 16
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "1BFFE2CBA542B57C"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "23D575F7C7C273C5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "429BE598D07EAAA8"
+					count: 4L
+					item: { count: 1, id: "oritech:processing_unit" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 5.625d
+		}
+		{
+			dependencies: ["7DB0CDB1AD648682"]
+			icon: { id: "oritech:centrifuge_block" }
+			id: "799CAB362159DE4B"
+			rewards: [
+				{
+					id: "6AC835219A060624"
+					count: 32
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "13134310F0E76C36"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "1F6668DCAD4CADE7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "797C0A8BB2634F98"
+					item: { count: 1, id: "oritech:centrifuge_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["799CAB362159DE4B"]
+			icon: { id: "oritech:refinery_block" }
+			id: "2F7FD66E86CD1ED1"
+			rewards: [
+				{
+					id: "6B28990ABF154F29"
+					count: 8
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+				{
+					id: "238C9A25F27D5C70"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "657E15432974BACE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7ABC40655C445AA7"
+					item: { count: 1, id: "oritech:refinery_block" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["737CB07D1CF8B51D"]
+			icon: { id: "oritech:atomic_forge_block" }
+			id: "245649921A69818D"
+			rewards: [
+				{
+					id: "57C261DAF827CA66"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "524BF9AC688FCA20"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "65AB0D0014BF0E3A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "22675FC3A1107B30"
+					item: { count: 1, id: "oritech:atomic_forge_block" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["2671B607FC764BC0"]
+			icon: { id: "oritech:machine_core_1" }
+			id: "1F6D6BBAC42170B2"
+			rewards: [
+				{
+					id: "3E4270EF0F003827"
+					count: 8
+					item: { count: 1, id: "oritech:steel_ingot" }
+					type: "item"
+				}
+				{
+					id: "619E585F838798AB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "6C7FE60905844647"
+					count: 4L
+					item: { count: 1, id: "oritech:machine_core_1" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["1F6D6BBAC42170B2"]
+			icon: { id: "oritech:machine_speed_addon" }
+			id: "5C96086B9A2C772B"
+			rewards: [
+				{
+					id: "67CC2CF6A7A6CD6F"
+					count: 4
+					item: { count: 1, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					id: "57916A9D3DECB114"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "57AFDDBDA3C17E7A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "27DBFA3934449C2C"
+					count: 2L
+					item: { count: 1, id: "oritech:machine_speed_addon" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1F6D6BBAC42170B2"]
+			icon: { id: "oritech:machine_efficiency_addon" }
+			id: "3DF3F0CEC0B38B4E"
+			rewards: [
+				{
+					id: "1357FF56CC85DD6E"
+					count: 8
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "346A98CD04F3731E"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "3FE9A40EB95682B0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4F0094C6F9327F94"
+					count: 2L
+					item: { count: 1, id: "oritech:machine_efficiency_addon" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5C96086B9A2C772B"]
+			icon: { id: "oritech:machine_yield_addon" }
+			id: "7B07653633DF375B"
+			rewards: [
+				{
+					id: "2D42BE0F3D1A2B72"
+					count: 4
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "434A3F744B0C9C83"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "4DA28E12E952A1CD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7293CC964DE9D1CF"
+					item: { count: 1, id: "oritech:machine_yield_addon" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["737CB07D1CF8B51D"]
+			icon: { id: "oritech:big_solar_panel_block" }
+			id: "363FBE9A99024BBB"
+			rewards: [
+				{
+					id: "14EFA227E1FB3AD4"
+					count: 32
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					id: "2B026C6C0A62C9C5"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "237F18AA183D7E9B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "750261D6A005B57B"
+					item: { count: 1, id: "oritech:big_solar_panel_block" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2671B607FC764BC0"]
+			icon: { id: "oritech:small_storage_block" }
+			id: "186BC1FD7230EC1F"
+			rewards: [
+				{
+					id: "35EAF74EA9D931A9"
+					count: 64
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "347B5711F473EA29"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "50B0DBBB94E1905B"
+					item: { count: 1, id: "oritech:small_storage_block" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["186BC1FD7230EC1F"]
+			icon: { id: "oritech:large_storage_block" }
+			id: "6BB36A8F7EE4BF7D"
+			rewards: [
+				{
+					id: "68BAF278C7A91C27"
+					item: { count: 1, id: "oritech:advanced_battery" }
+					type: "item"
+				}
+				{
+					id: "6C69572DC91E3D5B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "524F91245FE3927C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3F484521FC78B595"
+					item: { count: 1, id: "oritech:large_storage_block" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7765794A829AFA5E"]
+			icon: { id: "oritech:deep_drill_block" }
+			id: "19CCCA1C1BAFE5AD"
+			rewards: [
+				{
+					id: "2F71E8DD011927B5"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "47AB431A8677EEFA"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "6642F2B6F2B619E1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "740657F2425937EB"
+					item: { count: 1, id: "oritech:deep_drill_block" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["737CB07D1CF8B51D"]
+			icon: { id: "oritech:laser_arm_block" }
+			id: "186563D7EFDD866F"
+			rewards: [
+				{
+					id: "2C558938FD161217"
+					count: 32
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
+					id: "4D52CB01F60EB799"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "3BE1CAA0ACD1B82A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7880F0CF67532A1C"
+					item: { count: 1, id: "oritech:laser_arm_block" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["56CF185B4BAF774E"]
+			icon: { id: "oritech:hand_drill" }
+			id: "1C102894B626BBCD"
+			rewards: [
+				{
+					id: "3FE9CE4BC75BFA2D"
+					count: 24
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "77A31F89A15A8DF1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3041399B08E8F3FC"
+					item: { count: 1, id: "oritech:hand_drill" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["1C102894B626BBCD"]
+			icon: { id: "oritech:chainsaw" }
+			id: "2579D5D6397D15B0"
+			rewards: [
+				{
+					id: "4D0C8CB1AD699312"
+					count: 16
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					id: "583EE00570DFF9B9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3011A8FD0906AC7E"
+					item: { count: 1, id: "oritech:chainsaw" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1C102894B626BBCD"]
+			icon: { id: "oritech:jetpack" }
+			id: "2E03E635BB56A9BE"
+			rewards: [
+				{
+					id: "322149EB65DFF7B0"
+					count: 16
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "6D91531BA384BB40"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "729A3B137A58DD3D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "796A3A75A0910E5F"
+					item: { count: 1, id: "oritech:jetpack" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2E03E635BB56A9BE"]
+			icon: { id: "oritech:exo_chestplate" }
+			id: "478781D12E1E0A34"
+			rewards: [
+				{
+					id: "27CB7F1700D216A7"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "476C045F7D6B8B5B"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "54E5D738D70A0D08"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5BF66E56EABCA0DF"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["245649921A69818D"]
+			icon: { id: "oritech:reactor_controller" }
+			id: "2D4467DB036540D6"
+			rewards: [
+				{
+					id: "3D69972AE6D5C087"
+					count: 8
+					item: { count: 1, id: "oritech:uranium_pellet" }
+					type: "item"
+				}
+				{
+					id: "5045916F38CB17FA"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "1DB0110B53124E6E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "52A420AB2EAD04CD"
+					item: { count: 1, id: "oritech:reactor_controller" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2D4467DB036540D6"]
+			icon: { id: "oritech:reactor_rod" }
+			id: "334E9F72C60A3AA5"
+			rewards: [
+				{
+					id: "738690FC5FB55073"
+					count: 16
+					item: { count: 1, id: "oritech:uranium_pellet" }
+					type: "item"
+				}
+				{
+					id: "653910F37D56D2F5"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "5BAE9A4E05F37A2B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3D6318BD201496A1"
+					count: 4L
+					item: { count: 1, id: "oritech:reactor_rod" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["334E9F72C60A3AA5"]
+			icon: { id: "oritech:reactor_vent" }
+			id: "36E668C33C0193DE"
+			rewards: [
+				{
+					id: "3824518DAF29F140"
+					count: 16
+					item: { count: 1, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+				{
+					id: "1744E1310311A612"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "4337607B31763297"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3F36870DA292FD3D"
+					count: 4L
+					item: { count: 1, id: "oritech:reactor_vent" }
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["245649921A69818D"]
+			icon: { id: "oritech:accelerator_ring" }
+			id: "18FFAAD0D1DF203A"
+			rewards: [
+				{
+					id: "7415EF800B6CADFF"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "7FCE75248E32BE6E"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "459854B2337B0562"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "15C4888CCB77BDB6"
+					count: 16L
+					item: { count: 1, id: "oritech:accelerator_ring" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["18FFAAD0D1DF203A"]
+			icon: { id: "oritech:accelerator_controller" }
+			id: "39B2DB6F4FB31306"
+			rewards: [
+				{
+					id: "47B9BF088A72EE54"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+				{
+					id: "5E1ED85221DB76F7"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "4BE1B348A00CC5B7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7A2D3F83F97DA6EF"
+					item: { count: 1, id: "oritech:accelerator_controller" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 4.5d
+		}
+	]
+}
