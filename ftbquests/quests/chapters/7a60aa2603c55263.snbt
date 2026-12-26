@@ -1,0 +1,1079 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7a60aa2603c55263"
+	group: ""
+	icon: { id: "aeronautics:wooden_propeller" }
+	id: "7A60AA2603C55263"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "create:andesite_alloy" }
+			id: "78B4E8347E354E67"
+			rewards: [
+				{
+					id: "4266613F23C486F1"
+					count: 32
+					item: { count: 1, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+				{
+					id: "268AF6F1AA2162E9"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "34423B8A2CC96EF9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "21DB7D8649FC9BC3"
+					count: 16L
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.19d
+		}
+		{
+			dependencies: ["78B4E8347E354E67"]
+			icon: { id: "simulated:honey_glue" }
+			id: "5C2B788E97296750"
+			rewards: [
+				{
+					id: "5AF0E31C22A2F05E"
+					count: 4
+					item: { count: 1, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
+					id: "2F7A044959656965"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "102C3C97ABDBE9CB"
+					item: { count: 1, id: "simulated:honey_glue" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.19d
+		}
+		{
+			dependencies: ["5C2B788E97296750"]
+			icon: { id: "simulated:physics_assembler" }
+			id: "56165658329983C3"
+			rewards: [
+				{
+					id: "5C8702214D4D0A2E"
+					count: 8
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
+					id: "1CFBB4943483634B"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "220D80E70B083460"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "75083C5AB444E008"
+					item: { count: 1, id: "simulated:physics_assembler" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.19d
+		}
+		{
+			dependencies: ["56165658329983C3"]
+			icon: { id: "simulated:contraption_diagram" }
+			id: "520B915207A74676"
+			rewards: [
+				{
+					id: "3FB529FF3EAEDD38"
+					count: 16
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					id: "1F7C9313B78B72DE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4A68619108586085"
+					item: { count: 1, id: "simulated:contraption_diagram" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.12d
+		}
+		{
+			dependencies: ["56165658329983C3"]
+			icon: { id: "simulated:steering_wheel" }
+			id: "7F92182062FF305A"
+			rewards: [
+				{
+					id: "1705106113A5F903"
+					count: 16
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					id: "6BA5C348F27EF38C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "57C804FBD0B45EE3"
+					item: { count: 1, id: "simulated:steering_wheel" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7F92182062FF305A"]
+			icon: { id: "simulated:throttle_lever" }
+			id: "1983473A9449F6DC"
+			rewards: [
+				{
+					id: "70852F0F23B95D17"
+					count: 16
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "421E3EE66CEB9E59"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2D26BF7C4E83A362"
+					item: { count: 1, id: "simulated:throttle_lever" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["56165658329983C3"]
+			icon: { id: "aeronautics:adjustable_burner" }
+			id: "7DCFC1EC8D5547AD"
+			rewards: [
+				{
+					id: "541BF9AE825ED947"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "3E208BF99FD7309D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4E993D9AD5E675FE"
+					item: { count: 1, id: "aeronautics:adjustable_burner" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.38d
+		}
+		{
+			dependencies: ["7DCFC1EC8D5547AD"]
+			icon: { id: "aeronautics:white_envelope" }
+			id: "1DDF205EE2A42CB8"
+			rewards: [
+				{
+					id: "15236B16642B1C53"
+					count: 32
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+				{
+					id: "34DCC16EE432F20F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "3D0D94EC153E6303"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4CEEE0B4E91F7880"
+					count: 32L
+					item: { count: 1, id: "aeronautics:white_envelope" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1DDF205EE2A42CB8"]
+			icon: { id: "aeronautics:steam_vent" }
+			id: "34A2BC6DF9DBF3B5"
+			rewards: [
+				{
+					id: "2F18355B7A8087BF"
+					count: 8
+					item: { count: 1, id: "create:copper_casing" }
+					type: "item"
+				}
+				{
+					id: "6FFD622EE4674C8D"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "5BF50B2F77F3B164"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3F2B2D0E4C47CEDA"
+					item: { count: 1, id: "aeronautics:steam_vent" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1DDF205EE2A42CB8"]
+			icon: { id: "simulated:altitude_sensor" }
+			id: "20026EBD82CB6C72"
+			rewards: [
+				{
+					id: "77491A03416953F1"
+					count: 16
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "6D445FA667A29803"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5885BADDECB40E8A"
+					item: { count: 1, id: "simulated:altitude_sensor" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["34A2BC6DF9DBF3B5"]
+			icon: { id: "aeronautics:end_stone_powder" }
+			id: "3A2663EFF33CFCBA"
+			rewards: [
+				{
+					id: "24ACC31EE5AE1939"
+					count: 4
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "4249E56F18700A31"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "6B48351B53955528"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "56BB5F5A9DB166B0"
+					count: 8L
+					item: { count: 1, id: "aeronautics:end_stone_powder" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3A2663EFF33CFCBA"]
+			icon: { id: "aeronautics:levitite_blend" }
+			id: "715618E926BFCE5F"
+			rewards: [
+				{
+					id: "19B2D3A7647C5B5C"
+					count: 4
+					item: { count: 1, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+				{
+					id: "26113A1A6B30015E"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "5BC7B886804DC3B0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6023F541B9CEFD31"
+					count: 8L
+					item: { count: 1, id: "aeronautics:levitite_blend" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["56165658329983C3"]
+			icon: { id: "aeronautics:wooden_propeller" }
+			id: "7EF71567CB3C9B06"
+			rewards: [
+				{
+					id: "2DEFE67E6482A7AA"
+					count: 32
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					id: "397C1E3207AA60EF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1BB3338D02421C4D"
+					item: { count: 1, id: "aeronautics:wooden_propeller" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.88d
+		}
+		{
+			dependencies: ["7EF71567CB3C9B06"]
+			icon: { id: "aeronautics:propeller_bearing" }
+			id: "2351E1C44557D573"
+			rewards: [
+				{
+					id: "1AC1758E10F06984"
+					count: 8
+					item: { count: 1, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
+					id: "29377A73A3D89D48"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "27EEE550FA6DF3AA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "47532129FB2BF197"
+					item: { count: 1, id: "aeronautics:propeller_bearing" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["2351E1C44557D573"]
+			icon: { id: "aeronautics:andesite_propeller" }
+			id: "49A9211C3D08A4DD"
+			rewards: [
+				{
+					id: "5A16C196B8871B04"
+					count: 16
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					id: "6997A5752F987776"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "195289E3836AFD89"
+					item: { count: 1, id: "aeronautics:andesite_propeller" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2351E1C44557D573"]
+			icon: { id: "simulated:white_symmetric_sail" }
+			id: "57DC83ED49F92B04"
+			rewards: [
+				{
+					id: "4783707608F19E62"
+					count: 16
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					id: "78F85AD1F01BBC28"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3A14DE04A989A3F8"
+					count: 8L
+					item: { count: 1, id: "simulated:white_symmetric_sail" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["49A9211C3D08A4DD"]
+			icon: { id: "aeronautics:smart_propeller" }
+			id: "2D71F81D13E6B358"
+			rewards: [
+				{
+					id: "24F863B6139992E2"
+					count: 4
+					item: { count: 1, id: "create:electron_tube" }
+					type: "item"
+				}
+				{
+					id: "1DA7E45453F8DCA7"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "6ADB135EC77B1209"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1A9FBF59872D5A0F"
+					item: { count: 1, id: "aeronautics:smart_propeller" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2D71F81D13E6B358"]
+			icon: { id: "simulated:gyroscopic_mechanism" }
+			id: "3FCCB16BD6C39323"
+			rewards: [
+				{
+					id: "4DDF6CDE595D9141"
+					count: 8
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "780FC23A3F950B66"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "65279B1D5807F272"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3294673EFC964452"
+					item: { count: 1, id: "simulated:gyroscopic_mechanism" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3FCCB16BD6C39323"]
+			icon: { id: "aeronautics:gyroscopic_propeller_bearing" }
+			id: "14A527C2324EE1E6"
+			rewards: [
+				{
+					id: "7DEB7352539F35DB"
+					count: 2
+					item: { count: 1, id: "create:precision_mechanism" }
+					type: "item"
+				}
+				{
+					id: "63463E1B72BF476D"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "30BFE4E5F3A8F831"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "13FB67C46880B6C4"
+					item: { count: 1, id: "aeronautics:gyroscopic_propeller_bearing" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7EF71567CB3C9B06"]
+			icon: { id: "simulated:red_portable_engine" }
+			id: "3452BED1536B030C"
+			rewards: [
+				{
+					id: "2898AC904DB26F33"
+					count: 32
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
+					id: "779A9284D402C3FB"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "174D54169DA7F054"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "689787BA3F94C912"
+					item: { count: 1, id: "simulated:red_portable_engine" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3452BED1536B030C"]
+			icon: { id: "simulated:redstone_accumulator" }
+			id: "1223B6B7FB8CF88E"
+			rewards: [
+				{
+					id: "6067599E3888135A"
+					count: 24
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "5BF6C446693BBEC3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3B3705D6E12E7EC9"
+					item: { count: 1, id: "simulated:redstone_accumulator" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7F92182062FF305A"]
+			icon: { id: "simulated:swivel_bearing" }
+			id: "4642210DE7AF541B"
+			rewards: [
+				{
+					id: "6F36A0BCF2799803"
+					count: 4
+					item: { count: 1, id: "create:brass_casing" }
+					type: "item"
+				}
+				{
+					id: "7C966FE7EB6FA87A"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "534D42A739FF0BD2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7750142CB11ADDF7"
+					item: { count: 1, id: "simulated:swivel_bearing" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4642210DE7AF541B"]
+			icon: { id: "simulated:gimbal_sensor" }
+			id: "3EA9791C67E6D2A0"
+			rewards: [
+				{
+					id: "3AEF0BB0A9594BDA"
+					count: 16
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					id: "26707A9E202719E4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "65AF03DF4CAD6F3C"
+					item: { count: 1, id: "simulated:gimbal_sensor" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3EA9791C67E6D2A0"]
+			icon: { id: "simulated:velocity_sensor" }
+			id: "422A3C665FA28337"
+			rewards: [
+				{
+					id: "785023C131D7263B"
+					count: 8
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
+					id: "170DA917770C648C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "6E78E61F340FE5C6"
+					item: { count: 1, id: "simulated:velocity_sensor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["422A3C665FA28337"]
+			icon: { id: "simulated:navigation_table" }
+			id: "347D3DC584862278"
+			rewards: [
+				{
+					id: "75A17E4FBE42512A"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+				{
+					id: "2219A15F1C36DBC3"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "3B69FF7C78ABBD1D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "630F1A2B811CC2B7"
+					item: { count: 1, id: "simulated:navigation_table" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["520B915207A74676"]
+			icon: { id: "simulated:docking_connector" }
+			id: "46E736FCA1C0D7BE"
+			rewards: [
+				{
+					id: "2ED88F783C946613"
+					count: 12
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
+					id: "52B4365C13991B88"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "61EA5092CCFA595C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "175E69B24A8E7980"
+					item: { count: 1, id: "simulated:docking_connector" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["520B915207A74676"]
+			icon: { id: "simulated:rope_coupling" }
+			id: "2433265E9876B02E"
+			rewards: [
+				{
+					id: "6AEAF93DA78CCEEA"
+					count: 24
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+				{
+					id: "401D4F287B7C49BD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "547E280AC9FF6E61"
+					count: 4L
+					item: { count: 1, id: "simulated:rope_coupling" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2433265E9876B02E"]
+			icon: { id: "simulated:rope_winch" }
+			id: "6F59D57FA8FB978E"
+			rewards: [
+				{
+					id: "6D5BD0134FC4911F"
+					count: 12
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5EF933A4FF115AFE"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "68BA1C9D50078476"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4C770AD6617F8E6E"
+					item: { count: 1, id: "simulated:rope_winch" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2433265E9876B02E"]
+			icon: { id: "simulated:plunger_launcher" }
+			id: "46BC72B7BAD4E2DB"
+			rewards: [
+				{
+					id: "7CE7F57B8EA4F39D"
+					count: 8
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					id: "67918BC28AAB09CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "79CAB3E244006B05"
+					item: { count: 1, id: "simulated:plunger_launcher" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7DCFC1EC8D5547AD"]
+			icon: { id: "aeronautics:aviators_goggles" }
+			id: "67564028F70482D0"
+			rewards: [
+				{
+					id: "4405A290E7F389B5"
+					count: 8
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "525CD1D28D43263C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "12018053A43DC5D1"
+					item: { count: 1, id: "aeronautics:aviators_goggles" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["56165658329983C3"]
+			icon: { id: "offroad:wheel_mount" }
+			id: "3B644733A6DC7201"
+			rewards: [
+				{
+					id: "5C05B8777E791E13"
+					count: 16
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					id: "2E4FFEC48C0AB3B5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "507F816C43C279CA"
+					count: 4L
+					item: { count: 1, id: "offroad:wheel_mount" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["3B644733A6DC7201"]
+			icon: { id: "offroad:tire" }
+			id: "40940FBA865251CA"
+			rewards: [
+				{
+					id: "1CF8B8420AEFAF8A"
+					count: 16
+					item: { count: 1, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+				{
+					id: "50A792BA8B07625F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "74F9AAFEA1054469"
+					count: 4L
+					item: { count: 1, id: "offroad:tire" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["40940FBA865251CA"]
+			icon: { id: "offroad:large_tire" }
+			id: "369517D9851CC1CE"
+			rewards: [
+				{
+					id: "60270304DAC1904B"
+					count: 2
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "66B59677BB7E9129"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "1154605E10AF72F0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63B1A26A24BB7E36"
+					count: 4L
+					item: { count: 1, id: "offroad:large_tire" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3B644733A6DC7201"]
+			icon: { id: "offroad:borehead_bearing" }
+			id: "4EB9893D04DC60D7"
+			rewards: [
+				{
+					id: "32C30E388E47F74C"
+					count: 2
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "609DEF61F4E4A167"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "42B5FE132D186588"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "75F79056B8B68683"
+					item: { count: 1, id: "offroad:borehead_bearing" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4EB9893D04DC60D7"]
+			icon: { id: "offroad:rockcutting_wheel" }
+			id: "4942A918AD82E2CE"
+			rewards: [
+				{
+					id: "5837481852F6424E"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "60BB1B8C69D9A8F5"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "7F86049608D39C2A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7AB1FA41368AEB27"
+					item: { count: 1, id: "offroad:rockcutting_wheel" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 18.0d
+		}
+	]
+}

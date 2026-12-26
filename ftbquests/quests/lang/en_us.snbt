@@ -209,4 +209,320 @@
 	reward_table.6A5500D07E433777.title: "Эпический лутбокс"
 	reward_table.753235C215CACD8F.title: "Обычный лутбокс"
 	task.1B6CF94D7451EF8B.title: "Добудьте своё первое дубовое бревно(первое, и далеко не последнее)"
+	chapter.22374FBEE1619A95.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.22374FBEE1619A95.title: "Create: от вала до поезда"
+	quest.1F28D490E8E6A305.quest_desc: ["Андезит плюс железный или цинковый самородок. Из этого сплава начинается весь Create."]
+	quest.1F28D490E8E6A305.title: "Сплав всему голова"
+	quest.69FD84794B48C38B.quest_desc: ["Поворачивает и снимает механизмы. С зажатой W над предметом откроется обучающая сцена (Ponder)."]
+	quest.69FD84794B48C38B.title: "Гаечный ключ"
+	quest.499BA570759D7578.quest_desc: ["Передаёт вращение по прямой."]
+	quest.499BA570759D7578.title: "Вал"
+	quest.393CBFED22E86787.quest_desc: ["Передаёт вращение вбок."]
+	quest.393CBFED22E86787.title: "Шестерня"
+	quest.1DAF8B57FEBC4CBC.quest_desc: ["Соединённая по диагонали с малой, меняет скорость вдвое."]
+	quest.1DAF8B57FEBC4CBC.title: "Большая шестерня"
+	quest.78EFC8AA2796BFBC.quest_desc: ["Правый клик сплавом по обтёсанному бревну."]
+	quest.78EFC8AA2796BFBC.title: "Андезитовый корпус"
+	quest.666F9D79AC874D62.quest_desc: ["Первый источник вращения: крутите сами."]
+	quest.666F9D79AC874D62.title: "Ручной привод"
+	quest.2BB71310991833EB.quest_desc: ["Бесплатная энергия от текущей воды."]
+	quest.2BB71310991833EB.title: "Водяное колесо"
+	quest.65A74D72B6F1947F.quest_desc: ["Медленнее, но заметно сильнее малого."]
+	quest.65A74D72B6F1947F.title: "Большое колесо"
+	quest.772852A569183A18.quest_desc: ["Показывают скорость и нагрузку сети."]
+	quest.772852A569183A18.title: "Инженерные очки"
+	quest.2E0861FD614D885B.quest_desc: ["Следите за скоростью вращения."]
+	quest.2E0861FD614D885B.title: "Спидометр"
+	quest.631371BC665F9DDC.quest_desc: ["Если нагрузка выше мощности, вся сеть встанет."]
+	quest.631371BC665F9DDC.title: "Стрессометр"
+	quest.509A9CA11292BDF1.quest_desc: ["Разводит вращение в четыре стороны."]
+	quest.509A9CA11292BDF1.title: "Угловая передача"
+	quest.72CD320451DC1C82.quest_desc: ["Отключает участок сети сигналом редстоуна."]
+	quest.72CD320451DC1C82.title: "Сцепление"
+	quest.402C82C4469D0041.quest_desc: ["Первая переработка: мука, краски, гравий."]
+	quest.402C82C4469D0041.title: "Жёрнов"
+	quest.7DAE48B77222C1D9.quest_desc: ["Соедините два вала лентой."]
+	quest.7DAE48B77222C1D9.title: "Конвейер"
+	quest.1BFBCABF18AAD59B.quest_desc: ["Площадка под пресс и активатор."]
+	quest.1BFBCABF18AAD59B.title: "Депо"
+	quest.4ED6932D081D6205.quest_desc: ["Кладут предметы на ленту и снимают с неё."]
+	quest.4ED6932D081D6205.title: "Шлюзы"
+	quest.342F14935891EF92.quest_desc: ["Делает листы из слитков."]
+	quest.342F14935891EF92.title: "Механический пресс"
+	quest.2137EB6BFC167747.quest_desc: ["Основа многих деталей."]
+	quest.2137EB6BFC167747.title: "Листовое железо"
+	quest.31F905FA068273CA.quest_desc: ["Через воду промывает, через огонь коптит, через лаву плавит, через огонь душ заколдовывает."]
+	quest.31F905FA068273CA.title: "Вентилятор"
+	quest.7049B2A073648435.quest_desc: ["Работает над чашей."]
+	quest.7049B2A073648435.title: "Смешиватель"
+	quest.7ACCEB13C4E5AECA.quest_desc: ["Ёмкость для смешивания и уплотнения."]
+	quest.7ACCEB13C4E5AECA.title: "Чаша"
+	quest.4FDB21EF1EFB5A77.quest_desc: ["Нужен для латуни."]
+	quest.4FDB21EF1EFB5A77.title: "Цинк"
+	quest.7BDE34BECDADE775.quest_desc: ["Поймайте ею всполоха в крепости Незера."]
+	quest.7BDE34BECDADE775.title: "Клетка для всполоха"
+	quest.6AAA57EAE246EB29.quest_desc: ["Медь плюс цинк в смешивателе с нагревом. Открывает средний этап."]
+	quest.6AAA57EAE246EB29.title: "Латунь"
+	quest.184E66CAD3910AD2.quest_desc: ["Корпус для умных механизмов."]
+	quest.184E66CAD3910AD2.title: "Латунный корпус"
+	quest.3DF3233722428E67.quest_desc: ["Отполируйте розовый кварц наждачной бумагой."]
+	quest.3DF3233722428E67.title: "Розовый кварц"
+	quest.54A6EFACEE56406C.quest_desc: ["Мозги вашей автоматики."]
+	quest.54A6EFACEE56406C.title: "Электронная лампа"
+	quest.5CBE37B03A9B767F.quest_desc: ["Нажимает и использует предметы за вас."]
+	quest.5CBE37B03A9B767F.title: "Активатор"
+	quest.1A50092BCCBB3669.quest_desc: ["Сборочная линия из активаторов по золотому листу. Возможен брак."]
+	quest.1A50092BCCBB3669.title: "Точный механизм"
+	quest.17B5A054CC0386A6.quest_desc: ["Перекладывает предметы между точками."]
+	quest.17B5A054CC0386A6.title: "Механическая рука"
+	quest.4266AFB285EAEC0A.quest_desc: ["Крупные рецепты, недоступные верстаку."]
+	quest.4266AFB285EAEC0A.title: "Механический сборщик"
+	quest.1542CEC3C07FFE62.quest_desc: ["Больше материалов из руды."]
+	quest.1542CEC3C07FFE62.title: "Дробильные колёса"
+	quest.6EDD826BC5C3EE04.quest_desc: ["Задаёт точную скорость вращения."]
+	quest.6EDD826BC5C3EE04.title: "Контроллер скорости"
+	quest.6F35901ACD131F6D.quest_desc: ["Ломает блоки перед собой."]
+	quest.6F35901ACD131F6D.title: "Механический бур"
+	quest.22E2F1674F39C6F3.quest_desc: ["Пилит брёвна и валит деревья."]
+	quest.22E2F1674F39C6F3.title: "Механическая пила"
+	quest.292BEAE31F2D1293.quest_desc: ["Вращает целые конструкции."]
+	quest.292BEAE31F2D1293.title: "Вращатель"
+	quest.23B2559BD6F39D3E.quest_desc: ["Скрепляет блоки в одну конструкцию."]
+	quest.23B2559BD6F39D3E.title: "Суперклей"
+	quest.5A9771B3FC29E731.quest_desc: ["Подшипник и паруса дают много энергии."]
+	quest.5A9771B3FC29E731.title: "Ветряк"
+	quest.55E594B3DF485C7D.quest_desc: ["Чем больше парусов, тем мощнее ветряк."]
+	quest.55E594B3DF485C7D.title: "Паруса"
+	quest.1970CA46A8AD4597.quest_desc: ["Транспорт жидкостей."]
+	quest.1970CA46A8AD4597.title: "Трубы"
+	quest.35A38995BA8E839C.quest_desc: ["Качает жидкость по трубам."]
+	quest.35A38995BA8E839C.title: "Помпа"
+	quest.1D9AD94664EBB698.quest_desc: ["Соединяется в большие резервуары."]
+	quest.1D9AD94664EBB698.title: "Жидкостный бак"
+	quest.4FE4E263269393ED.quest_desc: ["Заливает жидкость в предметы."]
+	quest.4FE4E263269393ED.title: "Излиятель"
+	quest.4725A752ED69FC9A.quest_desc: ["Нагрейте бак с водой и получите мощный привод."]
+	quest.4725A752ED69FC9A.title: "Паровой двигатель"
+	quest.32E5736DC5E2D86D.quest_desc: ["Обсидиановая пыль, лава и пресс."]
+	quest.32E5736DC5E2D86D.title: "Прочный лист"
+	quest.5DE06F768BD0BE6B.quest_desc: ["Начало железной дороги."]
+	quest.5DE06F768BD0BE6B.title: "Рельсы"
+	quest.51CB61B3DF82CE7B.quest_desc: ["Здесь собирают поезда."]
+	quest.51CB61B3DF82CE7B.title: "Станция"
+	quest.6D13CE4426E7B217.quest_desc: ["Поезд будет ездить сам."]
+	quest.6D13CE4426E7B217.title: "Расписание"
+	quest.75FC235C19CB40CB.quest_desc: ["Большой склад для линии."]
+	quest.75FC235C19CB40CB.title: "Хранилище"
+	quest.71B6F8D645C1D344.quest_desc: ["Складывает предметы в посылки."]
+	quest.71B6F8D645C1D344.title: "Упаковщик"
+	quest.6A9CBEC7E6022128.quest_desc: ["Объединяет хранилища в сеть."]
+	quest.6A9CBEC7E6022128.title: "Складская связь"
+	quest.7A2A8DE55B79C134.quest_desc: ["Заказывайте товары со склада."]
+	quest.7A2A8DE55B79C134.title: "Складской тикер"
+	quest.6EF300C5176AA895.quest_desc: ["Сетевой интерфейс для вашего склада."]
+	quest.6EF300C5176AA895.title: "StockBridge"
+	quest.5BBC4A5B2E9DB9C8.quest_desc: ["Автоматизирует работу разделочной доски."]
+	quest.5BBC4A5B2E9DB9C8.title: "Ломтерезка"
+	quest.1A2279CC1DDC555C.quest_desc: ["Поливает грядки под собой."]
+	quest.1A2279CC1DDC555C.title: "Ороситель"
+	quest.4B4EA780E5B704D4.quest_desc: ["Подкормка для автоматической фермы."]
+	quest.4B4EA780E5B704D4.title: "Удобрение"
+	quest.7511344EF952CD1D.quest_desc: ["Create: Connected. Тормозит сеть по сигналу."]
+	quest.7511344EF952CD1D.title: "Кинетический тормоз"
+	quest.17DAA1D00ED8FDA2.quest_desc: ["Настраиваемое направление вращения."]
+	quest.17DAA1D00ED8FDA2.title: "Латунная передача"
+	quest.303D0AC837A320C1.quest_desc: ["Запасает вращение впрок."]
+	quest.303D0AC837A320C1.title: "Кинетический накопитель"
+	quest.1F949C81DA7B1490.quest_desc: ["Вертикальное хранилище предметов."]
+	quest.1F949C81DA7B1490.title: "Силос"
+	quest.646DDBF9BFDC9C19.quest_desc: ["Заготовка для компактной обработки вентилятором."]
+	quest.646DDBF9BFDC9C19.title: "Катализатор"
+	quest.7A93467E9296C5EE.quest_desc: ["Create Deco. Промышленный стиль для базы."]
+	quest.7A93467E9296C5EE.title: "Листовая обшивка"
+	quest.6A2AF8CE6D0BA968.quest_desc: ["Проходы над механизмами."]
+	quest.6A2AF8CE6D0BA968.title: "Мостки"
+	quest.183E1D6D20A33D2F.quest_desc: ["Чтобы конструкции не висели в воздухе."]
+	quest.183E1D6D20A33D2F.title: "Опоры"
+	quest.34CEE8767788B30C.quest_desc: ["Свет для вашего цеха."]
+	quest.34CEE8767788B30C.title: "Латунные лампы"
+	quest.1953DA67BD66FBC9.quest_desc: ["Принимает вид блока, которым по ней кликнули."]
+	quest.1953DA67BD66FBC9.title: "Маскировка"
+	quest.4398C1673041715D.quest_desc: ["Create: Copycats+. Крыши из любого материала."]
+	quest.4398C1673041715D.title: "Маскирующий склон"
+	quest.51E0F6EF5134956A.quest_desc: ["Тонкие слои для деталей."]
+	quest.51E0F6EF5134956A.title: "Маскирующий слой"
+	chapter.7A60AA2603C55263.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.7A60AA2603C55263.title: "Воздухоплавание"
+	quest.78B4E8347E354E67.quest_desc: ["Воздухоплаванию нужен крепкий задел из Create."]
+	quest.78B4E8347E354E67.title: "Мечта о небе"
+	quest.5C2B788E97296750.quest_desc: ["Склеивает блоки в будущий летательный аппарат."]
+	quest.5C2B788E97296750.title: "Мёдоклей"
+	quest.56165658329983C3.quest_desc: ["Превращает склеенную постройку в физический объект."]
+	quest.56165658329983C3.title: "Физический сборщик"
+	quest.520B915207A74676.quest_desc: ["Помогает разобраться, как устроен ваш аппарат."]
+	quest.520B915207A74676.title: "Схема штуковины"
+	quest.7F92182062FF305A.quest_desc: ["Без него капитан не капитан."]
+	quest.7F92182062FF305A.title: "Штурвал"
+	quest.1983473A9449F6DC.quest_desc: ["Плавно задаёт силу сигнала."]
+	quest.1983473A9449F6DC.title: "Тяговый рычаг"
+	quest.7DCFC1EC8D5547AD.quest_desc: ["Нагревает воздух под оболочкой."]
+	quest.7DCFC1EC8D5547AD.title: "Горелка аэростата"
+	quest.1DDF205EE2A42CB8.quest_desc: ["Чем больше объём, тем выше подъёмная сила."]
+	quest.1DDF205EE2A42CB8.title: "Оболочка"
+	quest.34A2BC6DF9DBF3B5.quest_desc: ["Другой способ получить подъёмную силу: паром."]
+	quest.34A2BC6DF9DBF3B5.title: "Паровое сопло"
+	quest.20026EBD82CB6C72.quest_desc: ["Выдаёт сигнал в зависимости от высоты."]
+	quest.20026EBD82CB6C72.title: "Датчик высоты"
+	quest.3A2663EFF33CFCBA.quest_desc: ["Сырьё из Края для левитита."]
+	quest.3A2663EFF33CFCBA.title: "Эндерняковый порошок"
+	quest.715618E926BFCE5F.quest_desc: ["Основа парящего камня."]
+	quest.715618E926BFCE5F.title: "Левититовая смесь"
+	quest.7EF71567CB3C9B06.quest_desc: ["Первая тяга."]
+	quest.7EF71567CB3C9B06.title: "Деревянный пропеллер"
+	quest.2351E1C44557D573.quest_desc: ["Позволяет собрать большой винт."]
+	quest.2351E1C44557D573.title: "Пропеллерный подшипник"
+	quest.49A9211C3D08A4DD.quest_desc: ["Крепче и солиднее деревянного."]
+	quest.49A9211C3D08A4DD.title: "Андезитовый пропеллер"
+	quest.57DC83ED49F92B04.quest_desc: ["Лопасти и крылья."]
+	quest.57DC83ED49F92B04.title: "Симметричный парус"
+	quest.2D71F81D13E6B358.quest_desc: ["Пропеллер для продвинутых аппаратов."]
+	quest.2D71F81D13E6B358.title: "Умный пропеллер"
+	quest.3FCCB16BD6C39323.quest_desc: ["Сложная деталь для стабилизации."]
+	quest.3FCCB16BD6C39323.title: "Механизм гироскопа"
+	quest.14A527C2324EE1E6.quest_desc: ["Винт, который держит направление тяги."]
+	quest.14A527C2324EE1E6.title: "Гироскопический подшипник"
+	quest.3452BED1536B030C.quest_desc: ["Топливный двигатель прямо на борту."]
+	quest.3452BED1536B030C.title: "Портативный двигатель"
+	quest.1223B6B7FB8CF88E.quest_desc: ["Сигнал, который нарастает постепенно."]
+	quest.1223B6B7FB8CF88E.title: "Редстоуновый аккумулятор"
+	quest.4642210DE7AF541B.quest_desc: ["Подвижные рули и поворотные части."]
+	quest.4642210DE7AF541B.title: "Физический подшипник"
+	quest.3EA9791C67E6D2A0.quest_desc: ["Сообщает о наклоне аппарата."]
+	quest.3EA9791C67E6D2A0.title: "Гироскопный датчик"
+	quest.422A3C665FA28337.quest_desc: ["Знайте, как быстро летите."]
+	quest.422A3C665FA28337.title: "Датчик скорости"
+	quest.347D3DC584862278.quest_desc: ["Держит курс на цель."]
+	quest.347D3DC584862278.title: "Навигационный стол"
+	quest.46E736FCA1C0D7BE.quest_desc: ["Соединяет корабль с причалом или другим кораблём."]
+	quest.46E736FCA1C0D7BE.title: "Стыковочный порт"
+	quest.2433265E9876B02E.quest_desc: ["Швартовы и тросы."]
+	quest.2433265E9876B02E.title: "Верёвка"
+	quest.6F59D57FA8FB978E.quest_desc: ["Поднимает и опускает груз."]
+	quest.6F59D57FA8FB978E.title: "Лебёдка"
+	quest.46BC72B7BAD4E2DB.quest_desc: ["Забавный и полезный способ зацепиться."]
+	quest.46BC72B7BAD4E2DB.title: "Вантузомёт"
+	quest.67564028F70482D0.quest_desc: ["Стиль настоящего пилота."]
+	quest.67564028F70482D0.title: "Очки авиатора"
+	quest.3B644733A6DC7201.quest_desc: ["Не всё должно летать: соберите вездеход."]
+	quest.3B644733A6DC7201.title: "Колёсное крепление"
+	quest.40940FBA865251CA.quest_desc: ["Колёса для вашей машины."]
+	quest.40940FBA865251CA.title: "Шины"
+	quest.369517D9851CC1CE.quest_desc: ["Для серьёзного бездорожья."]
+	quest.369517D9851CC1CE.title: "Большие шины"
+	quest.4EB9893D04DC60D7.quest_desc: ["Основа передвижной буровой."]
+	quest.4EB9893D04DC60D7.title: "Буровой подшипник"
+	quest.4942A918AD82E2CE.quest_desc: ["Грызёт породу на ходу. Вершина ветки!"]
+	quest.4942A918AD82E2CE.title: "Бурильное колесо"
+	chapter.62B209AC5237E611.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.62B209AC5237E611.title: "Энергия и орудия"
+	quest.516794003ED27EDF.quest_desc: ["Латунь нужна для всей этой ветки."]
+	quest.516794003ED27EDF.title: "Пора электрифицировать"
+	quest.5A4CB6D6E42B38DF.quest_desc: ["Лист под прессом."]
+	quest.5A4CB6D6E42B38DF.title: "Цинковый лист"
+	quest.69D41340CF9D21B9.quest_desc: ["Делает стержни и проволоку."]
+	quest.69D41340CF9D21B9.title: "Прокатный стан"
+	quest.1964466E67DF34A4.quest_desc: ["Заготовки для механизмов."]
+	quest.1964466E67DF34A4.title: "Стержни"
+	quest.3216DBB3B867D24F.quest_desc: ["Без них ток не побежит."]
+	quest.3216DBB3B867D24F.title: "Провода"
+	quest.6E58B5C771ABA6E5.quest_desc: ["Намотайте провод, чтобы тянуть линии."]
+	quest.6E58B5C771ABA6E5.title: "Катушки"
+	quest.1A27611664D8ED16.quest_desc: ["Превращает вращение в энергию FE."]
+	quest.1A27611664D8ED16.title: "Генератор"
+	quest.6F38E5D97A78F650.quest_desc: ["Точки крепления проводов."]
+	quest.6F38E5D97A78F650.title: "Соединители"
+	quest.3717607DC27D0E9E.quest_desc: ["Превращает энергию обратно во вращение."]
+	quest.3717607DC27D0E9E.title: "Электромотор"
+	quest.5B3C82C4A9DADF70.quest_desc: ["Запасает энергию."]
+	quest.5B3C82C4A9DADF70.title: "Аккумулятор"
+	quest.7320E593FCAABC81.quest_desc: ["Управляет передачей энергии сигналом."]
+	quest.7320E593FCAABC81.title: "Редстоуновое реле"
+	quest.789982E6F4909F29.quest_desc: ["Больше мощности на дальние расстояния."]
+	quest.789982E6F4909F29.title: "Высоковольтная линия"
+	quest.2E184934ED456017.quest_desc: ["Сплав золота и серебра для дорогой электроники."]
+	quest.2E184934ED456017.title: "Электрум"
+	quest.7A8CCA228726C3A7.quest_desc: ["Заряжает предметы. Руками не трогать."]
+	quest.7A8CCA228726C3A7.title: "Катушка Теслы"
+	quest.58A2FFF295A97558.quest_desc: ["Топливо из растений."]
+	quest.58A2FFF295A97558.title: "Биомасса"
+	quest.445FFDAFB8792042.quest_desc: ["Жидкое топливо с грядки."]
+	quest.445FFDAFB8792042.title: "Биоэтанол"
+	quest.316962A625DC7105.quest_desc: ["Добро пожаловать в дизельную эпоху."]
+	quest.316962A625DC7105.title: "Кусачки"
+	quest.38F57F525BB1F627.quest_desc: ["Ищите чанки с нефтью."]
+	quest.38F57F525BB1F627.title: "Сканер нефти"
+	quest.3EDF38662E2B9D8C.quest_desc: ["Первая часть нефтяной вышки."]
+	quest.3EDF38662E2B9D8C.title: "Нефтекачка: подшипник"
+	quest.588C62A1E177618A.quest_desc: ["Качает вверх и вниз."]
+	quest.588C62A1E177618A.title: "Нефтекачка: головка"
+	quest.3274363F570319D3.quest_desc: ["Подайте вращение, и нефть пойдёт."]
+	quest.3274363F570319D3.title: "Нефтекачка: привод"
+	quest.1ECF309C342BE469.quest_desc: ["Ваше первое ведро нефти."]
+	quest.1ECF309C342BE469.title: "Чёрное золото"
+	quest.6CDD1A6039A65568.quest_desc: ["Разделяет нефть на топливо."]
+	quest.6CDD1A6039A65568.title: "Дистилляция"
+	quest.3D68E3E5687FB3D2.quest_desc: ["Топливо для мощных двигателей."]
+	quest.3D68E3E5687FB3D2.title: "Дизель"
+	quest.4988EFA62C533DB9.quest_desc: ["Лёгкая фракция нефти."]
+	quest.4988EFA62C533DB9.title: "Бензин"
+	quest.7329BF8A6402E4AD.quest_desc: ["Много вращения из топлива."]
+	quest.7329BF8A6402E4AD.title: "Дизельный двигатель"
+	quest.6CE2C1C530A4B6C2.quest_desc: ["Соседи скажут спасибо."]
+	quest.6CE2C1C530A4B6C2.title: "Глушитель"
+	quest.6EDDADC228D09513.quest_desc: ["Выжмите из двигателя больше."]
+	quest.6EDDADC228D09513.title: "Турбонаддув"
+	quest.418997BE34CE65FD.quest_desc: ["Сердце большого завода."]
+	quest.418997BE34CE65FD.title: "Огромный двигатель"
+	quest.405154E380C36E14.quest_desc: ["Производит жидкости из органики."]
+	quest.405154E380C36E14.title: "Объёмный ферментер"
+	quest.73A0E3A9AE298E3A.quest_desc: ["Начало атомной программы."]
+	quest.73A0E3A9AE298E3A.title: "Реакторная сталь"
+	quest.1A1F61E121E9E1B0.quest_desc: ["Защищает от излучения."]
+	quest.1A1F61E121E9E1B0.title: "Свинец"
+	quest.5C553150C1428472.quest_desc: ["Наденьте костюм до работы с ураном."]
+	quest.5C553150C1428472.title: "Защита от радиации"
+	quest.5DD1A5EA650CD067.quest_desc: ["Особый огонь для переработки урана."]
+	quest.5DD1A5EA650CD067.title: "Обогащающий костёр"
+	quest.2A88083E65106BF6.quest_desc: ["Первый шаг от руды к топливу."]
+	quest.2A88083E65106BF6.title: "Жёлтый кек"
+	quest.7B7C06CC3F3F69F5.quest_desc: ["Топливо реактора."]
+	quest.7B7C06CC3F3F69F5.title: "Урановый стержень"
+	quest.566DAF4DA6F9C043.quest_desc: ["Стены реактора."]
+	quest.566DAF4DA6F9C043.title: "Корпус реактора"
+	quest.7F52F1E5C031E312.quest_desc: ["То, что всё греет."]
+	quest.7F52F1E5C031E312.title: "Ядро реактора"
+	quest.21502F8D5CC95939.quest_desc: ["Соберите по схеме и не забудьте охлаждение."]
+	quest.21502F8D5CC95939.title: "Реактор"
+	quest.58AF5519E3672B0F.quest_desc: ["Металл для первых орудий."]
+	quest.58AF5519E3672B0F.title: "Чугун"
+	quest.54DAF3260F529429.quest_desc: ["Пушки отливают в формах."]
+	quest.54DAF3260F529429.title: "Литейный песок"
+	quest.1C3650EC934909E1.quest_desc: ["Выложите форму орудия."]
+	quest.1C3650EC934909E1.title: "Литейные формы"
+	quest.62B0EE9BC068D719.quest_desc: ["Растачивает отлитый ствол."]
+	quest.62B0EE9BC068D719.title: "Пушечная дрель"
+	quest.2649D2793D92C424.quest_desc: ["Позволяет наводить орудие."]
+	quest.2649D2793D92C424.title: "Крепление пушки"
+	quest.1D2DC941F4B27E26.quest_desc: ["Без пороха пушка просто труба."]
+	quest.1D2DC941F4B27E26.title: "Пороховые заряды"
+	quest.4FD6BD3C913E1A08.quest_desc: ["Первый залп. Цельтесь подальше от базы."]
+	quest.4FD6BD3C913E1A08.title: "Снаряды"
+	quest.411EEBEE07088E56.quest_desc: ["Create Stuff Additions. Первый полёт без крыльев."]
+	quest.411EEBEE07088E56.title: "Реактивный ранец"
+	quest.6FF2251154737B10.quest_desc: ["Копает быстрее кирки."]
+	quest.6FF2251154737B10.title: "Портативная дрель"
+	quest.6E636DF499C0EB6F.quest_desc: ["Усиливает своего владельца."]
+	quest.6E636DF499C0EB6F.title: "Латунный экзоскелет"
+	quest.475AB6944E25C316.quest_desc: ["Летайте дольше и увереннее."]
+	quest.475AB6944E25C316.title: "Латунный ранец"
 }
