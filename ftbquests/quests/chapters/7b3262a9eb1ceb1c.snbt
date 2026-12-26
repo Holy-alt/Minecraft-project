@@ -1,0 +1,1118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7b3262a9eb1ceb1c"
+	group: ""
+	icon: { id: "allthemodium:allthemodium_ingot" }
+	id: "7B3262A9EB1CEB1C"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "alltheores:raw_tin" }
+			id: "64CB4FB50886984D"
+			rewards: [
+				{
+					id: "18A01C02A4E8AB68"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "4EAA9F2732AFE948"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "62E3098322B01522"
+					count: 16L
+					item: { count: 1, id: "alltheores:raw_tin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.688d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "alltheores:lead_ingot" }
+			id: "76B693026BC6E3F7"
+			rewards: [
+				{
+					id: "38ED33F0C37BE5C7"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "5727860D90960C88"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "50D0A80808B17D8F"
+					count: 16L
+					item: { count: 1, id: "alltheores:lead_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.125d
+		}
+		{
+			dependencies: ["76B693026BC6E3F7"]
+			icon: { id: "alltheores:raw_silver" }
+			id: "11DB31A4721C985C"
+			rewards: [
+				{
+					id: "5427F5E4B5D95C3B"
+					count: 8
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "413FCA3A68B864A6"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "2E6C67CBDD3369B6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "20234CE410EB1D9C"
+					count: 8L
+					item: { count: 1, id: "alltheores:raw_silver" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11DB31A4721C985C"]
+			icon: { id: "alltheores:electrum_ingot" }
+			id: "3E8E5C3DBE85BE7A"
+			rewards: [
+				{
+					id: "7EB246A3ACD95289"
+					count: 32
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "3CF8E8834D620D6D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2DBF20750E7E6719"
+					count: 8L
+					item: { count: 1, id: "alltheores:electrum_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "alltheores:raw_nickel" }
+			id: "3D7802B52DF6CDC3"
+			rewards: [
+				{
+					id: "6C963D6567E98688"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5FE49F94850B2A63"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4E5D243CDA31CB6F"
+					count: 8L
+					item: { count: 1, id: "alltheores:raw_nickel" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3D7802B52DF6CDC3"]
+			icon: { id: "alltheores:invar_ingot" }
+			id: "3D7CFBF6920F85E4"
+			rewards: [
+				{
+					id: "2C6529A1F8868A0B"
+					count: 32
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					id: "63B6FB2C330E6ECE"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "4E3A78204084C5FB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1E3F9B502543863A"
+					count: 8L
+					item: { count: 1, id: "alltheores:invar_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "alltheores:bronze_ingot" }
+			id: "74C621A4D8F60749"
+			rewards: [
+				{
+					id: "7E12CD273F3A5B62"
+					count: 16
+					item: { count: 1, id: "alltheores:tin_ingot" }
+					type: "item"
+				}
+				{
+					id: "58ACC43DC771FF85"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "6E714EB81F379B56"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "386D5C3F4403C9D4"
+					count: 16L
+					item: { count: 1, id: "alltheores:bronze_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 16.031d
+		}
+		{
+			dependencies: ["74C621A4D8F60749"]
+			icon: { id: "alltheores:bronze_ore_hammer" }
+			id: "73432F64D67114E0"
+			rewards: [
+				{
+					id: "15B7B0130CDA1159"
+					count: 16
+					item: { count: 1, id: "alltheores:raw_tin" }
+					type: "item"
+				}
+				{
+					id: "777769757E61D40F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "588F9D024393855A"
+					item: { count: 1, id: "alltheores:bronze_ore_hammer" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 16.031d
+		}
+		{
+			dependencies: ["73432F64D67114E0"]
+			icon: { id: "alltheores:iron_dust" }
+			id: "520FDBF553ADDC6E"
+			rewards: [
+				{
+					id: "4208A20FDFD9C24D"
+					count: 16
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					id: "1C87D401898E3E96"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "454DA23A3FCB8B1B"
+					count: 32L
+					item: { count: 1, id: "alltheores:iron_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 14.062d
+		}
+		{
+			dependencies: ["73432F64D67114E0"]
+			icon: { id: "alltheores:iron_plate" }
+			id: "3AC1EA0E2EB96E58"
+			rewards: [
+				{
+					id: "2F2A369F8333B022"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "7F72A2FA81BA0D25"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "10B3FBF429567FE5"
+					count: 16L
+					item: { count: 1, id: "alltheores:iron_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3AC1EA0E2EB96E58"]
+			icon: { id: "alltheores:iron_gear" }
+			id: "671D567442F60D94"
+			rewards: [
+				{
+					id: "5E5B6D826E1B63BC"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "6EB84C2CC993CE1A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1F6685B6624CBFF4"
+					count: 8L
+					item: { count: 1, id: "alltheores:iron_gear" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["520FDBF553ADDC6E"]
+			icon: { id: "alltheores:steel_ingot" }
+			id: "3582D6971E2CFABB"
+			rewards: [
+				{
+					id: "501519DD5FDB73B2"
+					count: 8
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "63564E2F106565A4"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "6637302F71F61BBC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "51247579F72D7194"
+					count: 16L
+					item: { count: 1, id: "alltheores:steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 14.062d
+		}
+		{
+			dependencies: ["76B693026BC6E3F7"]
+			icon: { id: "alltheores:raw_osmium" }
+			id: "29CCBC8BDB638F22"
+			rewards: [
+				{
+					id: "63C3E2AFB2630ED8"
+					count: 2
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "2C08878E7928CCC9"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "54D35DBC970B1A59"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "53D19ED73D3D6AB3"
+					count: 8L
+					item: { count: 1, id: "alltheores:raw_osmium" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["29CCBC8BDB638F22"]
+			icon: { id: "alltheores:raw_uranium" }
+			id: "52AED969CF21DA6D"
+			rewards: [
+				{
+					id: "161EED5A4D674549"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "20851EC47EB51E39"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "16D93320228F2A22"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "516B391B5F4F6A0B"
+					count: 8L
+					item: { count: 1, id: "alltheores:raw_uranium" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["29CCBC8BDB638F22"]
+			icon: { id: "alltheores:raw_platinum" }
+			id: "5D9E64878BDB9F84"
+			rewards: [
+				{
+					id: "5210B96DF48F9F5E"
+					count: 4
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "741374A427B44469"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "14FC4ECF01337750"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "61482A2C140B6AD1"
+					count: 8L
+					item: { count: 1, id: "alltheores:raw_platinum" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "alltheores:ruby" }
+			id: "58EA707512A02C5F"
+			rewards: [
+				{
+					id: "7747C98333B84DFD"
+					count: 4
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "4FF4F78518DBD81E"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "3926380E218E7F7A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2368BC8E8B27DDA4"
+					count: 4L
+					item: { count: 1, id: "alltheores:ruby" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["58EA707512A02C5F"]
+			icon: { id: "alltheores:sapphire" }
+			id: "48D2F60077AC664E"
+			rewards: [
+				{
+					id: "52A8C14B7991018D"
+					count: 4
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "77B4749AEB472243"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5128DFCA483328F1"
+					count: 4L
+					item: { count: 1, id: "alltheores:sapphire" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["48D2F60077AC664E"]
+			icon: { id: "alltheores:peridot" }
+			id: "47E81B11277C903D"
+			rewards: [
+				{
+					id: "18B205906370AFBA"
+					count: 4
+					item: { count: 1, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					id: "50528E4E62E877DF"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "3B574E02213A2249"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1B672888CA47AFCA"
+					count: 4L
+					item: { count: 1, id: "alltheores:peridot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["58EA707512A02C5F"]
+			icon: { id: "alltheores:salt" }
+			id: "18F87458585A336D"
+			rewards: [
+				{
+					id: "3723AAD58ADF9D70"
+					count: 16
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
+					id: "42E422C1D1BA5052"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "73E03D0FEF4D083A"
+					count: 16L
+					item: { count: 1, id: "alltheores:salt" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["3582D6971E2CFABB"]
+			icon: { id: "allthemodium:raw_allthemodium" }
+			id: "56899D5C1FA2510A"
+			rewards: [
+				{
+					id: "4DBDABA2FED2A3D5"
+					count: 2
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "2EEC6BFAFE0282DF"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "54593ABDE21BC895"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4C7B4750A7106AAE"
+					count: 4L
+					item: { count: 1, id: "allthemodium:raw_allthemodium" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 14.062d
+		}
+		{
+			dependencies: ["56899D5C1FA2510A"]
+			icon: { id: "allthemodium:allthemodium_ingot" }
+			id: "4E349DF6412A4585"
+			rewards: [
+				{
+					id: "250966FBA109C1E8"
+					count: 2
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					id: "48BF18FECA0ADCEB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "51830119B99F9877"
+					count: 4L
+					item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 14.062d
+		}
+		{
+			dependencies: ["4E349DF6412A4585"]
+			icon: { id: "allthemodium:allthemodium_pickaxe" }
+			id: "1077D1686981EB04"
+			rewards: [
+				{
+					id: "1C7E31F7B52A32CC"
+					count: 32
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "30AC330A3C1756AE"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "44B9B5DA7361BE31"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3CCA362139B7A832"
+					item: { count: 1, id: "allthemodium:allthemodium_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 11.625d
+		}
+		{
+			dependencies: ["4E349DF6412A4585"]
+			icon: { id: "allthemodium:allthemodium_sword" }
+			id: "3DDA1DB8A9DC5584"
+			rewards: [
+				{
+					id: "1F097ED259D68960"
+					count: 4
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "32AAAB046C94B3AA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "54B924F46EA2E9EC"
+					item: { count: 1, id: "allthemodium:allthemodium_sword" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["4E349DF6412A4585"]
+			icon: { id: "allthemodium:teleport_pad" }
+			id: "398A7B6B034EC041"
+			rewards: [
+				{
+					id: "66B093ECB0D36D30"
+					count: 16
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "36971011A433C511"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "726093AEF5D004E6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "30BA566F6BB1C954"
+					item: { count: 1, id: "allthemodium:teleport_pad" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1077D1686981EB04"]
+			icon: { id: "allthemodium:raw_vibranium" }
+			id: "2A1FB4C20625F4BE"
+			rewards: [
+				{
+					id: "7BF0CB2BC2C23782"
+					count: 4
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					id: "5607A85662FA920A"
+					table_id: 640460263358520973L
+					type: "loot"
+				}
+				{
+					id: "6F78A08BAAC0B26C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7222D75B82BC0135"
+					count: 4L
+					item: { count: 1, id: "allthemodium:raw_vibranium" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 11.625d
+		}
+		{
+			dependencies: ["2A1FB4C20625F4BE"]
+			icon: { id: "allthemodium:vibranium_ingot" }
+			id: "130E0CAA49B3A284"
+			rewards: [
+				{
+					id: "303C185B8BC2C6CD"
+					count: 8
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "54B74C46A22DF67D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "225F5534482CB7E0"
+					count: 4L
+					item: { count: 1, id: "allthemodium:vibranium_ingot" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["130E0CAA49B3A284"]
+			icon: { id: "allthemodium:vibranium_pickaxe" }
+			id: "3553019EF9CFAB1E"
+			rewards: [
+				{
+					id: "3EB00832B50F68B7"
+					count: 64
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					id: "16AF03DBBDEC94B4"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "4417EAE009A8CB03"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "481604DAA5BDBDB1"
+					item: { count: 1, id: "allthemodium:vibranium_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["130E0CAA49B3A284"]
+			icon: { id: "allthemodium:vibranium_chestplate" }
+			id: "31DF3882C45FC331"
+			rewards: [
+				{
+					id: "44DABAB1003C6573"
+					count: 4
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					id: "3C0598EF6321722B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1EE0A7EA2E6A7286"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7F66D8C17A9002A5"
+					item: { count: 1, id: "allthemodium:vibranium_chestplate" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2A1FB4C20625F4BE"]
+			icon: { id: "allthemodium:piglich_heart" }
+			id: "248B11F053A9579A"
+			rewards: [
+				{
+					id: "7CE55FEFF2EAB6F1"
+					count: 8
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "1D78DD7DF308EC6D"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "5F873032F46CEB0E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "47BBE22F99F521F5"
+					item: { count: 1, id: "allthemodium:piglich_heart" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3553019EF9CFAB1E"]
+			icon: { id: "allthemodium:raw_unobtainium" }
+			id: "7971EDD2E38140EB"
+			rewards: [
+				{
+					id: "62249735E01A844A"
+					count: 16
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "3EA89091B6C2A5A5"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "64A5FAB22ACDF4D6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4DC8D30D2C9BF688"
+					count: 4L
+					item: { count: 1, id: "allthemodium:raw_unobtainium" }
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7971EDD2E38140EB"]
+			icon: { id: "allthemodium:unobtainium_ingot" }
+			id: "219CEFF4F062238B"
+			rewards: [
+				{
+					id: "5B115236C7560EBC"
+					count: 4
+					item: { count: 1, id: "minecraft:shulker_shell" }
+					type: "item"
+				}
+				{
+					id: "566A3D53DF4AEE2E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "18BD4B3AD761D1F5"
+					count: 4L
+					item: { count: 1, id: "allthemodium:unobtainium_ingot" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["219CEFF4F062238B"]
+			icon: { id: "allthemodium:unobtainium_pickaxe" }
+			id: "57C0C37A87220400"
+			rewards: [
+				{
+					id: "24184F8048C27188"
+					count: 2
+					item: { count: 1, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					id: "3D89622D959ABF84"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "125D3C29E59ECC38"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "23E29700BD6B0812"
+					item: { count: 1, id: "allthemodium:unobtainium_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["130E0CAA49B3A284"]
+			icon: { id: "allthemodium:vibranium_allthemodium_alloy_ingot" }
+			id: "60216156C113F37B"
+			rewards: [
+				{
+					id: "60E9604B81B3F379"
+					count: 2
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+				{
+					id: "531B566D8D6F256C"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "33FF21D9A3B86D1A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "633640A7B0D70B06"
+					count: 2L
+					item: { count: 1, id: "allthemodium:vibranium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["219CEFF4F062238B"]
+			icon: { id: "allthemodium:unobtainium_vibranium_alloy_ingot" }
+			id: "5A2B7AA36EC7B1A6"
+			rewards: [
+				{
+					id: "33E1130DF4D8A985"
+					count: 4
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+				{
+					id: "4F0DD5A07E6C3039"
+					table_id: 1480937651762026661L
+					type: "loot"
+				}
+				{
+					id: "692D706536A5D096"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5B88A2DD60D2C430"
+					count: 2L
+					item: { count: 1, id: "allthemodium:unobtainium_vibranium_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["219CEFF4F062238B"]
+			icon: { id: "allthemodium:unobtainium_allthemodium_alloy_ingot" }
+			id: "13F31AB7245C0AD1"
+			rewards: [
+				{
+					id: "1E8C274E0DCF31CA"
+					item: { count: 1, id: "minecraft:netherite_block" }
+					type: "item"
+				}
+				{
+					id: "2B8515E82AA9FA5F"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "17C77D361AEAC678"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "138E5E426B41C280"
+					count: 2L
+					item: { count: 1, id: "allthemodium:unobtainium_allthemodium_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 9.0d
+		}
+	]
+}

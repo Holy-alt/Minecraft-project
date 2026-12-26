@@ -769,4 +769,342 @@
 	quest.39B2DB6F4FB31306.title: "Ускоритель частиц"
 	chapter.6C4DAEDEBB9B2CFB.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
 	chapter.6C4DAEDEBB9B2CFB.title: "Oritech"
+	quest.1CC7AFA6B129D3E6.quest_desc: ["Основа Industrial Foregoing: латекс из брёвен, затем пластик."]
+	quest.1CC7AFA6B129D3E6.title: "Пластик"
+	quest.434AA82CFD53A3BA.quest_desc: ["Добывает латекс из брёвен."]
+	quest.434AA82CFD53A3BA.title: "Экстрактор жидкостей"
+	quest.7E6E687455AC6CCE.quest_desc: ["Превращает латекс в каучук."]
+	quest.7E6E687455AC6CCE.title: "Переработка латекса"
+	quest.55B6D74D5E55214E.quest_desc: ["С него начинаются первые машины."]
+	quest.55B6D74D5E55214E.title: "Простейший корпус"
+	quest.2AF676C385B97269.quest_desc: ["Скромный, но рабочий источник энергии."]
+	quest.2AF676C385B97269.title: "Жалкий генератор"
+	quest.6EFC8E36BAB2AAAA.quest_desc: ["Сажает растения за вас."]
+	quest.6EFC8E36BAB2AAAA.title: "Сеятель"
+	quest.38390FD9BC62D426.quest_desc: ["Снимает урожай и рубит деревья."]
+	quest.38390FD9BC62D426.title: "Сборщик урожая"
+	quest.1854556F32B8891B.quest_desc: ["Ускоряет рост."]
+	quest.1854556F32B8891B.title: "Удобритель"
+	quest.502577F317DC271E.quest_desc: ["Собирает отходы от животных."]
+	quest.502577F317DC271E.title: "Коллектор"
+	quest.4478C4F87A0A315B.quest_desc: ["Делает из отходов удобрение."]
+	quest.4478C4F87A0A315B.title: "Компостер стоков"
+	quest.352B10A1E102531F.quest_desc: ["Кормит и разводит животных."]
+	quest.352B10A1E102531F.title: "Кормушка"
+	quest.37125E5DA4C4721A.quest_desc: ["Доит и стрижёт."]
+	quest.37125E5DA4C4721A.title: "Ранчо"
+	quest.6531A7017B1EB2BB.quest_desc: ["Перерабатывает мобов в жидкости."]
+	quest.6531A7017B1EB2BB.title: "Бойня"
+	quest.430BF83CDEF01E34.quest_desc: ["Дроп и опыт без участия игрока."]
+	quest.430BF83CDEF01E34.title: "Дробитель мобов"
+	quest.77CCBA55B242F483.quest_desc: ["Переносите существ в кармане."]
+	quest.77CCBA55B242F483.title: "Поимка мобов"
+	quest.7A50D64FB628A622.quest_desc: ["Размножает пойманное существо."]
+	quest.7A50D64FB628A622.title: "Дубликатор мобов"
+	quest.594D5614A940B1E3.quest_desc: ["Крафт с жидкостями."]
+	quest.594D5614A940B1E3.title: "Камера растворения"
+	quest.4F60401B4443D829.quest_desc: ["Следующий уровень машин."]
+	quest.4F60401B4443D829.title: "Простой корпус"
+	quest.256D36462A84DAE5.quest_desc: ["Ломает блок перед собой."]
+	quest.256D36462A84DAE5.title: "Разрушитель блоков"
+	quest.64E474E3E65B510F.quest_desc: ["Ставит блоки."]
+	quest.64E474E3E65B510F.title: "Установщик блоков"
+	quest.1BEB64D7184106C4.quest_desc: ["Бесконечный камень и производные."]
+	quest.1BEB64D7184106C4.title: "Каменная фабрика"
+	quest.7882E8C74E29A888.quest_desc: ["Плавит пачками."]
+	quest.7882E8C74E29A888.title: "Экономная печь"
+	quest.2B1F5C1A156EB21E.quest_desc: ["Добывает из шлама полезное."]
+	quest.2B1F5C1A156EB21E.title: "Очистка шлама"
+	quest.2096F7A14B100A67.quest_desc: ["Для серьёзной автоматизации."]
+	quest.2096F7A14B100A67.title: "Продвинутый корпус"
+	quest.35E38C3CA646B977.quest_desc: ["Топливо из растений."]
+	quest.35E38C3CA646B977.title: "Биореактор"
+	quest.3B588490820ABBB6.quest_desc: ["Много энергии из грядки."]
+	quest.3B588490820ABBB6.title: "Генератор на биотопливе"
+	quest.46F4E02C09313351.quest_desc: ["Снимает чары на книгу."]
+	quest.46F4E02C09313351.title: "Извлечение чар"
+	quest.563E1C91CF275AFF.quest_desc: ["Переносит чары на предмет."]
+	quest.563E1C91CF275AFF.title: "Наложение чар"
+	quest.52F3E4C47177F21C.quest_desc: ["Добыча руды из пустоты."]
+	quest.52F3E4C47177F21C.title: "Лазерная база"
+	quest.52A14EC21F3D62D9.quest_desc: ["Питает базу лазером."]
+	quest.52A14EC21F3D62D9.title: "Лазерный бур"
+	quest.3481C7D51009ACA2.quest_desc: ["Вершина Industrial Foregoing."]
+	quest.3481C7D51009ACA2.title: "Высший корпус"
+	quest.732E13F618FFAF33.quest_desc: ["Отметьте область для карьера."]
+	quest.732E13F618FFAF33.title: "Маркеры"
+	quest.17F56CBFA76F41A9.quest_desc: ["QuarryPlus копает яму за вас."]
+	quest.17F56CBFA76F41A9.title: "Карьер"
+	quest.20F6B17425331A14.quest_desc: ["Работает на твёрдом топливе."]
+	quest.20F6B17425331A14.title: "Топливный карьер"
+	quest.3A6A408F36E8004B.quest_desc: ["Карьер убирает жидкости."]
+	quest.3A6A408F36E8004B.title: "Модуль помпы"
+	quest.24B43338C375D454.quest_desc: ["Собирает опыт из руды."]
+	quest.24B43338C375D454.title: "Модуль опыта"
+	quest.1119FB4BEAC72C72.quest_desc: ["Намного мощнее обычного."]
+	quest.1119FB4BEAC72C72.title: "Продвинутый карьер"
+	quest.114DFBA8930AD8D4.quest_desc: ["Iron Furnaces: печи быстрее ванильной."]
+	quest.114DFBA8930AD8D4.title: "Железная печь"
+	quest.1970877072953E30.quest_desc: ["Скорость растёт."]
+	quest.1970877072953E30.title: "Золотая печь"
+	quest.3BA997306C0CE2E2.quest_desc: ["Для больших объёмов."]
+	quest.3BA997306C0CE2E2.title: "Алмазная печь"
+	quest.61A8C455BF751DDB.quest_desc: ["Почти мгновенная плавка."]
+	quest.61A8C455BF751DDB.title: "Незеритовая печь"
+	quest.6E2E2DE200C9107D.quest_desc: ["Плавит в несколько слотов сразу."]
+	quest.6E2E2DE200C9107D.title: "Модуль фабрики"
+	quest.6CCE24A505E7DED2.quest_desc: ["Вместительнее обычного."]
+	quest.6CCE24A505E7DED2.title: "Железный сундук"
+	quest.180A62AD3FEE6A8B.quest_desc: ["Много места в одном блоке."]
+	quest.180A62AD3FEE6A8B.title: "Алмазный сундук"
+	quest.6CC967AEA062E3E1.quest_desc: ["Не боится взрывов."]
+	quest.6CC967AEA062E3E1.title: "Обсидиановый сундук"
+	chapter.1547A760F3DF135B.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.1547A760F3DF135B.title: "Автоматизация"
+	quest.16BFC86785DAF7E8.quest_desc: ["Mystical Agriculture: ищите руду процветания."]
+	quest.16BFC86785DAF7E8.title: "Осколки процветания"
+	quest.786E8A36B4EFC4B7.quest_desc: ["Из неё делают все ресурсные семена."]
+	quest.786E8A36B4EFC4B7.title: "Основа семян"
+	quest.50AF08F8645AFD9D.quest_desc: ["Выращивайте или добывайте из мобов."]
+	quest.50AF08F8645AFD9D.title: "Низшая эссенция"
+	quest.28FA8898F941C8B0.quest_desc: ["Повышает уровень эссенции."]
+	quest.28FA8898F941C8B0.title: "Кристалл наполнения"
+	quest.7044D0BFE64525F8.quest_desc: ["Шанс получить больше урожая."]
+	quest.7044D0BFE64525F8.title: "Низшая грядка"
+	quest.368C9C74D4AAC309.quest_desc: ["Собирайте души мобов."]
+	quest.368C9C74D4AAC309.title: "Кинжал душ"
+	quest.2FCDAB32F993C0E0.quest_desc: ["Копит души для семян мобов."]
+	quest.2FCDAB32F993C0E0.title: "Сосуд душ"
+	quest.2DA87CA8BE27DBFA.quest_desc: ["Для основы семян душ."]
+	quest.2DA87CA8BE27DBFA.title: "Слиток душ"
+	quest.6F18F6EFDE4B7A8C.quest_desc: ["Семена с дропом мобов."]
+	quest.6F18F6EFDE4B7A8C.title: "Основа семян душ"
+	quest.3C582C962D3DDB80.quest_desc: ["Призывает нужных мобов."]
+	quest.3C582C962D3DDB80.title: "Спаунер душ"
+	quest.2BFDC44108D429F1.quest_desc: ["Здесь создают семена."]
+	quest.2BFDC44108D429F1.title: "Алтарь наполнения"
+	quest.7CE45162BB1D06EC.quest_desc: ["Расставьте вокруг алтаря."]
+	quest.7CE45162BB1D06EC.title: "Пьедесталы"
+	quest.5A686140346439F3.quest_desc: ["Мгновенный рост культур."]
+	quest.5A686140346439F3.title: "Мистическое удобрение"
+	quest.12B23AFBF564CAAE.quest_desc: ["Второй уровень."]
+	quest.12B23AFBF564CAAE.title: "Эссенция благоразумия"
+	quest.488401C2B29BA6DC.quest_desc: ["Третий уровень."]
+	quest.488401C2B29BA6DC.title: "Терциевая эссенция"
+	quest.29841786C0088441.quest_desc: ["Четвёртый уровень."]
+	quest.29841786C0088441.title: "Имперская эссенция"
+	quest.6C0D31B61E7A970C.quest_desc: ["Пятый уровень."]
+	quest.6C0D31B61E7A970C.title: "Высшая эссенция"
+	quest.3A266BC199ADE777.quest_desc: ["Броня из эссенции."]
+	quest.3A266BC199ADE777.title: "Высшая броня"
+	quest.3B987A3D9D9CDD7B.quest_desc: ["Кристалл, который не тратится."]
+	quest.3B987A3D9D9CDD7B.title: "Вечный кристалл"
+	quest.787AF6E342751CE3.quest_desc: ["Сила за пределами высшей."]
+	quest.787AF6E342751CE3.title: "Пробуждённый слиток"
+	quest.52F75E8D22F68056.quest_desc: ["Для самых могучих предметов."]
+	quest.52F75E8D22F68056.title: "Алтарь пробуждения"
+	quest.5C0F833900E2217C.quest_desc: ["Ускоряет грядки."]
+	quest.5C0F833900E2217C.title: "Лейка"
+	quest.1631D321EDDE22E1.quest_desc: ["Ставьте под грядками."]
+	quest.1631D321EDDE22E1.title: "Ускорители роста"
+	quest.43021A9AA163CC1E.quest_desc: ["Основа машин мода."]
+	quest.43021A9AA163CC1E.title: "Корпус машины"
+	quest.4807DE2E4BD6B8F0.quest_desc: ["Семена обратно в эссенцию."]
+	quest.4807DE2E4BD6B8F0.title: "Переработчик семян"
+	quest.2D01E6BCED368B4B.quest_desc: ["Сам собирает урожай."]
+	quest.2D01E6BCED368B4B.title: "Комбайн"
+	quest.44B474C5B737407C.quest_desc: ["Аугменты для инструментов и брони."]
+	quest.44B474C5B737407C.title: "Стол улучшений"
+	quest.32F7C04E11D469AD.quest_desc: ["Mystical Agradditions: уровень выше высшего."]
+	quest.32F7C04E11D469AD.title: "Безумный слиток"
+	quest.2F7A550AA08129A7.quest_desc: ["Лучшая земля для урожая."]
+	quest.2F7A550AA08129A7.title: "Безумная грядка"
+	quest.43BF8C257D1381AE.quest_desc: ["Без него звёзды не вырастить."]
+	quest.43BF8C257D1381AE.title: "Основание звезды Незера"
+	quest.11F3E4D0F3AFD0A8.quest_desc: ["Лакомство высшего уровня."]
+	quest.11F3E4D0F3AFD0A8.title: "Безумное яблоко"
+	quest.5961E9F39CFD1F2B.quest_desc: ["Кирка, топор и лопата в одном."]
+	quest.5961E9F39CFD1F2B.title: "Высший паксель"
+	quest.6B7132E1C01BE9CB.quest_desc: ["MA Plus: хранилище из эссенции."]
+	quest.6B7132E1C01BE9CB.title: "Эссенциевый сундук"
+	quest.49F0425AC9DCCE1D.quest_desc: ["Плавка на уровне эссенции."]
+	quest.49F0425AC9DCCE1D.title: "Высшая печь"
+	quest.6D11F56F77685BBB.quest_desc: ["Вершина мистического земледелия."]
+	quest.6D11F56F77685BBB.title: "Слиток бесконечности"
+	chapter.4BA229F3B8BE4AC1.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.4BA229F3B8BE4AC1.title: "Мистическое земледелие"
+	quest.64CB4FB50886984D.quest_desc: ["Новые руды AllTheOres: начните с олова."]
+	quest.64CB4FB50886984D.title: "Олово"
+	quest.76B693026BC6E3F7.quest_desc: ["Тяжёлый и полезный."]
+	quest.76B693026BC6E3F7.title: "Свинец"
+	quest.11DB31A4721C985C.quest_desc: ["Нужно для электрума."]
+	quest.11DB31A4721C985C.title: "Серебро"
+	quest.3E8E5C3DBE85BE7A.quest_desc: ["Золото и серебро."]
+	quest.3E8E5C3DBE85BE7A.title: "Электрум"
+	quest.3D7802B52DF6CDC3.quest_desc: ["Нужен для инвара."]
+	quest.3D7802B52DF6CDC3.title: "Никель"
+	quest.3D7CFBF6920F85E4.quest_desc: ["Железо и никель."]
+	quest.3D7CFBF6920F85E4.title: "Инвар"
+	quest.74C621A4D8F60749.quest_desc: ["Медь и олово."]
+	quest.74C621A4D8F60749.title: "Бронза"
+	quest.73432F64D67114E0.quest_desc: ["Дробит руду в пыль."]
+	quest.73432F64D67114E0.title: "Рудный молот"
+	quest.520FDBF553ADDC6E.quest_desc: ["Больше слитков из той же руды."]
+	quest.520FDBF553ADDC6E.title: "Железная пыль"
+	quest.3AC1EA0E2EB96E58.quest_desc: ["Заготовки для машин."]
+	quest.3AC1EA0E2EB96E58.title: "Пластины"
+	quest.671D567442F60D94.quest_desc: ["Детали механизмов."]
+	quest.671D567442F60D94.title: "Шестерни"
+	quest.3582D6971E2CFABB.quest_desc: ["Крепкий сплав."]
+	quest.3582D6971E2CFABB.title: "Сталь"
+	quest.29CCBC8BDB638F22.quest_desc: ["Редкий плотный металл."]
+	quest.29CCBC8BDB638F22.title: "Осмий"
+	quest.52AED969CF21DA6D.quest_desc: ["Добывайте осторожно."]
+	quest.52AED969CF21DA6D.title: "Уран"
+	quest.5D9E64878BDB9F84.quest_desc: ["Дорогой металл."]
+	quest.5D9E64878BDB9F84.title: "Платина"
+	quest.58EA707512A02C5F.quest_desc: ["Самоцветы из глубин."]
+	quest.58EA707512A02C5F.title: "Рубины"
+	quest.48D2F60077AC664E.quest_desc: ["Синие камни."]
+	quest.48D2F60077AC664E.title: "Сапфиры"
+	quest.47E81B11277C903D.quest_desc: ["Зелёные камни."]
+	quest.47E81B11277C903D.title: "Перидоты"
+	quest.18F87458585A336D.quest_desc: ["Простой, но полезный минерал."]
+	quest.18F87458585A336D.title: "Соль"
+	quest.56899D5C1FA2510A.quest_desc: ["Ищите в глубокой тьме незеритовой киркой."]
+	quest.56899D5C1FA2510A.title: "Алмодиум"
+	quest.4E349DF6412A4585.quest_desc: ["Первый из трёх великих металлов."]
+	quest.4E349DF6412A4585.title: "Слиток алмодиума"
+	quest.1077D1686981EB04.quest_desc: ["Открывает вибраниум."]
+	quest.1077D1686981EB04.title: "Кирка из алмодиума"
+	quest.3DDA1DB8A9DC5584.quest_desc: ["Оружие для Незера."]
+	quest.3DDA1DB8A9DC5584.title: "Меч из алмодиума"
+	quest.398A7B6B034EC041.quest_desc: ["Дорога в особые измерения."]
+	quest.398A7B6B034EC041.title: "Телепорт-площадка"
+	quest.2A1FB4C20625F4BE.quest_desc: ["Ждёт вас в Незере."]
+	quest.2A1FB4C20625F4BE.title: "Вибраниум"
+	quest.130E0CAA49B3A284.quest_desc: ["Второй великий металл."]
+	quest.130E0CAA49B3A284.title: "Слиток вибраниума"
+	quest.3553019EF9CFAB1E.quest_desc: ["Открывает унобтаниум."]
+	quest.3553019EF9CFAB1E.title: "Вибраниевая кирка"
+	quest.31DF3882C45FC331.quest_desc: ["Отличная защита."]
+	quest.31DF3882C45FC331.title: "Вибраниевый нагрудник"
+	quest.248B11F053A9579A.quest_desc: ["Трофей с опасного противника."]
+	quest.248B11F053A9579A.title: "Сердце пиглича"
+	quest.7971EDD2E38140EB.quest_desc: ["Ищите в Крае."]
+	quest.7971EDD2E38140EB.title: "Унобтаниум"
+	quest.219CEFF4F062238B.quest_desc: ["Третий великий металл."]
+	quest.219CEFF4F062238B.title: "Слиток унобтаниума"
+	quest.57C0C37A87220400.quest_desc: ["Лучшая кирка."]
+	quest.57C0C37A87220400.title: "Унобтаниевая кирка"
+	quest.60216156C113F37B.quest_desc: ["Вибраниум и алмодиум."]
+	quest.60216156C113F37B.title: "Сплав двух металлов"
+	quest.5A2B7AA36EC7B1A6.quest_desc: ["Унобтаниум и вибраниум."]
+	quest.5A2B7AA36EC7B1A6.title: "Высший сплав"
+	quest.13F31AB7245C0AD1.quest_desc: ["Первый и третий металлы. Вершина ветки."]
+	quest.13F31AB7245C0AD1.title: "Сплав начала и конца"
+	chapter.7B3262A9EB1CEB1C.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.7B3262A9EB1CEB1C.title: "Металлы"
+	quest.36213984ED06E693.quest_desc: ["С него начинается кухня Farmer's Delight."]
+	quest.36213984ED06E693.title: "Первый нож"
+	quest.53CC3B44B57C6A9F.quest_desc: ["Нарезайте ингредиенты ножом."]
+	quest.53CC3B44B57C6A9F.title: "Разделочная доска"
+	quest.5EF9258BC2C8E144.quest_desc: ["Жарьте прямо сверху."]
+	quest.5EF9258BC2C8E144.title: "Плита"
+	quest.44158E043819321D.quest_desc: ["Главный инструмент повара."]
+	quest.44158E043819321D.title: "Кастрюля"
+	quest.1ECA1F7F20B50CCC.quest_desc: ["Жарка на ходу."]
+	quest.1ECA1F7F20B50CCC.title: "Сковорода"
+	quest.3625C4B7B85CC797.quest_desc: ["Срезайте траву ножом."]
+	quest.3625C4B7B85CC797.title: "Солома"
+	quest.468393CB2750DD7A.quest_desc: ["Пригодится для мешков и ковров."]
+	quest.468393CB2750DD7A.title: "Холст"
+	quest.109301F32344F3DA.quest_desc: ["Со временем станет богатой почвой."]
+	quest.109301F32344F3DA.title: "Органический компост"
+	quest.399FD1A96208B473.quest_desc: ["Культуры растут быстрее."]
+	quest.399FD1A96208B473.title: "Богатая почва"
+	quest.42966CF5BC2E3E5C.quest_desc: ["Найдите семена в дикой природе."]
+	quest.42966CF5BC2E3E5C.title: "Помидоры"
+	quest.2BB5D188301B07C6.quest_desc: ["Слёзы повара."]
+	quest.2BB5D188301B07C6.title: "Лук"
+	quest.399C19D4496E7F51.quest_desc: ["Хрустящая основа салатов."]
+	quest.399C19D4496E7F51.title: "Капуста"
+	quest.48C242B829EAD64F.quest_desc: ["Растёт в воде."]
+	quest.48C242B829EAD64F.title: "Рис"
+	quest.2AAA25ED68B46E19.quest_desc: ["Просто и сытно."]
+	quest.2AAA25ED68B46E19.title: "Варёный рис"
+	quest.4B42D7FBDB21977E.quest_desc: ["Рыба и рис."]
+	quest.4B42D7FBDB21977E.title: "Роллы"
+	quest.5A0A787E054A54E1.quest_desc: ["Морская закуска."]
+	quest.5A0A787E054A54E1.title: "Ролл из ламинарии"
+	quest.64573F438A670F8B.quest_desc: ["С яйцом и овощами."]
+	quest.64573F438A670F8B.title: "Жареный рис"
+	quest.7ED0D15F28B6B1D7.quest_desc: ["Основа для пасты."]
+	quest.7ED0D15F28B6B1D7.title: "Томатный соус"
+	quest.380FE9573AE48F82.quest_desc: ["Классика."]
+	quest.380FE9573AE48F82.title: "Паста с фрикадельками"
+	quest.76E1C28A08F01999.quest_desc: ["Овощное рагу."]
+	quest.76E1C28A08F01999.title: "Рататуй"
+	quest.2DC5446AE2D6315A.quest_desc: ["Мука и вода."]
+	quest.2DC5446AE2D6315A.title: "Тесто"
+	quest.7105C1668524AF3B.quest_desc: ["Нарежьте тесто ножом."]
+	quest.7105C1668524AF3B.title: "Сырая паста"
+	quest.482FAADA46C4A22C.quest_desc: ["Для всех пирогов."]
+	quest.482FAADA46C4A22C.title: "Основа пирога"
+	quest.40672655AFED0266.quest_desc: ["Запах дома."]
+	quest.40672655AFED0266.title: "Яблочный пирог"
+	quest.643039287D336DF5.quest_desc: ["Для сладкоежек."]
+	quest.643039287D336DF5.title: "Шоколадный пирог"
+	quest.1140E11B7AD5FE3F.quest_desc: ["Со сладкими ягодами."]
+	quest.1140E11B7AD5FE3F.title: "Чизкейк"
+	quest.50CFD48CDCC55A66.quest_desc: ["Греет в холода."]
+	quest.50CFD48CDCC55A66.title: "Говяжье рагу"
+	quest.34E68939303C76F5.quest_desc: ["Лечит всё."]
+	quest.34E68939303C76F5.title: "Куриный суп"
+	quest.5BBECEA02CD3A5C6.quest_desc: ["Без мяса."]
+	quest.5BBECEA02CD3A5C6.title: "Овощной суп"
+	quest.6D472573A04E7BDB.quest_desc: ["Улов дня."]
+	quest.6D472573A04E7BDB.title: "Рыбный суп"
+	quest.7D7F45C52B3C3B38.quest_desc: ["Осеннее блюдо."]
+	quest.7D7F45C52B3C3B38.title: "Тыквенный суп"
+	quest.1D62A0A9FE7F53CB.quest_desc: ["Тесто и начинка."]
+	quest.1D62A0A9FE7F53CB.title: "Пельмени"
+	quest.3A38FAD19568CDC1.quest_desc: ["Котлета, булка и овощи."]
+	quest.3A38FAD19568CDC1.title: "Гамбургер"
+	quest.519F02A5C5D45D40.quest_desc: ["Завтрак чемпиона."]
+	quest.519F02A5C5D45D40.title: "Яичница с беконом"
+	quest.3E9930D2EF525426.quest_desc: ["Сытный обед."]
+	quest.3E9930D2EF525426.title: "Стейк с картошкой"
+	quest.37335FDF42D12EAE.quest_desc: ["Праздничный стол."]
+	quest.37335FDF42D12EAE.title: "Жареная курица"
+	quest.3A46F1FE65332080.quest_desc: ["Блюдо на компанию."]
+	quest.3A46F1FE65332080.title: "Окорок в меду"
+	quest.27B3F6F91537033F.quest_desc: ["Большое угощение."]
+	quest.27B3F6F91537033F.title: "Пастуший пирог"
+	quest.7134141B63CD7D35.quest_desc: ["Целое блюдо суши."]
+	quest.7134141B63CD7D35.title: "Ассорти из роллов"
+	quest.446627117A1FF28D.quest_desc: ["More Delight: начало бутербродов."]
+	quest.446627117A1FF28D.title: "Ломтики хлеба"
+	quest.26856BE03761616B.quest_desc: ["Хрустящий хлеб."]
+	quest.26856BE03761616B.title: "Тосты"
+	quest.1E1740F8087BA82F.quest_desc: ["Быстрый завтрак."]
+	quest.1E1740F8087BA82F.title: "Тост с яйцом"
+	quest.1E09470B54DB8B2B.quest_desc: ["Сладкое утро."]
+	quest.1E09470B54DB8B2B.title: "Шоколадный тост"
+	quest.3FF42EB6EB16D903.quest_desc: ["Нежный и воздушный."]
+	quest.3FF42EB6EB16D903.title: "Омлет"
+	quest.560379B7DC73ADE3.quest_desc: ["Мягкий гарнир."]
+	quest.560379B7DC73ADE3.title: "Картофельное пюре"
+	quest.54FC098E55371175.quest_desc: ["К любому столу."]
+	quest.54FC098E55371175.title: "Картофельный салат"
+	quest.3C7CE81EB235F287.quest_desc: ["Мясо между хлебом."]
+	quest.3C7CE81EB235F287.title: "Сэндвич со стейком"
+	quest.50DE9230CE3DF391.quest_desc: ["Всё и сразу. Вершина кухни!"]
+	quest.50DE9230CE3DF391.title: "Гигантский бургер"
+	quest.5158AD5AFD8C08E0.quest_desc: ["Острый и долговечный."]
+	quest.5158AD5AFD8C08E0.title: "Алмазный нож"
+	quest.4A4723EF591B5F4B.quest_desc: ["Farmer's Knives: инструмент шеф-повара."]
+	quest.4A4723EF591B5F4B.title: "Нож мастера"
+	chapter.619861CB5E1B54FF.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
+	chapter.619861CB5E1B54FF.title: "Кухня"
 }

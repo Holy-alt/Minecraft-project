@@ -1,0 +1,1365 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1547a760f3df135b"
+	group: ""
+	icon: { id: "industrialforegoing:machine_frame_simple" }
+	id: "1547A760F3DF135B"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "industrialforegoing:plastic" }
+			id: "1CC7AFA6B129D3E6"
+			rewards: [
+				{
+					id: "182F80E90B7B1C02"
+					count: 32
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					id: "663753B76F58BD01"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6354A6F4BFD4C59D"
+					count: 8L
+					item: { count: 1, id: "industrialforegoing:plastic" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.562d
+		}
+		{
+			dependencies: ["1CC7AFA6B129D3E6"]
+			icon: { id: "industrialforegoing:fluid_extractor" }
+			id: "434AA82CFD53A3BA"
+			rewards: [
+				{
+					id: "3A6BBEEA4BE37C7D"
+					count: 32
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					id: "6CF00FF3E377B43F"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "4BA42CE0620B8C93"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3556A951F9B65067"
+					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["434AA82CFD53A3BA"]
+			icon: { id: "industrialforegoing:latex_processing_unit" }
+			id: "7E6E687455AC6CCE"
+			rewards: [
+				{
+					id: "468B755501FC87DB"
+					count: 4
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+				{
+					id: "52B795932B5DA1CF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4407666C1412822D"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.125d
+		}
+		{
+			dependencies: ["7E6E687455AC6CCE"]
+			icon: { id: "industrialforegoing:machine_frame_pity" }
+			id: "55B6D74D5E55214E"
+			rewards: [
+				{
+					id: "1C1C4C14AEC83630"
+					count: 16
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "128C75C50B09D489"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4960347278FF37CC"
+					item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.125d
+		}
+		{
+			dependencies: ["55B6D74D5E55214E"]
+			icon: { id: "industrialforegoing:pitiful_generator" }
+			id: "2AF676C385B97269"
+			rewards: [
+				{
+					id: "15E2BBD8FEAECC74"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "1D0706FF4D426094"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "74DA90F0978B7146"
+					item: { count: 1, id: "industrialforegoing:pitiful_generator" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55B6D74D5E55214E"]
+			icon: { id: "industrialforegoing:plant_sower" }
+			id: "6EFC8E36BAB2AAAA"
+			rewards: [
+				{
+					id: "30F75C666CC8469F"
+					count: 32
+					item: { count: 1, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "37C100C25CC3DF70"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "66F5F1F868067B8D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "16418B800DF2FB0B"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6EFC8E36BAB2AAAA"]
+			icon: { id: "industrialforegoing:plant_gatherer" }
+			id: "38390FD9BC62D426"
+			rewards: [
+				{
+					id: "4CE21AEFED389C58"
+					count: 16
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					id: "2544DE01B9BC31EF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "181297157DEBD93A"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["38390FD9BC62D426"]
+			icon: { id: "industrialforegoing:plant_fertilizer" }
+			id: "1854556F32B8891B"
+			rewards: [
+				{
+					id: "417DC704E2C111DC"
+					count: 32
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "7786B1236BB4C756"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4F452D800F46DB8E"
+					item: { count: 1, id: "industrialforegoing:plant_fertilizer" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["38390FD9BC62D426"]
+			icon: { id: "industrialforegoing:sewer" }
+			id: "502577F317DC271E"
+			rewards: [
+				{
+					id: "5A0B19490D795F7E"
+					count: 4
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
+					id: "1C4534CF2E11D8C1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "4ED8B0292B706B6A"
+					item: { count: 1, id: "industrialforegoing:sewer" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["502577F317DC271E"]
+			icon: { id: "industrialforegoing:sewage_composter" }
+			id: "4478C4F87A0A315B"
+			rewards: [
+				{
+					id: "6CACE6CD100507AF"
+					count: 32
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
+					id: "7496D27D9180C252"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "39A33EC7AD9ED7F2"
+					item: { count: 1, id: "industrialforegoing:sewage_composter" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2AF676C385B97269"]
+			icon: { id: "industrialforegoing:animal_feeder" }
+			id: "352B10A1E102531F"
+			rewards: [
+				{
+					id: "3AA12ADB6D773B9F"
+					count: 32
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					id: "4B1A892FB97D505D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "10B6A97D22C687FC"
+					item: { count: 1, id: "industrialforegoing:animal_feeder" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["352B10A1E102531F"]
+			icon: { id: "industrialforegoing:animal_rancher" }
+			id: "37125E5DA4C4721A"
+			rewards: [
+				{
+					id: "69EAA85EE2284729"
+					count: 4
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+				{
+					id: "4165B2E8EE621AFD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "44A1F8C1B7531A91"
+					item: { count: 1, id: "industrialforegoing:animal_rancher" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37125E5DA4C4721A"]
+			icon: { id: "industrialforegoing:mob_slaughter_factory" }
+			id: "6531A7017B1EB2BB"
+			rewards: [
+				{
+					id: "4A45260732D0BFBA"
+					item: { count: 1, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+				{
+					id: "71BB989613881710"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "64AFD1D3A0B71A4D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "60619BA665FA2CB1"
+					item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6531A7017B1EB2BB"]
+			icon: { id: "industrialforegoing:mob_crusher" }
+			id: "430BF83CDEF01E34"
+			rewards: [
+				{
+					id: "17A430F260FE3CCF"
+					count: 16
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "6D6C5CB2C74ED945"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "2A04EE58B6C5CF8F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "572AE549045A088E"
+					item: { count: 1, id: "industrialforegoing:mob_crusher" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["430BF83CDEF01E34"]
+			icon: { id: "industrialforegoing:mob_imprisonment_tool" }
+			id: "77CCBA55B242F483"
+			rewards: [
+				{
+					id: "24E63159C1DF6419"
+					count: 4
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "78F62A3E856ECA54"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "208387DBFD97ECBB"
+					item: { count: 1, id: "industrialforegoing:mob_imprisonment_tool" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77CCBA55B242F483"]
+			icon: { id: "industrialforegoing:mob_duplicator" }
+			id: "7A50D64FB628A622"
+			rewards: [
+				{
+					id: "4235223125A46F3E"
+					count: 4
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					id: "362401F5250FA6AF"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "441EC16B1855C30E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "236FE23C090B775D"
+					item: { count: 1, id: "industrialforegoing:mob_duplicator" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E6E687455AC6CCE"]
+			icon: { id: "industrialforegoing:dissolution_chamber" }
+			id: "594D5614A940B1E3"
+			rewards: [
+				{
+					id: "7C377D9CEE314F3D"
+					count: 16
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "795213C1852ED360"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "7466412E97017307"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "61E32A869B77AD6F"
+					item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.125d
+		}
+		{
+			dependencies: ["594D5614A940B1E3"]
+			icon: { id: "industrialforegoing:machine_frame_simple" }
+			id: "4F60401B4443D829"
+			rewards: [
+				{
+					id: "5C6DA0FA272F7B41"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "68D029D271971082"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "24D22A33C98BD93C"
+					item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.125d
+		}
+		{
+			dependencies: ["4F60401B4443D829"]
+			icon: { id: "industrialforegoing:block_breaker" }
+			id: "256D36462A84DAE5"
+			rewards: [
+				{
+					id: "2E095EFADB095023"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2ADE97E1D28008E5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1C8376B454DF749D"
+					item: { count: 1, id: "industrialforegoing:block_breaker" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["256D36462A84DAE5"]
+			icon: { id: "industrialforegoing:block_placer" }
+			id: "64E474E3E65B510F"
+			rewards: [
+				{
+					id: "2835F1A1144E683C"
+					count: 64
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+				{
+					id: "7767F504ED7CE7DB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "699C0232033E6976"
+					item: { count: 1, id: "industrialforegoing:block_placer" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["64E474E3E65B510F"]
+			icon: { id: "industrialforegoing:material_stonework_factory" }
+			id: "1BEB64D7184106C4"
+			rewards: [
+				{
+					id: "53758FE7E52FB031"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "24A13465D180F8CA"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "11A42DBF16597714"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "19F8CD1BBDAB11DF"
+					item: { count: 1, id: "industrialforegoing:material_stonework_factory" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4F60401B4443D829"]
+			icon: { id: "industrialforegoing:resourceful_furnace" }
+			id: "7882E8C74E29A888"
+			rewards: [
+				{
+					id: "347209E430AE8B3E"
+					count: 4
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "2246FC5C69232AE6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "345F667125FDAFDB"
+					item: { count: 1, id: "industrialforegoing:resourceful_furnace" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7882E8C74E29A888"]
+			icon: { id: "industrialforegoing:sludge_refiner" }
+			id: "2B1F5C1A156EB21E"
+			rewards: [
+				{
+					id: "1598A7195F461540"
+					count: 32
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+				{
+					id: "7B7F9383FB7BCFB7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2725F543D7601ACE"
+					item: { count: 1, id: "industrialforegoing:sludge_refiner" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4F60401B4443D829"]
+			icon: { id: "industrialforegoing:machine_frame_advanced" }
+			id: "2096F7A14B100A67"
+			rewards: [
+				{
+					id: "7800EF9D782CD44D"
+					count: 2
+					item: { count: 1, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					id: "6FAC9A1DA0C8276B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "7AF584B222AD98D8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3232B895F8829729"
+					item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["2096F7A14B100A67"]
+			icon: { id: "industrialforegoing:bioreactor" }
+			id: "35E38C3CA646B977"
+			rewards: [
+				{
+					id: "6F1B40EA0EA65341"
+					count: 64
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "502B67E85758C8DE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "7A4E99AB01B613AB"
+					item: { count: 1, id: "industrialforegoing:bioreactor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["35E38C3CA646B977"]
+			icon: { id: "industrialforegoing:biofuel_generator" }
+			id: "3B588490820ABBB6"
+			rewards: [
+				{
+					id: "5220388409515D0B"
+					count: 4
+					item: { count: 1, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					id: "250986FFD6C31ABE"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "52082524C28A3DA8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "30F87BE27FCF72A9"
+					item: { count: 1, id: "industrialforegoing:biofuel_generator" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2096F7A14B100A67"]
+			icon: { id: "industrialforegoing:enchantment_extractor" }
+			id: "46F4E02C09313351"
+			rewards: [
+				{
+					id: "54C4D562BAE58F04"
+					count: 8
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					id: "43D8EFAF51210344"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5813B766A10F1658"
+					item: { count: 1, id: "industrialforegoing:enchantment_extractor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["46F4E02C09313351"]
+			icon: { id: "industrialforegoing:enchantment_applicator" }
+			id: "563E1C91CF275AFF"
+			rewards: [
+				{
+					id: "58D5E7E10A3A78FE"
+					count: 4
+					item: { count: 1, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					id: "177CC9814243DAFF"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "626304866FB3E903"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3D67CF8D13FDB18E"
+					item: { count: 1, id: "industrialforegoing:enchantment_applicator" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2096F7A14B100A67"]
+			icon: { id: "industrialforegoing:ore_laser_base" }
+			id: "52F3E4C47177F21C"
+			rewards: [
+				{
+					id: "54F7E263A34D8506"
+					count: 32
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					id: "4A199BA8EC34FDB2"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "41A208C46B05CBE4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "55647B236DD67009"
+					item: { count: 1, id: "industrialforegoing:ore_laser_base" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["52F3E4C47177F21C"]
+			icon: { id: "industrialforegoing:laser_drill" }
+			id: "52A14EC21F3D62D9"
+			rewards: [
+				{
+					id: "2955FCB2CF92927B"
+					count: 16
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					id: "1E9DD20D644624DF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "478AA2DF956DB921"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2096F7A14B100A67"]
+			icon: { id: "industrialforegoing:machine_frame_supreme" }
+			id: "3481C7D51009ACA2"
+			rewards: [
+				{
+					id: "15CBA9DEB0702A3D"
+					count: 4
+					item: { count: 1, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					id: "57622354815F2057"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "30EF0C9833CFFA6D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3D967869974CAA47"
+					item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1CC7AFA6B129D3E6"]
+			icon: { id: "quarryplus:marker" }
+			id: "732E13F618FFAF33"
+			rewards: [
+				{
+					id: "3A0725EC26F52037"
+					count: 16
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "5A9C7D5ECF65ECA6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "10E324779054E94A"
+					count: 3L
+					item: { count: 1, id: "quarryplus:marker" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["732E13F618FFAF33"]
+			icon: { id: "quarryplus:quarry" }
+			id: "17F56CBFA76F41A9"
+			rewards: [
+				{
+					id: "787A387932D8CCBA"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "5999EB8FF68D542B"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1DB006D086EBD7BA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "34D032E95229B54C"
+					item: { count: 1, id: "quarryplus:quarry" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["17F56CBFA76F41A9"]
+			icon: { id: "quarryplus:solid_fuel_quarry" }
+			id: "20F6B17425331A14"
+			rewards: [
+				{
+					id: "335FE1F50160FD1A"
+					count: 8
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "2EB66248752B38CB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "69B93BB4EB544FF2"
+					item: { count: 1, id: "quarryplus:solid_fuel_quarry" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["17F56CBFA76F41A9"]
+			icon: { id: "quarryplus:pump_module" }
+			id: "3A6A408F36E8004B"
+			rewards: [
+				{
+					id: "4C36D37955B3D456"
+					count: 4
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+				{
+					id: "3FA4A7BF69D28CE3"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "150F16761F28C4F5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "62404CD5DFDBA9E8"
+					item: { count: 1, id: "quarryplus:pump_module" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3A6A408F36E8004B"]
+			icon: { id: "quarryplus:exp_module" }
+			id: "24B43338C375D454"
+			rewards: [
+				{
+					id: "1AC7B7EC6857F49B"
+					count: 16
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					id: "3C4B6983F8CD16CF"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "43AFB9F0F93DD175"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "25764CBDAA7EC321"
+					item: { count: 1, id: "quarryplus:exp_module" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["17F56CBFA76F41A9"]
+			icon: { id: "quarryplus:adv_quarry" }
+			id: "1119FB4BEAC72C72"
+			rewards: [
+				{
+					id: "78AA81D47A390A28"
+					item: { count: 1, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					id: "66C7D3DB330DEE34"
+					table_id: 1058738174108762049L
+					type: "loot"
+				}
+				{
+					id: "3C5BA2733686008E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5E303B3AF04C8F46"
+					item: { count: 1, id: "quarryplus:adv_quarry" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1CC7AFA6B129D3E6"]
+			icon: { id: "ironfurnaces:iron_furnace" }
+			id: "114DFBA8930AD8D4"
+			rewards: [
+				{
+					id: "1200961566BD3338"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7B9FBEFECAB1F78C"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "15D17B44A814315D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "33E9325BAA00970F"
+					item: { count: 1, id: "ironfurnaces:iron_furnace" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["114DFBA8930AD8D4"]
+			icon: { id: "ironfurnaces:gold_furnace" }
+			id: "1970877072953E30"
+			rewards: [
+				{
+					id: "315569C178688EFB"
+					count: 8
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "3EF9522A189F33C5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "28D1AED9F007846B"
+					item: { count: 1, id: "ironfurnaces:gold_furnace" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["1970877072953E30"]
+			icon: { id: "ironfurnaces:diamond_furnace" }
+			id: "3BA997306C0CE2E2"
+			rewards: [
+				{
+					id: "4F3719E61618B87F"
+					count: 8
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "3B1F7064CCA0D4BD"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "6497C532FE2F2A16"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "71F864CD2D3CF340"
+					item: { count: 1, id: "ironfurnaces:diamond_furnace" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["3BA997306C0CE2E2"]
+			icon: { id: "ironfurnaces:netherite_furnace" }
+			id: "61A8C455BF751DDB"
+			rewards: [
+				{
+					id: "550B230168FBBADF"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "2B55FC1815938698"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "7B0FAE23A583AF0F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2ABBC5C2089F7068"
+					item: { count: 1, id: "ironfurnaces:netherite_furnace" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3BA997306C0CE2E2"]
+			icon: { id: "ironfurnaces:augment_factory" }
+			id: "6E2E2DE200C9107D"
+			rewards: [
+				{
+					id: "113B1BA8EC02132A"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "2F92A1257DDFEF2E"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1A3E3D59E8368564"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4FB92A7EC764F131"
+					item: { count: 1, id: "ironfurnaces:augment_factory" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1CC7AFA6B129D3E6"]
+			icon: { id: "ironchest:iron_chest" }
+			id: "6CCE24A505E7DED2"
+			rewards: [
+				{
+					id: "40DC93B7D3CB636E"
+					count: 8
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					id: "68CBF866C98BB68B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "66954EA4CC68EF43"
+					item: { count: 1, id: "ironchest:iron_chest" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["6CCE24A505E7DED2"]
+			icon: { id: "ironchest:diamond_chest" }
+			id: "180A62AD3FEE6A8B"
+			rewards: [
+				{
+					id: "71FFBBB64FC91F26"
+					count: 32
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5084F7E328C8EA60"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "57CD69B6119F8A19"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2348825731715C9E"
+					item: { count: 1, id: "ironchest:diamond_chest" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["180A62AD3FEE6A8B"]
+			icon: { id: "ironchest:obsidian_chest" }
+			id: "6CC967AEA062E3E1"
+			rewards: [
+				{
+					id: "21775C871A9E9C2E"
+					count: 16
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					id: "50EEC8A3C3AC0CD3"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "32FEA7FC02530C81"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "532BC8241D8AE779"
+					item: { count: 1, id: "ironchest:obsidian_chest" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 21.0d
+		}
+	]
+}
