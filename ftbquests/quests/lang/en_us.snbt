@@ -697,140 +697,6 @@
 	quest.2BC0DB00C93004E8.title: "ME-прокси"
 	chapter.1B5E4ACDE95199B2.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
 	chapter.1B5E4ACDE95199B2.title: "Applied Energistics"
-	quest.720686A776D18CFE.quest_desc: ["Первый металл Oritech."]
-	quest.720686A776D18CFE.title: "Никель"
-	quest.1676A1B458C4FD39.quest_desc: ["Жжёт топливо и даёт энергию."]
-	quest.1676A1B458C4FD39.title: "Базовый генератор"
-	quest.1819612D7E974F4C.quest_desc: ["Доставляет энергию машинам."]
-	quest.1819612D7E974F4C.title: "Энергопровод"
-	quest.7C9AD74D4BAA8D6D.quest_desc: ["Больше пыли из руды."]
-	quest.7C9AD74D4BAA8D6D.title: "Измельчитель"
-	quest.152EE457923B70F8.quest_desc: ["Переплавляйте пыль в слитки."]
-	quest.152EE457923B70F8.title: "Пыль"
-	quest.2C2501D0D5315693.quest_desc: ["Автоматизируйте подачу."]
-	quest.2C2501D0D5315693.title: "Предметные трубы"
-	quest.3249AECEF22E7F4C.quest_desc: ["Для воды, нефти и прочего."]
-	quest.3249AECEF22E7F4C.title: "Жидкостные трубы"
-	quest.7765794A829AFA5E.quest_desc: ["Ещё выше выход из руды."]
-	quest.7765794A829AFA5E.title: "Кузня фрагментов"
-	quest.428C3A130D261F03.quest_desc: ["Делает компоненты."]
-	quest.428C3A130D261F03.title: "Сборщик"
-	quest.56CF185B4BAF774E.quest_desc: ["Нужны большинству машин."]
-	quest.56CF185B4BAF774E.title: "Моторы"
-	quest.7DB0CDB1AD648682.quest_desc: ["Создаёт сплавы."]
-	quest.7DB0CDB1AD648682.title: "Литейная"
-	quest.2671B607FC764BC0.quest_desc: ["Прочный материал для корпусов."]
-	quest.2671B607FC764BC0.title: "Сталь"
-	quest.2D3058D54CDC1B45.quest_desc: ["Шаг к электронике."]
-	quest.2D3058D54CDC1B45.title: "Пластик"
-	quest.737CB07D1CF8B51D.quest_desc: ["Мозг продвинутых машин."]
-	quest.737CB07D1CF8B51D.title: "Процессор"
-	quest.799CAB362159DE4B.quest_desc: ["Разделяет и обогащает материалы."]
-	quest.799CAB362159DE4B.title: "Центрифуга"
-	quest.2F7FD66E86CD1ED1.quest_desc: ["Топливо и пластик из нефти."]
-	quest.2F7FD66E86CD1ED1.title: "Нефтепереработка"
-	quest.245649921A69818D.quest_desc: ["Высокие технологии."]
-	quest.245649921A69818D.title: "Атомная кузня"
-	quest.1F6D6BBAC42170B2.quest_desc: ["Расширяют возможности машин."]
-	quest.1F6D6BBAC42170B2.title: "Ядра машин"
-	quest.5C96086B9A2C772B.quest_desc: ["Машины работают быстрее."]
-	quest.5C96086B9A2C772B.title: "Модуль скорости"
-	quest.3DF3F0CEC0B38B4E.quest_desc: ["Меньше расход энергии."]
-	quest.3DF3F0CEC0B38B4E.title: "Модуль эффективности"
-	quest.7B07653633DF375B.quest_desc: ["Больше продукции."]
-	quest.7B07653633DF375B.title: "Модуль выхода"
-	quest.363FBE9A99024BBB.quest_desc: ["Энергия без топлива."]
-	quest.363FBE9A99024BBB.title: "Солнечная панель"
-	quest.186BC1FD7230EC1F.quest_desc: ["Запас на ночь."]
-	quest.186BC1FD7230EC1F.title: "Накопитель энергии"
-	quest.6BB36A8F7EE4BF7D.quest_desc: ["Для целого завода."]
-	quest.6BB36A8F7EE4BF7D.title: "Большой накопитель"
-	quest.19CCCA1C1BAFE5AD.quest_desc: ["Бесконечная добыча из рудных узлов."]
-	quest.19CCCA1C1BAFE5AD.title: "Глубинный бур"
-	quest.186563D7EFDD866F.quest_desc: ["Режет, копает, заряжает."]
-	quest.186563D7EFDD866F.title: "Лазерная рука"
-	quest.1C102894B626BBCD.quest_desc: ["Удобный инструмент на энергии."]
-	quest.1C102894B626BBCD.title: "Ручной бур"
-	quest.2579D5D6397D15B0.quest_desc: ["Деревья больше не проблема."]
-	quest.2579D5D6397D15B0.title: "Бензопила"
-	quest.2E03E635BB56A9BE.quest_desc: ["Полёт на топливе."]
-	quest.2E03E635BB56A9BE.title: "Реактивный ранец"
-	quest.478781D12E1E0A34.quest_desc: ["Технологичная защита."]
-	quest.478781D12E1E0A34.title: "Экзоброня"
-	quest.2D4467DB036540D6.quest_desc: ["Начало атомной энергетики Oritech."]
-	quest.2D4467DB036540D6.title: "Контроллер реактора"
-	quest.334E9F72C60A3AA5.quest_desc: ["Источник тепла реактора."]
-	quest.334E9F72C60A3AA5.title: "Топливные стержни"
-	quest.36E668C33C0193DE.quest_desc: ["Следите за температурой."]
-	quest.36E668C33C0193DE.title: "Охлаждение"
-	quest.18FFAAD0D1DF203A.quest_desc: ["Постройте ускоритель частиц."]
-	quest.18FFAAD0D1DF203A.title: "Кольцо ускорителя"
-	quest.39B2DB6F4FB31306.quest_desc: ["Вершина технологий Oritech."]
-	quest.39B2DB6F4FB31306.title: "Ускоритель частиц"
-	chapter.6C4DAEDEBB9B2CFB.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
-	chapter.6C4DAEDEBB9B2CFB.title: "Oritech"
-	quest.1CC7AFA6B129D3E6.quest_desc: ["Основа Industrial Foregoing: латекс из брёвен, затем пластик."]
-	quest.1CC7AFA6B129D3E6.title: "Пластик"
-	quest.434AA82CFD53A3BA.quest_desc: ["Добывает латекс из брёвен."]
-	quest.434AA82CFD53A3BA.title: "Экстрактор жидкостей"
-	quest.7E6E687455AC6CCE.quest_desc: ["Превращает латекс в каучук."]
-	quest.7E6E687455AC6CCE.title: "Переработка латекса"
-	quest.55B6D74D5E55214E.quest_desc: ["С него начинаются первые машины."]
-	quest.55B6D74D5E55214E.title: "Простейший корпус"
-	quest.2AF676C385B97269.quest_desc: ["Скромный, но рабочий источник энергии."]
-	quest.2AF676C385B97269.title: "Жалкий генератор"
-	quest.6EFC8E36BAB2AAAA.quest_desc: ["Сажает растения за вас."]
-	quest.6EFC8E36BAB2AAAA.title: "Сеятель"
-	quest.38390FD9BC62D426.quest_desc: ["Снимает урожай и рубит деревья."]
-	quest.38390FD9BC62D426.title: "Сборщик урожая"
-	quest.1854556F32B8891B.quest_desc: ["Ускоряет рост."]
-	quest.1854556F32B8891B.title: "Удобритель"
-	quest.502577F317DC271E.quest_desc: ["Собирает отходы от животных."]
-	quest.502577F317DC271E.title: "Коллектор"
-	quest.4478C4F87A0A315B.quest_desc: ["Делает из отходов удобрение."]
-	quest.4478C4F87A0A315B.title: "Компостер стоков"
-	quest.352B10A1E102531F.quest_desc: ["Кормит и разводит животных."]
-	quest.352B10A1E102531F.title: "Кормушка"
-	quest.37125E5DA4C4721A.quest_desc: ["Доит и стрижёт."]
-	quest.37125E5DA4C4721A.title: "Ранчо"
-	quest.6531A7017B1EB2BB.quest_desc: ["Перерабатывает мобов в жидкости."]
-	quest.6531A7017B1EB2BB.title: "Бойня"
-	quest.430BF83CDEF01E34.quest_desc: ["Дроп и опыт без участия игрока."]
-	quest.430BF83CDEF01E34.title: "Дробитель мобов"
-	quest.77CCBA55B242F483.quest_desc: ["Переносите существ в кармане."]
-	quest.77CCBA55B242F483.title: "Поимка мобов"
-	quest.7A50D64FB628A622.quest_desc: ["Размножает пойманное существо."]
-	quest.7A50D64FB628A622.title: "Дубликатор мобов"
-	quest.594D5614A940B1E3.quest_desc: ["Крафт с жидкостями."]
-	quest.594D5614A940B1E3.title: "Камера растворения"
-	quest.4F60401B4443D829.quest_desc: ["Следующий уровень машин."]
-	quest.4F60401B4443D829.title: "Простой корпус"
-	quest.256D36462A84DAE5.quest_desc: ["Ломает блок перед собой."]
-	quest.256D36462A84DAE5.title: "Разрушитель блоков"
-	quest.64E474E3E65B510F.quest_desc: ["Ставит блоки."]
-	quest.64E474E3E65B510F.title: "Установщик блоков"
-	quest.1BEB64D7184106C4.quest_desc: ["Бесконечный камень и производные."]
-	quest.1BEB64D7184106C4.title: "Каменная фабрика"
-	quest.7882E8C74E29A888.quest_desc: ["Плавит пачками."]
-	quest.7882E8C74E29A888.title: "Экономная печь"
-	quest.2B1F5C1A156EB21E.quest_desc: ["Добывает из шлама полезное."]
-	quest.2B1F5C1A156EB21E.title: "Очистка шлама"
-	quest.2096F7A14B100A67.quest_desc: ["Для серьёзной автоматизации."]
-	quest.2096F7A14B100A67.title: "Продвинутый корпус"
-	quest.35E38C3CA646B977.quest_desc: ["Топливо из растений."]
-	quest.35E38C3CA646B977.title: "Биореактор"
-	quest.3B588490820ABBB6.quest_desc: ["Много энергии из грядки."]
-	quest.3B588490820ABBB6.title: "Генератор на биотопливе"
-	quest.46F4E02C09313351.quest_desc: ["Снимает чары на книгу."]
-	quest.46F4E02C09313351.title: "Извлечение чар"
-	quest.563E1C91CF275AFF.quest_desc: ["Переносит чары на предмет."]
-	quest.563E1C91CF275AFF.title: "Наложение чар"
-	quest.52F3E4C47177F21C.quest_desc: ["Добыча руды из пустоты."]
-	quest.52F3E4C47177F21C.title: "Лазерная база"
-	quest.52A14EC21F3D62D9.quest_desc: ["Питает базу лазером."]
-	quest.52A14EC21F3D62D9.title: "Лазерный бур"
-	quest.3481C7D51009ACA2.quest_desc: ["Вершина Industrial Foregoing."]
-	quest.3481C7D51009ACA2.title: "Высший корпус"
 	quest.732E13F618FFAF33.quest_desc: ["Отметьте область для карьера."]
 	quest.732E13F618FFAF33.title: "Маркеры"
 	quest.17F56CBFA76F41A9.quest_desc: ["QuarryPlus копает яму за вас."]
@@ -843,22 +709,6 @@
 	quest.24B43338C375D454.title: "Модуль опыта"
 	quest.1119FB4BEAC72C72.quest_desc: ["Намного мощнее обычного."]
 	quest.1119FB4BEAC72C72.title: "Продвинутый карьер"
-	quest.114DFBA8930AD8D4.quest_desc: ["Iron Furnaces: печи быстрее ванильной."]
-	quest.114DFBA8930AD8D4.title: "Железная печь"
-	quest.1970877072953E30.quest_desc: ["Скорость растёт."]
-	quest.1970877072953E30.title: "Золотая печь"
-	quest.3BA997306C0CE2E2.quest_desc: ["Для больших объёмов."]
-	quest.3BA997306C0CE2E2.title: "Алмазная печь"
-	quest.61A8C455BF751DDB.quest_desc: ["Почти мгновенная плавка."]
-	quest.61A8C455BF751DDB.title: "Незеритовая печь"
-	quest.6E2E2DE200C9107D.quest_desc: ["Плавит в несколько слотов сразу."]
-	quest.6E2E2DE200C9107D.title: "Модуль фабрики"
-	quest.6CCE24A505E7DED2.quest_desc: ["Вместительнее обычного."]
-	quest.6CCE24A505E7DED2.title: "Железный сундук"
-	quest.180A62AD3FEE6A8B.quest_desc: ["Много места в одном блоке."]
-	quest.180A62AD3FEE6A8B.title: "Алмазный сундук"
-	quest.6CC967AEA062E3E1.quest_desc: ["Не боится взрывов."]
-	quest.6CC967AEA062E3E1.title: "Обсидиановый сундук"
 	chapter.1547A760F3DF135B.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
 	chapter.1547A760F3DF135B.title: "Автоматизация"
 	quest.16BFC86785DAF7E8.quest_desc: ["Mystical Agriculture: ищите руду процветания."]
@@ -1415,66 +1265,46 @@
 	quest.4D5C2EE7C7FB9B15.title: "Испепелитель"
 	chapter.25B340FB24279E04.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
 	chapter.25B340FB24279E04.title: "Боссы"
-	quest.4CE1E109F769AB17.quest_desc: ["Draconic Evolution: ищите руду дракония."]
-	quest.4CE1E109F769AB17.title: "Драконий прах"
-	quest.437705D818F06DA6.quest_desc: ["Основа эндгейма."]
-	quest.437705D818F06DA6.title: "Слитки дракония"
-	quest.57D5E7C13F5C23EA.quest_desc: ["Нужно почти везде."]
-	quest.57D5E7C13F5C23EA.title: "Дракониевое ядро"
-	quest.7E766D8859F69CED.quest_desc: ["Сердце алтаря слияния."]
-	quest.7E766D8859F69CED.title: "Ядро слияния"
-	quest.7A565DBB3C59B986.quest_desc: ["Расставьте вокруг ядра."]
-	quest.7A565DBB3C59B986.title: "Инжекторы"
-	quest.122928011AE6B90C.quest_desc: ["Получается после победы над Драконом Края."]
-	quest.122928011AE6B90C.title: "Сердце дракона"
-	quest.2C89D78BAABA1325.quest_desc: ["Первый уровень силы."]
-	quest.2C89D78BAABA1325.title: "Ядро виверны"
-	quest.216F82C40B086B38.quest_desc: ["Копает как никогда."]
-	quest.216F82C40B086B38.title: "Кирка виверны"
-	quest.5731150035EA3F66.quest_desc: ["Энергетический клинок."]
-	quest.5731150035EA3F66.title: "Меч виверны"
-	quest.3F15C7CEA5F53B71.quest_desc: ["Энергетическая защита."]
-	quest.3F15C7CEA5F53B71.title: "Нагрудник виверны"
-	quest.4B4ADDB9297750E6.quest_desc: ["Крафт следующего уровня."]
-	quest.4B4ADDB9297750E6.title: "Инжекторы виверны"
-	quest.700DD47F006BF68B.quest_desc: ["Передают энергию без проводов."]
-	quest.700DD47F006BF68B.title: "Энергокристаллы"
-	quest.3574109DE36D8CD3.quest_desc: ["Гигантский накопитель."]
-	quest.3574109DE36D8CD3.title: "Энергетическое ядро"
-	quest.3E2A43448E01AAC9.quest_desc: ["Без них ядро не соберётся."]
-	quest.3E2A43448E01AAC9.title: "Стабилизаторы"
-	quest.20AFDD5255EBAEE3.quest_desc: ["Ввод и вывод энергии."]
-	quest.20AFDD5255EBAEE3.title: "Энергопилоны"
-	quest.233143F1E34D42F2.quest_desc: ["Первое питание."]
-	quest.233143F1E34D42F2.title: "Генератор"
-	quest.1E72B4EB0CBDCF19.quest_desc: ["Автоматически бьёт мобов."]
-	quest.1E72B4EB0CBDCF19.title: "Мясорубка"
-	quest.32E6ABD6F1BF7049.quest_desc: ["Собирает дроп вокруг."]
-	quest.32E6ABD6F1BF7049.title: "Магнит"
-	quest.203086718E9E036C.quest_desc: ["Телепортация в кармане."]
-	quest.203086718E9E036C.title: "Дислокатор"
-	quest.3F3B3DA9215E0AE2.quest_desc: ["Следующая ступень."]
-	quest.3F3B3DA9215E0AE2.title: "Пробуждённое ядро"
-	quest.48C5AFCD1BD8513D.quest_desc: ["Металл драконов."]
-	quest.48C5AFCD1BD8513D.title: "Пробуждённый драконий"
-	quest.164D28EFD7B92CA8.quest_desc: ["Почти неуязвимость."]
-	quest.164D28EFD7B92CA8.title: "Драконический нагрудник"
-	quest.473D1B65AD7ED9B7.quest_desc: ["Оружие против хаоса."]
-	quest.473D1B65AD7ED9B7.title: "Драконический меч"
-	quest.4605AEED3B0E83CF.quest_desc: ["Для дальнего боя."]
-	quest.4605AEED3B0E83CF.title: "Драконический лук"
-	quest.4C914E5C03342ABF.quest_desc: ["Победите хранителя на дальних островах Края."]
-	quest.4C914E5C03342ABF.title: "Страж Хаоса"
-	quest.30D51AFCF09D421E.quest_desc: ["Добудьте из кристалла хаоса."]
-	quest.30D51AFCF09D421E.title: "Осколок хаоса"
-	quest.3C0CC571E3B126B6.quest_desc: ["Высшая технология."]
-	quest.3C0CC571E3B126B6.title: "Хаотическое ядро"
-	quest.535A08B573E260C2.quest_desc: ["Предел защиты."]
-	quest.535A08B573E260C2.title: "Хаотический нагрудник"
-	quest.3327D44E8457A63B.quest_desc: ["Огромная мощь и огромный риск. Следите за полем."]
-	quest.3327D44E8457A63B.title: "Реактор"
-	quest.755464E5F2B7F388.quest_desc: ["Конец пути. Вы прошли сборку!"]
-	quest.755464E5F2B7F388.title: "Посох хаоса"
-	chapter.5EB9552DBF892736.chapter_subtitle: ["Можно проходить одновременно с другими ветками"]
-	chapter.5EB9552DBF892736.title: "Эндгейм"
+	quest.39527BEF771657DD.quest_desc: ["Обложите обычную печь медью."]
+	quest.39527BEF771657DD.title: "Медная печь"
+	quest.114DFBA8930AD8D4.quest_desc: ["Железо вокруг обычной печи, или улучшите медную."]
+	quest.114DFBA8930AD8D4.title: "Железная печь"
+	quest.5DE01E7C74F3ADDE.quest_desc: ["Пригодится серебро."]
+	quest.5DE01E7C74F3ADDE.title: "Серебряная печь"
+	quest.1970877072953E30.quest_desc: ["Следующая ступень после железной."]
+	quest.1970877072953E30.title: "Золотая печь"
+	quest.3BA997306C0CE2E2.quest_desc: ["Алмазы и стекло вокруг золотой печи."]
+	quest.3BA997306C0CE2E2.title: "Алмазная печь"
+	quest.6E2E2DE200C9107D.quest_desc: ["Позволяет печи плавить в несколько потоков."]
+	quest.6E2E2DE200C9107D.title: "Модуль фабрики"
+	quest.402DD8FF20E14C56.quest_desc: ["Алмазная печь, стекло и око Эндера."]
+	quest.402DD8FF20E14C56.title: "Хрустальная печь"
+	quest.27A52EED1912672C.quest_desc: ["Алмазная печь в изумрудах."]
+	quest.27A52EED1912672C.title: "Изумрудная печь"
+	quest.43E95657BEDAFF0A.quest_desc: ["Понадобятся обсидиан и огненные стержни."]
+	quest.43E95657BEDAFF0A.title: "Обсидиановая печь"
+	quest.61A8C455BF751DDB.quest_desc: ["Обсидиановая печь и незеритовый слиток."]
+	quest.61A8C455BF751DDB.title: "Незеритовая печь"
+	quest.06EA9E4D086897F3.quest_desc: ["Нужны слитки и блоки олземодиума."]
+	quest.06EA9E4D086897F3.title: "Печь из олземодиума"
+	quest.4A07F37F5EEF9F14.quest_desc: ["Нужны слитки и блоки вибраниума."]
+	quest.4A07F37F5EEF9F14.title: "Вибраниумовая печь"
+	quest.5C4EC1D7E555C9D0.quest_desc: ["Нужны слитки и блоки анобтаниума."]
+	quest.5C4EC1D7E555C9D0.title: "Анобтаниумовая печь"
+	quest.66FB9FA1021AC497.quest_desc: ["Вершина всех печей. Соберите радужное ядро и обшивку."]
+	quest.66FB9FA1021AC497.title: "Радужная печь"
+	quest.5815E2ED1A949A9A.quest_desc: ["Медь вокруг деревянного сундука."]
+	quest.5815E2ED1A949A9A.title: "Медный сундук"
+	quest.5339A38BDCB33735.quest_desc: ["Сундук в земле. Зачем? Потому что можно."]
+	quest.5339A38BDCB33735.title: "Земляной сундук"
+	quest.6CCE24A505E7DED2.quest_desc: ["Вмещает больше медного."]
+	quest.6CCE24A505E7DED2.title: "Железный сундук"
+	quest.25485905EDD7CC82.quest_desc: ["Обложите железный сундук золотом."]
+	quest.25485905EDD7CC82.title: "Золотой сундук"
+	quest.180A62AD3FEE6A8B.quest_desc: ["Золотой сундук, алмазы и стекло."]
+	quest.180A62AD3FEE6A8B.title: "Алмазный сундук"
+	quest.70450EB98CE3DF36.quest_desc: ["Алмазный сундук в стекле: содержимое видно снаружи."]
+	quest.70450EB98CE3DF36.title: "Хрустальный сундук"
+	quest.6CC967AEA062E3E1.quest_desc: ["Алмазный сундук в обсидиане, не боится взрывов."]
+	quest.6CC967AEA062E3E1.title: "Обсидиановый сундук"
 }

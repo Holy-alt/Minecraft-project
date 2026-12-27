@@ -1114,5 +1114,606 @@
 			x: 26.0d
 			y: 9.0d
 		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "ironfurnaces:copper_furnace" }
+			id: "39527BEF771657DD"
+			rewards: [
+				{
+					id: "4B8B096603B51FC4"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "31DFD88F41C5D056"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "6FAEDA9DFC7E0B83"
+					item: { count: 1, id: "ironfurnaces:copper_furnace" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["39527BEF771657DD"]
+			icon: { id: "ironfurnaces:iron_furnace" }
+			id: "114DFBA8930AD8D4"
+			rewards: [
+				{
+					id: "1200961566BD3338"
+					count: 32
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7B9FBEFECAB1F78C"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "15D17B44A814315D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "33E9325BAA00970F"
+					item: { count: 1, id: "ironfurnaces:iron_furnace" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["114DFBA8930AD8D4"]
+			icon: { id: "ironfurnaces:silver_furnace" }
+			id: "5DE01E7C74F3ADDE"
+			rewards: [
+				{
+					id: "0D51B7242A8C2333"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "327D2923E5C9AB55"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3AB998E3DBD38335"
+					item: { count: 1, id: "ironfurnaces:silver_furnace" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["114DFBA8930AD8D4"]
+			icon: { id: "ironfurnaces:gold_furnace" }
+			id: "1970877072953E30"
+			rewards: [
+				{
+					id: "315569C178688EFB"
+					count: 8
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					id: "3EF9522A189F33C5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "28D1AED9F007846B"
+					item: { count: 1, id: "ironfurnaces:gold_furnace" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["1970877072953E30"]
+			icon: { id: "ironfurnaces:diamond_furnace" }
+			id: "3BA997306C0CE2E2"
+			rewards: [
+				{
+					id: "4F3719E61618B87F"
+					count: 8
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					id: "3B1F7064CCA0D4BD"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "6497C532FE2F2A16"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "71F864CD2D3CF340"
+					item: { count: 1, id: "ironfurnaces:diamond_furnace" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["3BA997306C0CE2E2"]
+			icon: { id: "ironfurnaces:augment_factory" }
+			id: "6E2E2DE200C9107D"
+			rewards: [
+				{
+					id: "113B1BA8EC02132A"
+					count: 4
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					id: "2F92A1257DDFEF2E"
+					table_id: 2710760720221092567L
+					type: "loot"
+				}
+				{
+					id: "1A3E3D59E8368564"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4FB92A7EC764F131"
+					item: { count: 1, id: "ironfurnaces:augment_factory" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3BA997306C0CE2E2"]
+			icon: { id: "ironfurnaces:crystal_furnace" }
+			id: "402DD8FF20E14C56"
+			rewards: [
+				{
+					id: "0565264842A6AC3E"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "061BF75AE7A22444"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3A04948FC2DFBF3E"
+					item: { count: 1, id: "ironfurnaces:crystal_furnace" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 26.5d
+		}
+		{
+			dependencies: ["3BA997306C0CE2E2"]
+			icon: { id: "ironfurnaces:emerald_furnace" }
+			id: "27A52EED1912672C"
+			rewards: [
+				{
+					id: "01BCB81C8BCE66BD"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "53E6F19EA1E8BE58"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7639967792E7ECE8"
+					item: { count: 1, id: "ironfurnaces:emerald_furnace" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["27A52EED1912672C"]
+			icon: { id: "ironfurnaces:obsidian_furnace" }
+			id: "43E95657BEDAFF0A"
+			rewards: [
+				{
+					id: "496B6AEEFFC56AB4"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "00A0436C496E00B3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "69026775B92DE02A"
+					item: { count: 1, id: "ironfurnaces:obsidian_furnace" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["43E95657BEDAFF0A"]
+			icon: { id: "ironfurnaces:netherite_furnace" }
+			id: "61A8C455BF751DDB"
+			rewards: [
+				{
+					id: "550B230168FBBADF"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "2B55FC1815938698"
+					table_id: 7662031236512298871L
+					type: "loot"
+				}
+				{
+					id: "7B0FAE23A583AF0F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2ABBC5C2089F7068"
+					item: { count: 1, id: "ironfurnaces:netherite_furnace" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["61A8C455BF751DDB"]
+			icon: { id: "ironfurnaces:allthemodium_furnace" }
+			id: "06EA9E4D086897F3"
+			rewards: [
+				{
+					id: "6B5EFAD8F9EC9801"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "223640AEC7417DF6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3E27906CFF7E4D60"
+					item: { count: 1, id: "ironfurnaces:allthemodium_furnace" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["06EA9E4D086897F3"]
+			icon: { id: "ironfurnaces:vibranium_furnace" }
+			id: "4A07F37F5EEF9F14"
+			rewards: [
+				{
+					id: "10032317D172B6A0"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "573AC6E13BE135E3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "23EBD4575C65B746"
+					item: { count: 1, id: "ironfurnaces:vibranium_furnace" }
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["4A07F37F5EEF9F14"]
+			icon: { id: "ironfurnaces:unobtainium_furnace" }
+			id: "5C4EC1D7E555C9D0"
+			rewards: [
+				{
+					id: "4683D2513A3E01C5"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7670A3D82A4B023D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2EF97287E1EF71AB"
+					item: { count: 1, id: "ironfurnaces:unobtainium_furnace" }
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["5C4EC1D7E555C9D0", "402DD8FF20E14C56", "5DE01E7C74F3ADDE"]
+			icon: { id: "ironfurnaces:million_furnace" }
+			id: "66FB9FA1021AC497"
+			rewards: [
+				{
+					id: "70531057AD12B48C"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "2B6B2A32E0265012"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "62867149327158C2"
+					item: { count: 1, id: "ironfurnaces:million_furnace" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "ironchest:copper_chest" }
+			id: "5815E2ED1A949A9A"
+			rewards: [
+				{
+					id: "57FB52399342DA28"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "2ADDED1057D6F974"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4906AA1526EC5BF3"
+					item: { count: 1, id: "ironchest:copper_chest" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["64CB4FB50886984D"]
+			icon: { id: "ironchest:dirt_chest" }
+			id: "5339A38BDCB33735"
+			rewards: [
+				{
+					id: "463573DFE4DC75B9"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "6D4249828DBBB3E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "70D28D7FA464FBD6"
+					item: { count: 1, id: "ironchest:dirt_chest" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["5815E2ED1A949A9A"]
+			icon: { id: "ironchest:iron_chest" }
+			id: "6CCE24A505E7DED2"
+			rewards: [
+				{
+					id: "40DC93B7D3CB636E"
+					count: 8
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					id: "68CBF866C98BB68B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "66954EA4CC68EF43"
+					item: { count: 1, id: "ironchest:iron_chest" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["6CCE24A505E7DED2"]
+			icon: { id: "ironchest:gold_chest" }
+			id: "25485905EDD7CC82"
+			rewards: [
+				{
+					id: "7C30B76D37CD8F84"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "0B2CBABAB332B553"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "270F58BD7AD1F0F4"
+					item: { count: 1, id: "ironchest:gold_chest" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["25485905EDD7CC82"]
+			icon: { id: "ironchest:diamond_chest" }
+			id: "180A62AD3FEE6A8B"
+			rewards: [
+				{
+					id: "71FFBBB64FC91F26"
+					count: 32
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "5084F7E328C8EA60"
+					table_id: 8444871358978641295L
+					type: "loot"
+				}
+				{
+					id: "57CD69B6119F8A19"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2348825731715C9E"
+					item: { count: 1, id: "ironchest:diamond_chest" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["180A62AD3FEE6A8B"]
+			icon: { id: "ironchest:crystal_chest" }
+			id: "70450EB98CE3DF36"
+			rewards: [
+				{
+					id: "2B93D284E40D822E"
+					count: 16
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					id: "7DDB26D29ACD7131"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5E95BD83AFA23A0F"
+					item: { count: 1, id: "ironchest:crystal_chest" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["180A62AD3FEE6A8B"]
+			icon: { id: "ironchest:obsidian_chest" }
+			id: "6CC967AEA062E3E1"
+			rewards: [
+				{
+					id: "21775C871A9E9C2E"
+					count: 16
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					id: "50EEC8A3C3AC0CD3"
+					table_id: 6168556770965035389L
+					type: "loot"
+				}
+				{
+					id: "32FEA7FC02530C81"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "532BC8241D8AE779"
+					item: { count: 1, id: "ironchest:obsidian_chest" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 31.0d
+		}
 	]
 }
